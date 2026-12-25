@@ -657,5 +657,15 @@
   "matched": 2184,
   "new": 6,
   "skipped": 715
+ },
+ {
+  "at": "2026-12-25T20:35:29+00:00",
+  "sites": 119,
+  "errors": 6,
+  "postponed": 19,
+  "analyzed": 10191,
+  "matched": 2238,
+  "new": 10,
+  "skipped": 736
  }
 ]

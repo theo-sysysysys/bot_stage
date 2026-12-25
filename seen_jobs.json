@@ -2324,7 +2324,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 9.1
+    "score": 8.7,
+    "ai_score": 8.7
   },
   "https://jobs.porsche.com/index.php?ac=jobad&id=21477": {
     "company": "Porsche",
@@ -73896,14 +73897,13 @@
     "fingerprint": "bc1ae4e2cf804b3d",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "excluded",
       "start": "Janvier 2026",
-      "duration": "6 mois",
-      "base": 4.0
+      "duration": "6 mois"
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Stage-Cash-Performance---H-F_JR-039990-1": {
@@ -73915,16 +73915,18 @@
     "fingerprint": "582c373e239a04fe",
     "skipped": "ancienne",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": true,
       "status": "unknown",
       "start": "",
       "duration": "6 mois",
-      "base": 7.5
+      "flags": [
+        "mission"
+      ]
     },
-    "score": 5.2
+    "score": 5.7
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Cognac/Stage-Mdiation-Culturelle---Evnementiel---Fondation-Martell_JR-048146-1": {
     "company": "Pernod Ricard",
@@ -73935,14 +73937,13 @@
     "fingerprint": "b51d33697bbe051b",
     "skipped": "ancienne",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "unknown",
       "start": "",
-      "duration": "4-6 mois",
-      "base": 1.0
+      "duration": "4-6 mois"
     },
     "score": 3.2
   },
@@ -73955,14 +73956,14 @@
     "fingerprint": "04d1b219a64cd7fc",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Septembre 2026",
       "duration": "",
-      "base": 3.0
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Cognac/Stage-Ingnieur-Excellence-Oprationnelle-H-F---Janvier-2027_JR-055030": {
@@ -73974,14 +73975,13 @@
     "fingerprint": "80ad70a114b59ab3",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "excluded",
       "start": "Février / Mars",
-      "duration": "6 mois",
-      "base": 1.0
+      "duration": "6 mois"
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Thuir/Stage-laboration---Thuir--Perpignan----Janvier-2027_JR-055323-1": {
@@ -73993,14 +73993,14 @@
     "fingerprint": "60f920f6a1ca64eb",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Janvier 2027",
       "duration": "",
-      "base": 3.0
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Marseille/Stage-Prvision-des-ventes---Marseille---Mars-2027_JR-055343-1": {
@@ -74012,14 +74012,14 @@
     "fingerprint": "355c5ce077f94439",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Mars 2027",
       "duration": "",
-      "base": 3.0
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/_JR-033011-1": {
@@ -74031,14 +74031,14 @@
     "fingerprint": "1eaee0e8b799f9fc",
     "skipped": "ancienne",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": true,
       "status": "unknown",
       "start": "",
       "duration": "",
-      "base": 6.0
+      "flags": []
     },
     "score": 3.5
   },
@@ -74051,14 +74051,14 @@
     "fingerprint": "6ab202a0a4b4e6cc",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Janvier 2027 / Mars 2027",
       "duration": "",
-      "base": 3.0
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Paris/Stage-en-Droit-des-Affaires--M-A-et-Financement--H-F----Juillet-2027_JR-055995-1": {
@@ -74069,14 +74069,14 @@
     "posted": "2026-12-21T09:49:20+00:00",
     "fingerprint": "f1702adccd20ec5d",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "target",
       "start": "Juillet 2027",
       "duration": "",
-      "base": 6.0
+      "flags": []
     },
     "score": 3.5
   },
@@ -74089,14 +74089,14 @@
     "fingerprint": "0cc380dd6b404c09",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Avril 2027",
       "duration": "6 mois",
-      "base": 3.0
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Marseille/Stage---Service-client---Comptes-hors-domicile---H-F-x---Dure---6-mois---dbut---mars-2027_JR-054996-1": {
@@ -74108,14 +74108,14 @@
     "fingerprint": "f788fc8654a270fb",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Mars 2027",
       "duration": "6 mois",
-      "base": 3.0
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Marseille/Stagiaire-Logistique---Approvisionnement_JR-054955": {
@@ -74127,14 +74127,16 @@
     "fingerprint": "caa809f47c10a16b",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": true,
       "status": "excluded",
       "start": "Janvier 2027",
       "duration": "6 mois",
-      "base": 1.0
+      "flags": [
+        "cesure"
+      ]
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Reims/Stagiaire-paie-et-administration-RH_JR-055037-1": {
@@ -74146,14 +74148,14 @@
     "fingerprint": "4fd12367eebf0918",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Mars 2027",
       "duration": "",
-      "base": 1.0
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Marseille/Stagiaire-Commercial---Maison-Yellow---Pernod-Ricard---Janvier-2027_JR-055113-1": {
@@ -74165,14 +74167,14 @@
     "fingerprint": "cfc6b692d2f6e0fa",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Janvier 2027",
       "duration": "",
-      "base": 3.0
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Paris/Executive-Assistant-Intern_JR-054753-1": {
@@ -74184,14 +74186,13 @@
     "fingerprint": "7b3a0b207ade3cdf",
     "skipped": "ancienne",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "unknown",
       "start": "",
-      "duration": "6 mois",
-      "base": 4.0
+      "duration": "6 mois"
     },
     "score": 4
   },
@@ -74204,14 +74205,13 @@
     "fingerprint": "21ebec1739c026e6",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "excluded",
       "start": "Février 2027",
-      "duration": "6 mois",
-      "base": 3.5
+      "duration": "6 mois"
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Brussels/Logistics-contributor-intern_JR-055453": {
@@ -74223,14 +74223,14 @@
     "fingerprint": "69becb8d315d34c4",
     "skipped": "ancienne",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": true,
       "status": "unknown",
       "start": "",
       "duration": "",
-      "base": 1.0
+      "flags": []
     },
     "score": 4.0
   },
@@ -74243,14 +74243,14 @@
     "fingerprint": "cc369b6c2c5a0131",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": true,
       "status": "excluded",
       "start": "Janvier",
       "duration": "",
-      "base": 4.0
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Paris/Business-Planning---Analysis-Intern_JR-055134-1": {
@@ -74262,14 +74262,13 @@
     "fingerprint": "222aa7bb30272dbc",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "excluded",
       "start": "Mars 2027",
-      "duration": "",
-      "base": 7.5
+      "duration": ""
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Paris/Convivialit-Ventures-Analyst-Intern_JR-055363": {
@@ -74281,14 +74280,13 @@
     "fingerprint": "906bb1412c0f03be",
     "skipped": "ancienne",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "unknown",
       "start": "",
-      "duration": "",
-      "base": 7.5
+      "duration": ""
     },
     "score": 4
   },
@@ -74301,16 +74299,18 @@
     "fingerprint": "2137a604c8365412",
     "skipped": "ancienne",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": true,
       "status": "target",
       "start": "Septembre 2027",
       "duration": "",
-      "base": 4.0
+      "flags": [
+        "mission"
+      ]
     },
-    "score": 6.2
+    "score": 6.7
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Internship---International-Digital-Manager-Assistant-M-F_JR-032990-1": {
     "company": "Pernod Ricard",
@@ -74321,14 +74321,13 @@
     "fingerprint": "d7eae6b5ee538d98",
     "skipped": "ancienne",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "unknown",
       "start": "",
-      "duration": "6 mois",
-      "base": 4.0
+      "duration": "6 mois"
     },
     "score": 5.2
   },
@@ -74341,14 +74340,14 @@
     "fingerprint": "d579f8fb45708eda",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Mars 2027",
       "duration": "",
-      "base": 6.5
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Paris/Global-Operations-Analyst-Intern---March-2027_JR-054681-1": {
@@ -74356,18 +74355,18 @@
     "title": "Global Operations Analyst Intern - March 2027",
     "location": "Paris",
     "first_seen": "2026-12-23T09:43:41+00:00",
-    "posted": "30+",
+    "posted": "2026-12-23T20:36:53+00:00",
     "fingerprint": "f7bdd8e9ba487daf",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Mars 2027",
       "duration": "",
-      "base": 8.0
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Paris/Supplier-Carbon-Analyst-Intern---March-2027_JR-054828": {
@@ -74379,14 +74378,14 @@
     "fingerprint": "16dabd6776ec9a1d",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Mars 2027",
       "duration": "",
-      "base": 6.5
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Paris/Data-Platform-Intern---Paris---March-2027_JR-055327-1": {
@@ -74398,14 +74397,14 @@
     "fingerprint": "cb68b1dc91ab68c5",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Mars 2027",
       "duration": "",
-      "base": 6.5
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Milan/Trade-Marketing-Intern---Off-Trade-Channel_JR-055872-1": {
@@ -74417,14 +74416,13 @@
     "fingerprint": "564038869a36bf4e",
     "skipped": "ancienne",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "unknown",
       "start": "",
-      "duration": "",
-      "base": 4.0
+      "duration": ""
     },
     "score": 6.5
   },
@@ -74437,14 +74435,14 @@
     "fingerprint": "420f6259915064ec",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Janvier 2027",
       "duration": "",
-      "base": 3.0
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Paris/Sustainability---Responsibility--S-R--Reporting-Intern---March-2027_JR-054624-1": {
@@ -74456,14 +74454,14 @@
     "fingerprint": "50d47107f4cb1e58",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Mars 2027",
       "duration": "",
-      "base": 6.5
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Paris/Social-Listening---Search-Intelligence-Intern-February-March-2027_JR-055774-1": {
@@ -74475,14 +74473,14 @@
     "fingerprint": "1a69ed53fe29e921",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Février 2027 / Mars 2027",
       "duration": "",
-      "base": 3.0
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Global-Trade-Advocacy-Intern_JR-038513-1": {
@@ -74494,14 +74492,13 @@
     "fingerprint": "88930a14dffb620c",
     "skipped": "ancienne",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "unknown",
       "start": "",
-      "duration": "",
-      "base": 3.5
+      "duration": ""
     },
     "score": 6.0
   },
@@ -74514,14 +74511,14 @@
     "fingerprint": "ca7f4dd1a44fead0",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Mars 2027",
       "duration": "",
-      "base": 6.5
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Paris/Business-Analyst---HQ-FP-A---Internship---March-2027_JR-055831": {
@@ -74533,14 +74530,14 @@
     "fingerprint": "7cded237e0e7b334",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "excluded",
       "start": "Mars 2027",
       "duration": "",
-      "base": 10.0
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Ciudad-Real/TRAINEE_JR-055687": {
@@ -74552,14 +74549,13 @@
     "fingerprint": "735f7017f4bf5230",
     "skipped": "ancienne",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "unknown",
       "start": "",
-      "duration": "",
-      "base": 4.0
+      "duration": ""
     },
     "score": 5.5
   },
@@ -74572,14 +74568,13 @@
     "fingerprint": "797148b0ccc6463b",
     "skipped": "ancienne",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "unknown",
       "start": "",
-      "duration": "",
-      "base": 3.0
+      "duration": ""
     },
     "score": 4
   },
@@ -74592,14 +74587,13 @@
     "fingerprint": "59f3f33431142ef2",
     "skipped": "ancienne",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "unknown",
       "start": "",
-      "duration": "",
-      "base": 3.5
+      "duration": ""
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Madrid/TRAINEE_JR-054575": {
@@ -74611,14 +74605,13 @@
     "fingerprint": "59f3f33431142ef2",
     "skipped": "republication",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "unknown",
       "start": "",
-      "duration": "",
-      "base": 4.0
+      "duration": ""
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Madrid/TRAINEE_JR-055730": {
@@ -74630,14 +74623,13 @@
     "fingerprint": "59f3f33431142ef2",
     "skipped": "republication",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "unknown",
       "start": "",
-      "duration": "",
-      "base": 4.0
+      "duration": ""
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Madrid/TRAINEE_JR-055736": {
@@ -74649,14 +74641,13 @@
     "fingerprint": "59f3f33431142ef2",
     "skipped": "republication",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "unknown",
       "start": "",
-      "duration": "",
-      "base": 3.5
+      "duration": ""
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Las-Palmas/TRAINEE_JR-055888": {
@@ -74668,14 +74659,13 @@
     "fingerprint": "ba7f49219e1f4267",
     "skipped": "ancienne",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "unknown",
       "start": "",
-      "duration": "",
-      "base": 4.0
+      "duration": ""
     },
     "score": 5.5
   },
@@ -74688,14 +74678,13 @@
     "fingerprint": "59f3f33431142ef2",
     "skipped": "republication",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
       "status": "unknown",
       "start": "",
-      "duration": "",
-      "base": 4.0
+      "duration": ""
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Madrid/TRAINEE_JR-055921": {
@@ -74707,14 +74696,14 @@
     "fingerprint": "59f3f33431142ef2",
     "skipped": "republication",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "unknown",
       "start": "",
       "duration": "",
-      "base": 3.0
+      "flags": []
     },
     "score": 5.5
   },
@@ -74727,14 +74716,14 @@
     "fingerprint": "59f3f33431142ef2",
     "skipped": "republication",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "unknown",
       "start": "",
       "duration": "",
-      "base": 3.0
+      "flags": []
     }
   },
   "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Stagiaire-Qualit-Matires-Sches_JR-038499": {
@@ -74746,14 +74735,14 @@
     "fingerprint": "163dcf743efc1a97",
     "skipped": "ancienne",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "unknown",
       "start": "",
       "duration": "",
-      "base": 3.0
+      "flags": []
     },
     "score": 3.5
   },
@@ -88659,12 +88648,12 @@
     "skipped": "republication",
     "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "unknown",
       "start": "",
       "duration": "",
-      "base": 3.0
+      "flags": []
     },
     "score": 3.0
   },
@@ -88678,12 +88667,12 @@
     "skipped": "republication",
     "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "unknown",
       "start": "",
       "duration": "",
-      "base": 6.5
+      "flags": []
     },
     "score": 3.0
   },
@@ -88696,12 +88685,12 @@
     "fingerprint": "969bf6a3df4a9925",
     "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "unknown",
       "start": "",
       "duration": "",
-      "base": 3.0
+      "flags": []
     },
     "score": 5.5
   },
@@ -88715,12 +88704,12 @@
     "skipped": "republication",
     "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "unknown",
       "start": "",
       "duration": "",
-      "base": 9.0
+      "flags": []
     },
     "score": 4
   },
@@ -88751,12 +88740,12 @@
     "fingerprint": "d28cd4703f26781e",
     "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "unknown",
       "start": "",
       "duration": "",
-      "base": 3.0
+      "flags": []
     },
     "score": 4
   },
@@ -88769,12 +88758,12 @@
     "fingerprint": "7cb8b523df3ce32a",
     "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "unknown",
       "start": "",
       "duration": "",
-      "base": 3.0
+      "flags": []
     },
     "score": 4
   },
@@ -89041,12 +89030,12 @@
     "fingerprint": "9a630f28e1601f8d",
     "last_seen": "2026-12-25",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "unknown",
       "start": "",
       "duration": "",
-      "base": 6.5
+      "flags": []
     },
     "ai_score": 3,
     "score": 3.0
@@ -99316,5 +99305,204 @@
       ]
     },
     "skipped": "date"
+  },
+  "https://talents.hermes.com/en/sites/CX/job/25396/": {
+    "company": "Hermès",
+    "title": "VIE - Sales Operations Coordinator - Cristalleries Saint-Louis (H/F)",
+    "location": "Manhattan, NY, United States",
+    "first_seen": "2026-12-25T20:35:29+00:00",
+    "posted": null,
+    "fingerprint": "f8b3dd1449beffba",
+    "last_seen": "2026-12-25",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 5.6
+  },
+  "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Paris/VIE-FINANCIAL-CONTROLLER---HAVANA-CLUB-INTERNATIONAL---CUBA_JR-055957-1": {
+    "company": "Pernod Ricard",
+    "title": "V.I.E. FINANCIAL CONTROLLER – HAVANA CLUB INTERNATIONAL – CUBA",
+    "location": "Paris",
+    "first_seen": "2026-12-25T20:35:29+00:00",
+    "posted": "2026-12-17T20:36:53+00:00",
+    "fingerprint": "23d4c4fea226813f",
+    "last_seen": "2026-12-25",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Paris/VIE-LEGAL-ASSOCIATE---HAVANA-CLUB-INTERNATIONAL---CUBA_JR-055949-1": {
+    "company": "Pernod Ricard",
+    "title": "VIE LEGAL ASSOCIATE – HAVANA CLUB INTERNATIONAL - CUBA",
+    "location": "Paris",
+    "first_seen": "2026-12-25T20:35:29+00:00",
+    "posted": "2026-12-17T20:39:45+00:00",
+    "fingerprint": "51cf4be6787d41e2",
+    "last_seen": "2026-12-25",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.1
+  },
+  "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Paris/VIE-INDUSTRIAL---OPERATIONS-CONTROLLER--HAVANA-CLUB-INTERNATIONAL---CUBA_JR-055948-1": {
+    "company": "Pernod Ricard",
+    "title": "V.I.E. INDUSTRIAL / OPERATIONS CONTROLLER- HAVANA CLUB INTERNATIONAL – CUBA",
+    "location": "Paris",
+    "first_seen": "2026-12-25T20:35:29+00:00",
+    "posted": "2026-12-17T20:36:53+00:00",
+    "fingerprint": "2c2da50eee44c8e0",
+    "last_seen": "2026-12-25",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Paris/VIE-CHIEF-OF-STAFF-TO-THE-CEO---HAVANA-CLUB-INTERNATIONAL---CUBA_JR-055947-1": {
+    "company": "Pernod Ricard",
+    "title": "V.I.E. CHIEF OF STAFF TO THE CEO – HAVANA CLUB INTERNATIONAL - CUBA",
+    "location": "Paris",
+    "first_seen": "2026-12-25T20:35:29+00:00",
+    "posted": "2026-12-17T20:36:55+00:00",
+    "fingerprint": "1728d26a927b7c4f",
+    "last_seen": "2026-12-25",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Germany/VIE-Replenishment-Planner--m-f-d-_JR-055860": {
+    "company": "Pernod Ricard",
+    "title": "V.I.E. Replenishment Planner (m/f/d)",
+    "location": "Germany",
+    "first_seen": "2026-12-25T20:35:29+00:00",
+    "posted": "2026-12-08T20:36:55+00:00",
+    "fingerprint": "35c46c0eb090d82c",
+    "last_seen": "2026-12-25",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 5.6
+  },
+  "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Germany/VIE-Controlling--m-f-d-_JR-055878": {
+    "company": "Pernod Ricard",
+    "title": "V.I.E. Controlling (m/f/d)",
+    "location": "Germany",
+    "first_seen": "2026-12-25T20:35:29+00:00",
+    "posted": "2026-12-09T20:36:55+00:00",
+    "fingerprint": "191b6069e76bfeb1",
+    "last_seen": "2026-12-25",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 7.6
+  },
+  "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Paris/VIE---Finance-Analyst---Dublin_JR-055605": {
+    "company": "Pernod Ricard",
+    "title": "VIE - Finance Analyst - Dublin",
+    "location": "Paris",
+    "first_seen": "2026-12-25T20:35:29+00:00",
+    "posted": "30+",
+    "fingerprint": "d724286b63461246",
+    "last_seen": "2026-12-25",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Toronto-ON/VIE---Commercial-Data-Analyst_JR-055877": {
+    "company": "Pernod Ricard",
+    "title": "VIE – Commercial Data Analyst",
+    "location": "Toronto, ON",
+    "first_seen": "2026-12-25T20:35:29+00:00",
+    "posted": "2026-12-15T20:37:13+00:00",
+    "fingerprint": "d3b49786d76b1979",
+    "last_seen": "2026-12-25",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 5.6
+  },
+  "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Madrid/TRAINEE_JR-056010-1": {
+    "company": "Pernod Ricard",
+    "title": "TRAINEE",
+    "location": "Madrid",
+    "first_seen": "2026-12-23T09:43:41+00:00",
+    "posted": "2026-12-23T20:38:06+00:00",
+    "fingerprint": "59f3f33431142ef2",
+    "skipped": "republication",
+    "last_seen": "2026-12-25",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 5.5
+  },
+  "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Barcelona/TRAINEE_JR-056011": {
+    "company": "Pernod Ricard",
+    "title": "TRAINEE",
+    "location": "Barcelona",
+    "first_seen": "2026-12-25T20:35:29+00:00",
+    "posted": "2026-12-23T20:38:06+00:00",
+    "fingerprint": "774f87ed5cce2159",
+    "last_seen": "2026-12-25",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 5.5
   }
 }
