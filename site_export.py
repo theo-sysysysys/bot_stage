@@ -9,7 +9,8 @@ import re
 from datetime import timedelta
 from pathlib import Path
 
-from offers import OVER_30_DAYS, TARGET, canonical_url, is_older_than_year, parse_date, parse_title, location_tier
+import scoring_rules as rules
+from offers import OVER_30_DAYS, TARGET, canonical_url, countries_of, is_older_than_year, parse_date, parse_title, location_tier
 
 DOCS_DIR = Path(__file__).with_name("docs")
 JOBS_FILE = DOCS_DIR / "jobs.json"
@@ -21,6 +22,24 @@ STALE_GRACE = timedelta(days=30)
 # Un site qui répond sans rien lister a peut-être vraiment fermé ses offres : délai plus court
 EMPTY_GRACE = timedelta(days=7)
 ZONES = {"paca": "PACA", "france": "France", "international": "International", "": "Non précisée"}
+
+# Un résumé public décrit le poste. Dès qu'il parle du candidat, de sa candidature ou de sa note, il est écarté.
+SUMMARY_MAX_CHARS = 180
+_PRIVATE_SUMMARY_RE = re.compile(
+    r"(?i)\b(candidat\w*|candidate|applicant|[ée]tudiant\w*|profil\w*|parcours(?! (?:clients?|d.achat|utilisateurs?|voyageurs?|patients?|digital))|ad[ée]quation|correspond\w* (?:à|a|aux?|bien)|lettre|cv|motivation"
+    r"|justification|not[ée]e? \d|score|\d+ ?/ ?10|(?:ton|ta|tes|votre|vos|son profil|tu|vous|your|you|je|mon|ma|mes)"
+    r"|" + "|".join(PRIVATE_FIELDS) + r")\b|@|https?:|www\.|\d{2}(?:[ .]?\d{2}){4}")
+
+def public_summary(text):
+    """Résumé du poste prêt à publier, ou "" s'il contient autre chose que la description des missions."""
+    text = " ".join(re.sub(r"<[^>]*>|[*_`#]", " ", str(text or "")).split()) if isinstance(text, str) else ""
+    if not text or _PRIVATE_SUMMARY_RE.search(text):
+        return ""
+    if len(text) > SUMMARY_MAX_CHARS:
+        cut = text[:SUMMARY_MAX_CHARS]
+        end = max(cut.rfind(". "), cut.rfind("! "))
+        text = cut[:end + 1] if end >= 60 else cut[:cut.rfind(" ")].rstrip(" ,;:-") + "…"
+    return text
 
 def job_id(url):
     return hashlib.sha1(canonical_url(url).encode("utf-8")).hexdigest()[:12]
@@ -36,15 +55,18 @@ def date_fields(posted, first_seen, now, discovered=None):
             "older_than_year": is_older_than_year(exact, now), "first_seen": first_seen,
             "fresh_at": None if over_30 else exact or discovered}
 
-def offer_record(company, url, title, location, analysis, score, dates, checked_at):
+def company_fields(company):
+    return {"company": company["name"], "sector": company["sector"], "company_domain": company.get("domain")}
+
+def offer_record(company, url, title, location, analysis, score, dates, checked_at, role_summary=""):
     clean_title = parse_title(title)[0]
     return {
-        "id": job_id(url), "title": clean_title, "company": company["name"], "sector": company["sector"],
-        "location": location, "zone": ZONES[location_tier(location)],
+        "id": job_id(url), "title": clean_title, **company_fields(company),
+        "location": location, "countries": countries_of(location), "zone": ZONES[location_tier(location)],
         "start_date": analysis["start"] or None, "start_status": analysis["status"],
         "rentree_2027": analysis["status"] == TARGET,
         "duration": analysis["duration"] or None, **score,
-        **dates, "checked_at": checked_at, "unverified_days": 0, "url": url,
+        "role_summary": public_summary(role_summary) or None, **dates, "checked_at": checked_at, "unverified_days": 0, "url": url,
     }
 
 def _read(path, default):
@@ -77,16 +99,18 @@ def kept_records(unavailable, now):
 
 def score_fields(score, source, rating):
     """Champs publics de la note : raisons = libellés de scoring_rules.py, jamais un texte de l'IA."""
-    return {"score": score, "score_source": source, "score_points": rating["points"], "score_reasons": rating["reasons"]}
+    return {"score": score, "score_source": source, "score_points": rating["points"], "score_reasons": rating["reasons"],
+            "end_of_studies_only": rules.FIN_ETUDES["label"] in rating["eliminated"]}
 
 def sort_records(records):
     """À note égale, le total de points non plafonné départage (même ordre que docs/app.js)."""
     unique = {r["id"]: r for r in reversed(records)}
     return sorted(unique.values(), key=lambda r: (-r["score"], -r.get("score_points", 0), r["company"], r["title"], r["id"]))
 
-def export_jobs(records, now):
+def export_jobs(records, now, ai_model=None):
+    """`ai_model` : modèle utilisé par le bot, repris par le bouton « Résumer (IA) » du site."""
     records = [without_private(r) for r in records]
-    _write(JOBS_FILE, {"generated_at": now.isoformat(timespec="seconds"), "count": len(records), "jobs": records})
+    _write(JOBS_FILE, {"generated_at": now.isoformat(timespec="seconds"), "count": len(records), "ai_model": ai_model, "jobs": records})
 
 # --------------------------------------------------------------------------- santé des scrapers
 

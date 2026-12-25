@@ -193,6 +193,93 @@ def location_tier(location):
             return "international" if tier == "france" and (_FOREIGN_RE.search(norm) or _FOREIGN_COUNTRY_RE.search(norm)) else tier
     return "france" if codes & _FRENCH_CODES - {"XX"} else "international"
 
+# Pays affichés dans le filtre du site : code à deux lettres, puis noms et villes tels que les portails les écrivent
+_COUNTRIES = {
+    "Allemagne": ("DE",
+        "germany, deutschland, allemagne, berlin, munich, munchen, muenchen, hamburg, hambourg, frankfurt, francfort, "
+        "stuttgart, dusseldorf, cologne, leipzig, weissach, zuffenhausen, ludwigsburg, sachsenheim, monsheim, "
+        "filderstadt, birkenfeld, glashutte, glashuette, regensburg, landshut, dingolfing, garching, herzogenaurach, "
+        "bietigheim"),
+    "Autriche": ("AT", "austria, autriche, vienna, wien, salzburg, steyr"),
+    "Belgique": ("BE", "belgium, belgique, brussels, bruxelles, brussel, diegem"),
+    "Suisse": ("CH",
+        "switzerland, suisse, schweiz, che, geneva, geneve, zurich, zuerich, lausanne, basel, bale, lucerne, lugano, "
+        "nyon, meyrin, neuchatel, schaffhausen, winterthur, plan les ouates, la chaux de fonds, le brassus, le locle, le "
+        "sentier, villars sur glane, st gallen, les breuleux, bienne, fribourg, grenchen, couvet, buttes, glovelier"),
+    "Luxembourg": ("LU", "luxembourg, leudelange, leideleng"),
+    "Pays-Bas": ("NL", "netherlands, pays bas, amsterdam, utrecht, hilversum, breda"),
+    "Royaume-Uni": ("GB",
+        "united kingdom, royaume uni, england, scotland, gbr, london, londres, manchester, woking, milton keynes, "
+        "farnborough, oxford, goodwood, newcastle"),
+    "Irlande": ("IE", "ireland, irlande, dublin, cork"),
+    "Espagne": ("ES", "spain, espagne, madrid, barcelona, barcelone, getafe, marbella, las palmas, ciudad real, barbera del valles"),
+    "Portugal": ("PT", "portugal, lisbon, lisboa, lisbonne, porto"),
+    "Italie": ("IT",
+        "italy, italia, italie, milan, milano, rome, roma, turin, torino, florence, firenze, venezia, venice, bologna, "
+        "brescia, palermo, treviso, trento, rubano, valenza, vittuone, scandicci, naples, napoli, padova"),
+    "Pologne": ("PL", "poland, pologne, warsaw, krakow, cracovie, wroclaw, katowice"),
+    "Tchéquie": ("CZ", "czech, czech republic, prague"),
+    "Hongrie": ("HU", "hungary, hongrie, budapest, vecses"),
+    "Roumanie": ("RO", "romania, roumanie, bucharest"),
+    "Grèce": ("GR", "greece, grece, athens, athenes"),
+    "Chypre": ("CY", "cyprus, chypre, nicosia, limassol"),
+    "Ukraine": ("UA", "ukraine, kyiv"),
+    "Danemark": ("DK", "denmark, danemark, copenhagen, kobenhavn, aarhus, aalborg"),
+    "Suède": ("SE", "sweden, suede, stockholm"),
+    "Turquie": ("TR", "turkiye, turkey, turquie, istanbul"),
+    "Monaco": ("MC", "monaco"),
+    "États-Unis": ("US",
+        "united states, etats unis, usa, new york, seattle, houston, boston, chicago, miami, san francisco, los angeles, "
+        "las vegas, costa mesa, mountain view, santa monica, salt lake city, bellevue, stamford, pittsburgh, atlanta, "
+        "manhattan"),
+    "Canada": ("CA", "canada, toronto, montreal, vancouver, calgary, ottawa"),
+    "Mexique": ("MX", "mexico, mexique"),
+    "Brésil": ("BR", "brazil, bresil, sao paulo"),
+    "Chili": ("CL", "chile, chili, santiago"),
+    "Pérou": ("PE", "peru, perou, lima"),
+    "Colombie": ("CO", "colombia, colombie, bogota"),
+    "Équateur": ("EC", "ecuador, equateur, quito"),
+    "Costa Rica": ("CR", "costa rica"),
+    "Singapour": ("SG", "singapore, singapour"),
+    "Hong Kong": ("HK", "hong kong"),
+    "Macao": ("MO", "macau, macao"),
+    "Chine": ("CN", "china, chine, chinese mainland, shanghai, beijing, pekin, guangzhou, shenzhen"),
+    "Taïwan": ("TW", "taiwan, taipei"),
+    "Japon": ("JP", "japan, japon, tokyo"),
+    "Corée du Sud": ("KR", "korea, coree, seoul"),
+    "Inde": ("IN", "india, inde, mumbai, bengaluru, gurugram, noida, pune"),
+    "Thaïlande": ("TH", "thailand, thailande, bangkok"),
+    "Vietnam": ("VN", "vietnam, hanoi, ha noi, ho chi minh"),
+    "Malaisie": ("MY", "malaysia, malaisie, kuala lumpur"),
+    "Indonésie": ("ID", "indonesia, indonesie, jakarta"),
+    "Philippines": ("PH", "philippines, manila, makati, taguig"),
+    "Brunei": ("BN", "brunei, bandar seri begawan"),
+    "Australie": ("AU", "australia, australie, sydney, melbourne"),
+    "Nouvelle-Zélande": ("NZ", "new zealand, nouvelle zelande, auckland"),
+    "Émirats arabes unis": ("AE", "united arab emirates, emirats arabes unis, dubai, abu dhabi"),
+    "Qatar": ("QA", "qatar, doha"),
+    "Arabie saoudite": ("SA", "saudi arabia, arabie saoudite, riyadh"),
+    "Maroc": ("MA", "morocco, maroc, casablanca, marrakech"),
+    "Tunisie": ("TN", "tunisia, tunisie, tunis"),
+    "Côte d'Ivoire": ("CI", "cote d ivoire, abidjan"),
+    "Afrique du Sud": ("ZA", "south africa, afrique du sud, johannesburg"),
+    "Kenya": ("KE", "kenya, nairobi"),
+}
+_COUNTRY_RES = {name: re.compile(rf"\b(?:{'|'.join(map(re.escape, words.split(', ')))})\b") for name, (_, words) in _COUNTRIES.items()}
+_COUNTRY_BY_CODE = {code: name for name, (code, _) in _COUNTRIES.items()}
+
+def countries_of(location):
+    """Pays cités par un lieu, en français. Vide s'il est inconnu : le filtre du site cherche alors dans le lieu lui-même."""
+    norm, tier = _norm(location), location_tier(location)
+    if tier in ("paca", "france"):
+        return ["France"]
+    found = [name for name, pattern in _COUNTRY_RES.items() if pattern.search(norm)]
+    if not found:                            # « Pittsburgh, PA, US » : le pays est écrit en dernier
+        codes = [p.strip() for p in re.split(r"[,;/|()]", location or "") if re.fullmatch(r"\s*[A-Z]{2}\s*", p)]
+        found = [_COUNTRY_BY_CODE[c] for c in reversed(codes) if c in _COUNTRY_BY_CODE][:1]
+    # « London, Paris, New York » : l'offre est ouverte dans plusieurs pays, dont la France
+    return ["France", *found] if _PLACES_RE["france"].search(norm) and _FOREIGN_RE.search(norm) else found
+
 # --------------------------------------------------------------------------- dates
 
 def utc_now():

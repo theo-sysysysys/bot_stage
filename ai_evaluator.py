@@ -4,6 +4,7 @@ import re
 import time
 
 from scoring_rules import ai_criteria
+from site_export import public_summary
 
 # Modèle Flash stable le plus récent ; surchargeable via la variable GEMINI_MODEL
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
@@ -84,6 +85,25 @@ def _as_text(value):
         return "\n".join(f"• {str(v).strip().lstrip('•-* ')}" for v in value if str(v).strip())
     return str(value or "").strip()
 
+def _words(text):
+    return re.findall(r"\w+", text or "")
+
+def role_summary(text, offer_text):
+    """Résumé public du poste, ou "" au moindre doute : le site est public et le modèle a lu le profil du candidat.
+
+    Refusé s'il cite un nom propre ou un nombre du profil absent de l'annonce, ou quatre mots de suite du profil.
+    """
+    summary, profile = public_summary(text), os.environ.get("CANDIDATE_PROFILE", "")
+    if not summary or not profile.strip():
+        return summary
+    offer = {w.lower() for w in _words(offer_text)}
+    words, known = _words(profile), set(_words(profile))
+    proper = {w.lower() for w in words if len(w) > 1 and (w.isdigit() or w[0].isupper() and w.lower() not in known)} - offer
+    said = [w.lower() for w in _words(summary)]
+    runs = lambda ws: {tuple(ws[i:i + 4]) for i in range(len(ws) - 3)}
+    copied = runs([w.lower() for w in words]) & runs(said) - runs([w.lower() for w in _words(offer_text)])
+    return "" if proper & set(said) or copied else summary
+
 def evaluate_job_with_gemini(job_title, company, location, full_job_description):
     """Note et candidature rédigée par Gemini, ou None si cette offre n'a pas pu être notée.
 
@@ -116,10 +136,12 @@ def evaluate_job_with_gemini(job_title, company, location, full_job_description)
        - Rédige "lettre_motivation" : une lettre de motivation percutante, qui répond au besoin de l'entreprise en piochant dans le profil du candidat. Le ton doit s'adapter à la culture de l'entreprise (formel/structuré pour Conseil/Big4, exclusif/passionné pour Luxe/Horlogerie, orienté performance/équipe pour Sport/F1). Rédige dans la langue de l'annonce.
        - Rédige "conseils_cv" : 3 bullet points ultra-concis indiquant quelles expériences du profil mettre en haut du CV.
     3. SI LA NOTE EST < 8 : laisse "lettre_motivation" et "conseils_cv" vides (chaînes vides).
+    4. Dans tous les cas, rédige "resume_poste" : 1 à 2 phrases courtes en français, 160 caractères au maximum, qui décrivent uniquement les missions du poste d'après la description. Ce texte est PUBLIC : reste neutre et factuel, ne parle ni du candidat, ni de son profil, ni de son adéquation, ni de la note, et ne t'adresse à personne.
 
     Renvoie UNIQUEMENT un objet JSON valide avec cette structure exacte :
     {{
         "score": <nombre entre 0 et 10, avec une décimale>,
+        "resume_poste": "<1 à 2 phrases, 160 caractères max>",
         "justification": "<2-3 lignes max>",
         "lettre_motivation": "<string ou vide>",
         "conseils_cv": "<string ou vide>"
@@ -149,6 +171,7 @@ def evaluate_job_with_gemini(job_title, company, location, full_job_description)
                 "score": score,
                 "justification": result.get("justification", "Pas de justification fournie."),
                 "pass_filter": pass_filter,
+                "resume_poste": role_summary(result.get("resume_poste"), f"{job_title} {company} {location} {full_job_description}"),
                 # Ne garde la candidature que pour les offres retenues, même si le modèle en a rédigé une
                 "lettre_motivation": _as_text(result.get("lettre_motivation")) if pass_filter else "",
                 "conseils_cv": _as_text(result.get("conseils_cv")) if pass_filter else "",

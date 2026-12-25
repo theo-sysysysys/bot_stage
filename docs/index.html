@@ -7,24 +7,11 @@
   <meta name="description" content="Stages finance, stratégie, data et conseil pour la rentrée 2027, mis à jour plusieurs fois par jour.">
   <title>Radar Stages 2027</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>">
-  <script>
-    // Avant le premier affichage, pour éviter un flash du mauvais thème
-    try {
-      const saved = localStorage.getItem('radar.theme');
-      const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-      document.documentElement.classList.toggle('dark', dark);
-    } catch (e) { /* stockage bloqué : thème clair */ }
-  </script>
-  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: { extend: {
-        fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'] },
-        colors: { brand: { 50: '#fffbea', 200: '#ffe98a', 400: '#ffcd00', 500: '#f2b800', 700: '#8a6500' } },
-      } },
-    };
-  </script>
+  <!-- Des clés personnelles sont gardées dans ce navigateur : aucun script extérieur, et des envois limités à GitHub et Gemini -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.github.com https://generativelanguage.googleapis.com; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script src="vendor/tailwind-3.4.16.js"></script>
+  <script src="setup.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -41,70 +28,104 @@
       .tag { @apply inline-flex items-center rounded-md px-2 py-0.5 text-xs font-medium; }
       .action { @apply inline-flex h-10 items-center justify-center gap-1 rounded-lg border border-zinc-200 px-2.5 text-xs font-medium text-zinc-700 hover:bg-zinc-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-500 dark:border-zinc-700 dark:text-zinc-300 dark:hover:bg-zinc-800; }
       .action[aria-pressed="true"] { @apply border-brand-500 bg-brand-50 text-zinc-900 dark:bg-brand-400/15 dark:text-brand-200; }
-      .stat { @apply rounded-xl border border-zinc-200 bg-white p-4 text-left dark:border-zinc-800 dark:bg-zinc-900; }
+      .stat { @apply min-w-0 rounded-lg border border-zinc-200 bg-white px-2 py-1.5 text-center sm:rounded-xl sm:p-4 sm:text-left dark:border-zinc-800 dark:bg-zinc-900; }
       button.stat { @apply hover:border-brand-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-500; }
-      .btn { @apply h-10 rounded-lg border border-zinc-300 px-4 text-sm font-medium hover:bg-zinc-100 dark:border-zinc-700 dark:hover:bg-zinc-800; }
+      .reason { @apply inline-flex items-center rounded-md border px-1.5 py-0.5 text-xs; }
+      .reason-plus { @apply border-emerald-200 text-emerald-800 dark:border-emerald-900 dark:text-emerald-300; }
+      .reason-minus { @apply border-red-200 text-red-800 dark:border-red-900 dark:text-red-300; }
+      .link { @apply rounded text-xs text-zinc-500 underline decoration-zinc-300 underline-offset-2 hover:text-zinc-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-500 dark:text-zinc-400 dark:decoration-zinc-600 dark:hover:text-white; }
+      .btn { @apply inline-flex items-center justify-center gap-1.5 rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-500 disabled:opacity-50 h-10 border border-zinc-300 px-4 text-sm font-medium hover:bg-zinc-100 dark:border-zinc-700 dark:hover:bg-zinc-800; }
     }
   </style>
 </head>
 <body class="min-h-screen bg-zinc-50 font-sans text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-100">
   <header class="border-b border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900">
-    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4">
-      <div class="min-w-0">
-        <h1 class="text-lg font-bold tracking-tight sm:text-xl">Radar Stages 2027</h1>
-        <p id="updated" class="truncate text-sm text-zinc-600 dark:text-zinc-400">Chargement des offres…</p>
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-3 gap-y-1.5 px-4 py-2.5 sm:py-4">
+      <div class="min-w-0 flex-1">
+        <h1 class="truncate text-lg font-bold tracking-tight sm:text-xl">Radar Stages 2027</h1>
+        <p id="updated" class="truncate text-xs text-zinc-600 sm:text-sm dark:text-zinc-400">Chargement des offres…</p>
       </div>
-      <button id="theme" class="action w-10 shrink-0 text-base" aria-label="Changer de thème">🌓</button>
+      <div class="flex shrink-0 gap-1.5">
+        <button id="refresh" class="action min-w-10" aria-label="Actualiser les offres affichées" title="Recharger les offres déjà collectées">🔄 <span class="hidden sm:inline">Actualiser</span></button>
+        <button id="collect" class="action min-w-10" aria-label="Lancer une collecte" title="Demander au bot de relire les sites maintenant">🚀 <span class="hidden sm:inline">Lancer une collecte</span></button>
+        <button id="open-settings" class="action w-10" aria-label="Réglages" title="Réglages">⚙️</button>
+        <button id="theme" class="action w-10" aria-label="Changer de thème" title="Changer de thème">🌓</button>
+      </div>
+      <p class="w-full truncate text-xs text-zinc-500 dark:text-zinc-400">Prochaine collecte dans <span id="countdown" class="tabular-nums">…</span> (estimé)</p>
+      <p id="run-status" class="hidden w-full rounded-lg bg-brand-50 px-3 py-2 text-sm text-zinc-900 dark:bg-brand-400/15 dark:text-brand-200" role="status"></p>
     </div>
   </header>
 
-  <main class="mx-auto max-w-6xl px-4 pb-16">
-    <section aria-label="Chiffres clés" class="grid grid-cols-2 gap-3 py-5 lg:grid-cols-4" id="stats"></section>
+  <main class="mx-auto max-w-6xl px-4 pb-24">
+    <section aria-label="Chiffres clés" class="grid grid-cols-4 gap-1.5 py-2.5 sm:gap-3 sm:py-5" id="stats"></section>
 
     <nav class="flex gap-5 overflow-x-auto border-b border-zinc-200 dark:border-zinc-800" role="tablist" id="tabs">
-      <button class="tab" role="tab" data-tab="offers">Offres</button>
+      <button class="tab" role="tab" data-tab="foryou">🎯 Pour toi</button>
+      <button class="tab" role="tab" data-tab="offers">Toutes les offres</button>
       <button class="tab" role="tab" data-tab="favorite">⭐ Favoris <span data-count="favorite">0</span></button>
-      <button class="tab" role="tab" data-tab="applied">✅ Postulé <span data-count="applied">0</span></button>
+      <button class="tab" role="tab" data-tab="applied">✅ Candidatures <span data-count="applied">0</span></button>
       <button class="tab" role="tab" data-tab="hidden">🗑️ Masquées <span data-count="hidden">0</span></button>
-      <button class="tab" role="tab" data-tab="health">Santé du bot <span data-count="health" title="Scrapers en erreur">–</span></button>
+      <button class="tab" role="tab" data-tab="health">Santé du bot <span data-count="health" title="Sites en erreur">–</span></button>
     </nav>
 
     <section id="offers-view">
-      <div id="filters" class="grid grid-cols-2 gap-x-4 gap-y-3 py-5 lg:grid-cols-12">
-        <div class="col-span-2 lg:col-span-5">
-          <label class="label" for="q">Recherche</label>
-          <input id="q" type="search" class="field" placeholder="Poste, entreprise, ville…" autocomplete="off">
+      <div id="filters" class="pt-3 lg:pt-5">
+        <div class="flex gap-2">
+          <input id="q" type="search" class="field" placeholder="Poste, entreprise, ville… (mots entiers)" aria-label="Recherche par mots entiers" autocomplete="off">
+          <button id="toggle-filters" class="action shrink-0 lg:hidden" aria-expanded="false" aria-controls="filter-panel">Filtres <span id="filter-count" class="hidden rounded-full bg-brand-400 px-1.5 font-bold tabular-nums text-zinc-950"></span></button>
         </div>
-        <div class="col-span-2 lg:col-span-7">
-          <span class="label" id="zone-label">Zone</span>
-          <div class="segments" role="group" aria-labelledby="zone-label" data-filter="zone">
-            <button data-value="">Toutes</button><button data-value="PACA">💙 PACA</button><button data-value="France">France</button><button data-value="International">Inter<span class="hidden sm:inline">national</span></button>
+        <div id="filter-panel" class="hidden grid-cols-2 gap-x-4 gap-y-3 pt-4 lg:grid lg:grid-cols-12">
+          <div class="col-span-2 lg:col-span-5">
+            <span class="label" id="zone-label">Zone</span>
+            <div class="segments" role="group" aria-labelledby="zone-label" data-filter="zone">
+              <button data-value="">Toutes</button><button data-value="PACA">💙 PACA</button><button data-value="France">France</button><button data-value="International">Inter<span class="hidden sm:inline">national</span></button>
+            </div>
           </div>
-        </div>
-        <div class="col-span-2 sm:col-span-1 lg:col-span-4">
-          <span class="label" id="period-label">Période</span>
-          <div class="segments" role="group" aria-labelledby="period-label" data-filter="period">
-            <button data-value="">Toutes</button><button data-value="target">🎯 Rentrée 2027</button>
+          <div class="col-span-2 sm:col-span-1 lg:col-span-4">
+            <span class="label" id="period-label">Période</span>
+            <div class="segments" role="group" aria-labelledby="period-label" data-filter="period">
+              <button data-value="">Toutes</button><button data-value="target">🎯 Rentrée 2027</button>
+            </div>
           </div>
-        </div>
-        <div class="col-span-2 sm:col-span-1 lg:col-span-3">
-          <span class="label" id="score-label">Score minimum</span>
-          <div class="segments" role="group" aria-labelledby="score-label" data-filter="score">
-            <button data-value="0">Tous</button><button data-value="7">≥ 7</button><button data-value="8">≥ 8</button><button data-value="9">≥ 9</button>
+          <div class="col-span-2 sm:col-span-1 lg:col-span-3">
+            <span class="label" id="score-label">Score minimum</span>
+            <div class="segments" role="group" aria-labelledby="score-label" data-filter="score">
+              <button data-value="0">Tous</button><button data-value="7">≥ 7</button><button data-value="8">≥ 8</button><button data-value="9">≥ 9</button>
+            </div>
           </div>
-        </div>
-        <div class="lg:col-span-3">
-          <label class="label" for="company">Entreprise</label>
-          <select id="company" class="field"><option value="">Toutes</option></select>
-        </div>
-        <div class="lg:col-span-2">
-          <label class="label" for="sort">Tri</label>
-          <select id="sort" class="field"><option value="score">Meilleur score</option><option value="recent">Plus récentes</option></select>
+          <div class="lg:col-span-2">
+            <label class="label" for="sector">Secteur</label>
+            <select id="sector" class="field" data-select="sector"><option value="">Tous</option></select>
+          </div>
+          <div class="lg:col-span-3">
+            <label class="label" for="place">Pays ou ville</label>
+            <input id="place" class="field" list="places" placeholder="Singapour, Milan…" autocomplete="off">
+            <datalist id="places"></datalist>
+          </div>
+          <div class="lg:col-span-2">
+            <label class="label" for="duration">Durée</label>
+            <select id="duration" class="field" data-select="duration">
+              <option value="">Toutes</option><option value="ideal">4 à 6 mois</option><option value="long">Plus de 6 mois</option>
+              <option value="short">Moins de 4 mois</option><option value="unknown">Non précisée</option>
+            </select>
+          </div>
+          <div class="lg:col-span-3">
+            <label class="label" for="company">Entreprise</label>
+            <select id="company" class="field" data-select="company"><option value="">Toutes</option></select>
+          </div>
+          <div id="sort-field" class="lg:col-span-2">
+            <label class="label" for="sort">Tri</label>
+            <select id="sort" class="field" data-select="sort"><option value="score">Meilleur score</option><option value="recent">Plus récentes</option></select>
+          </div>
+          <label class="col-span-2 flex min-h-10 cursor-pointer items-center gap-2 text-sm lg:col-span-12 lg:min-h-0">
+            <input id="no-end" type="checkbox" class="h-4 w-4 accent-brand-500"> Masquer les stages réservés aux fins d’études
+          </label>
         </div>
       </div>
-      <div class="flex min-h-10 items-center justify-between gap-3 pb-3">
+      <div id="hidden-companies" class="hidden pt-4"></div>
+      <div class="flex min-h-10 items-center justify-between gap-3 py-2">
         <p id="result-count" class="text-sm text-zinc-600 dark:text-zinc-400" aria-live="polite"></p>
-        <button id="reset" class="action hidden">Effacer les filtres</button>
+        <button id="reset" class="action hidden shrink-0">Effacer les filtres</button>
       </div>
       <div id="list" class="grid grid-cols-1 gap-3 md:grid-cols-2"></div>
       <div class="pt-6 text-center"><button id="more" class="btn hidden"></button></div>
@@ -112,7 +133,35 @@
 
     <section id="health-view" class="hidden py-5"></section>
   </main>
+
+  <div id="toast" class="fixed inset-x-4 bottom-4 z-10 mx-auto hidden max-w-md items-center justify-between gap-3 rounded-xl bg-zinc-900 px-4 py-3 text-sm text-white shadow-lg dark:bg-zinc-100 dark:text-zinc-900" role="status">
+    <span id="toast-text" class="min-w-0 break-words"></span>
+    <button id="toast-undo" class="shrink-0 rounded px-2 py-1 font-bold text-brand-400 underline underline-offset-2 dark:text-brand-700">Annuler</button>
+  </div>
+
+  <dialog id="settings" aria-labelledby="settings-title" class="m-auto w-[calc(100%-2rem)] max-w-lg rounded-xl border border-zinc-200 bg-white p-5 text-zinc-900 backdrop:bg-black/50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100">
+    <div class="flex items-center justify-between gap-3">
+      <h2 id="settings-title" class="text-lg font-bold">Réglages</h2>
+      <button id="close-settings" class="action w-10" aria-label="Fermer les réglages">✕</button>
+    </div>
+    <p id="settings-reason" class="mt-2 hidden rounded-lg bg-brand-50 px-3 py-2 text-sm dark:bg-brand-400/15"></p>
+    <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">Ces clés restent dans ce navigateur, sur cet appareil. N’en enregistre pas sur un ordinateur partagé.</p>
+    <form class="mt-5" data-secret="github">
+      <label class="flex items-center justify-between text-sm font-semibold" for="secret-github">Token GitHub <span data-state class="tag"></span></label>
+      <p class="mb-2 mt-1 text-xs text-zinc-600 dark:text-zinc-400">Pour « Lancer une collecte ». Crée un token <em>fine-grained</em> limité au dépôt <strong>bot_stage</strong>, avec le seul droit <strong>Actions : Read and write</strong>.
+        <a class="underline" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Créer le token ↗</a> · <a class="underline" href="https://github.com/theo-sysysysys/bot_stage/actions/workflows/scraper.yml" target="_blank" rel="noopener noreferrer">Lancer sans token, depuis GitHub ↗</a></p>
+      <div class="flex gap-2"><input id="secret-github" type="password" class="field" autocomplete="off" spellcheck="false" placeholder="github_pat_…"><button class="btn shrink-0">Enregistrer</button><button type="button" data-clear class="btn shrink-0">Effacer</button></div>
+    </form>
+    <form class="mt-5" data-secret="gemini">
+      <label class="flex items-center justify-between text-sm font-semibold" for="secret-gemini">Clé Gemini <span data-state class="tag"></span></label>
+      <p class="mb-2 mt-1 text-xs text-zinc-600 dark:text-zinc-400">Pour « Résumer (IA) ». Utilise une clé d’un autre projet que celle du bot, sinon les deux partagent le même quota.
+        <a class="underline" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Créer la clé ↗</a></p>
+      <div class="flex gap-2"><input id="secret-gemini" type="password" class="field" autocomplete="off" spellcheck="false" placeholder="Clé d’API"><button class="btn shrink-0">Enregistrer</button><button type="button" data-clear class="btn shrink-0">Effacer</button></div>
+    </form>
+  </dialog>
+
   <noscript><p class="p-6 text-center">JavaScript est nécessaire pour afficher les offres.</p></noscript>
+  <script src="logic.js" defer></script>
   <script src="app.js" defer></script>
 </body>
 </html>

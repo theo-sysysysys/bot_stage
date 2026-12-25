@@ -29,11 +29,11 @@ from urllib.parse import quote
 from ai_evaluator import GEMINI_MODEL, GeminiUnavailable, evaluate_job_with_gemini
 from ats_connectors import ENRICHERS, Http, RateLimitError, fetch_company, fetch_description, lane_of
 from browser_scrapers import worker
-from offers import (EXCLUDED, LOCATION_TIERS, OVER_30_DAYS, PARIS, TARGET, UNKNOWN, analysis_of, canonical_url, detect_start, final_note,
-                    fingerprint, is_match, location_from_title, location_tier, parse_date, parse_title,
+from offers import (EXCLUDED, LOCATION_TIERS, OVER_30_DAYS, PARIS, TARGET, UNKNOWN, analysis_of, canonical_url, countries_of,
+                    detect_start, final_note, fingerprint, is_match, location_from_title, location_tier, parse_date, parse_title,
                     rate_offer, utc_now, _norm_city)
-from site_export import (EMPTY_GRACE, STALE_GRACE, ZONES, date_fields, export_health, export_jobs, kept_records, load_health, offer_record,
-                         score_fields, sort_records, without_private)
+from site_export import (EMPTY_GRACE, STALE_GRACE, ZONES, company_fields, date_fields, export_health, export_jobs, kept_records,
+                         load_health, offer_record, public_summary, score_fields, sort_records, without_private)
 
 # --------------------------------------------------------------------------- configuration
 
@@ -632,6 +632,8 @@ def evaluate_with_ai(offers, now):
         rated += 1
         o["entry"].pop("ai_failures", None)
         o["entry"]["ai_score"] = result["score"]
+        if o["description"] and result.get("resume_poste"):
+            o["entry"]["role_summary"] = result["resume_poste"]     # public ; sans description, ce ne serait qu'une supposition
         o["ai"] = result                     # justification et lettre : en mémoire seulement, pour Slack
         rate(o)
         print(f"   {result['score']:>4g}/10  {o['title'][:80]} ({o['company']['name']})")
@@ -803,14 +805,16 @@ def run_scrape(targets, dry_run, use_ai=True):
         entry, analysis = o["entry"], o["analysis"]
         note = score_fields(o["score"], o["source"], o["rating"])
         if o["verdict"] == "kept":
-            records.append({**o["record"], "location": o["location"], "zone": ZONES[location_tier(o["location"])],
+            records.append({**o["record"], **company_fields(o["company"]), "location": o["location"],
+                            "countries": countries_of(o["location"]), "role_summary": public_summary(entry.get("role_summary")) or None,
+                            "zone": ZONES[location_tier(o["location"])],
                             "start_date": analysis["start"] or None, "start_status": analysis["status"],
                             "rentree_2027": analysis["status"] == TARGET, "duration": analysis["duration"] or None, **note, **date_fields(entry.get("posted"), o["record"].get("first_seen"), now_dt)})
             continue
         posted = entry.get("posted")
         first_seen = None if entry.get("baseline") else entry.get("first_seen")
         records.append(offer_record(o["company"], o["url"], o["title"], o["location"], analysis, note,
-                                    date_fields(posted, entry.get("first_seen"), now_dt, first_seen), now))
+                                    date_fields(posted, entry.get("first_seen"), now_dt, first_seen), now, entry.get("role_summary")))
     records = sort_records(records)
 
     ok = [r for r in results.values() if r["status"] == "ok"]
@@ -823,7 +827,7 @@ def run_scrape(targets, dry_run, use_ai=True):
             if "score" in entry:
                 entry["score"] = rate_entry(entry)[0]
         save_seen(seen)
-        export_jobs(records, now_dt)
+        export_jobs(records, now_dt, GEMINI_MODEL)
         health = export_health(results, TARGETS, now_dt)
         print(f"🌐 docs/jobs.json : {len(records)} offres actives, dont {sum(r['rentree_2027'] for r in records)} pour la rentrée "
               f"2027 et {sum(r['zone'] == 'PACA' for r in records)} en PACA")
