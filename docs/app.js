@@ -78,7 +78,8 @@ function visibleJobs() {
     j.score >= filters.score &&
     (!filters.company || j.company === filters.company) &&
     words.every(w => j._text.includes(w)));
-  const date = j => Date.parse(j.fresh_at || j.first_seen) || 0;
+  // « Plus de 30 jours » : date inconnue, au plus tard 30 jours avant la découverte
+  const date = j => (Date.parse(j.fresh_at || j.first_seen) || 0) - (j.published_approx ? 30 * DAY : 0);
   return list.sort(filters.sort === 'recent'
     ? (a, b) => date(b) - date(a) || b.score - a.score
     // À score égal : total de points non plafonné, puis rentrée 2027, puis PACA, puis les plus récentes
@@ -116,7 +117,9 @@ function card(j) {
   const days = j.gone ? 0 : j.unverified_days || 0;
   const unverified = days >= 1
     ? tag(`Non revérifiée depuis ${days} jour${days > 1 ? 's' : ''}`, 'bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-200') : '';
-  const published = j.published_at ? `Publiée ${ago(j.published_at)}` : j.first_seen ? `Repérée ${ago(j.first_seen)}` : '';
+  const old = j.older_than_year
+    ? tag(`⚠️ Publiée en ${new Date(j.published_at).getFullYear()} (> 1 an)`, 'bg-red-100 text-red-900 dark:bg-red-950 dark:text-red-200') : '';
+  const published = j.published_approx ? 'Publiée il y a plus de 30 jours' : j.published_at ? `Publiée ${ago(j.published_at)}` : j.first_seen ? `Repérée ${ago(j.first_seen)}` : '';
   const action = (what, icon, on, off) => {
     const active = marked(j.id, what);
     return `<button class="action" data-mark="${what}" aria-pressed="${active}">${icon} ${active ? on : off}</button>`;
@@ -136,7 +139,7 @@ function card(j) {
     <div class="mb-4 mt-3 flex flex-wrap items-center gap-1.5">
       ${j.gone ? tag('Offre retirée', 'bg-red-100 text-red-900 dark:bg-red-950 dark:text-red-200') : ''}
       ${!j.gone && isFresh(j) ? tag('Nouveau', 'bg-emerald-100 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-200') : ''}
-      ${start}${tag(zoneText, zoneCls)}${unverified}
+      ${start}${tag(zoneText, zoneCls)}${old}${unverified}
     </div>
     <div class="mt-auto flex flex-wrap items-center gap-1.5 border-t border-zinc-100 pt-3 dark:border-zinc-800">
       ${action('favorite', '⭐', 'Favori', 'Favori')}
@@ -184,12 +187,24 @@ function renderHealth() {
     ok: ['OK', 'bg-emerald-100 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-200'],
   };
   const s = health.summary;
-  const rows = [...health.scrapers].sort((a, b) => rank[a.status] - rank[b.status] || a.company.localeCompare(b.company, 'fr'));
+  const manual = health.scrapers.filter(r => r.status === 'manual').sort((a, b) => a.company.localeCompare(b.company, 'fr'));
+  const rows = health.scrapers.filter(r => r.status !== 'manual').sort((a, b) => rank[a.status] - rank[b.status] || a.company.localeCompare(b.company, 'fr'));
   view.innerHTML = `
     <p class="text-sm text-zinc-600 dark:text-zinc-400">Dernier passage ${esc(ago(health.generated_at))} :
       <strong class="text-zinc-900 dark:text-white">${s.ok} sites sur ${s.total}</strong> répondent normalement, ${s.error} en erreur, ${s.empty} sans aucune offre lue${s.postponed ? `, ${s.postponed} reporté${s.postponed > 1 ? 's' : ''} à un prochain passage` : ''}.
       ${Object.entries(s.by_error).map(([k, n]) => `${esc(/^\d+$/.test(k) ? 'HTTP ' + k : k)} : ${n}`).join(', ')}</p>
     <p class="mt-1 text-sm text-zinc-600 dark:text-zinc-400">Quand un site tombe ou attend son tour, ses dernières offres connues restent affichées jusqu’à 30 jours, avec la mention « Non revérifiée depuis X jours ».</p>
+    ${manual.length ? `
+    <h2 class="mt-5 font-semibold">À consulter à la main</h2>
+    <p class="mt-1 text-sm text-zinc-600 dark:text-zinc-400">Ces sites n’acceptent pas les robots : le bot ne les lit pas. Ouvre-les de temps en temps.</p>
+    <ul class="mt-2 grid gap-2">
+      ${manual.map(r => `
+      <li class="rounded-xl border border-zinc-200 bg-white px-4 py-3 text-sm dark:border-zinc-800 dark:bg-zinc-900">
+        <a class="font-medium underline" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener noreferrer">${esc(r.company)} ↗</a>
+        <span class="text-zinc-500 dark:text-zinc-400">${esc(r.message)}</span>
+      </li>`).join('')}
+    </ul>
+    <h2 class="mt-5 font-semibold">Sites lus par le bot</h2>` : ''}
     <ul class="mt-4 divide-y divide-zinc-200 rounded-xl border border-zinc-200 bg-white dark:divide-zinc-800 dark:border-zinc-800 dark:bg-zinc-900">
       ${rows.map(r => `
       <li class="flex flex-wrap items-center gap-x-3 gap-y-1 px-4 py-2.5 text-sm">

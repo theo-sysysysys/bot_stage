@@ -7,7 +7,7 @@ import json
 import re
 from urllib.parse import quote, unquote, urljoin, urlparse
 
-from offers import KEYWORDS, clean_location, join_location, plain_text, posted_iso
+from offers import KEYWORDS, VIE_RE, clean_location, join_location, plain_text, posted_iso
 
 
 USER_AGENT = (
@@ -237,9 +237,52 @@ def extract_head_api(s, t):
                                                                   [v for k, v in j.items() if isinstance(v, list)])}
             for j in data.get("data", [])}
 
+def vie_job(offer):
+    """Offre de Mon Volontariat International au format commun. L'intitulé ne dit pas « VIE » : on l'ajoute."""
+    kind = offer.get("missionType") or "VIE"
+    title = " ".join((offer.get("missionTitle") or "").split())
+    employer = " ".join((offer.get("organizationName") or "").split())
+    label = "" if VIE_RE.search(title) else "VIE – " if kind == "VIE" else "Volontariat international (VIA) – "
+    start = re.match(r"(\d{4})-(\d\d)", offer.get("missionStartDate") or "")
+    facts = (f"Date de début : {start.group(2)}/{start.group(1)}. " if start else "") + \
+            (f"Durée : {offer['missionDuration']} mois. " if offer.get("missionDuration") else "")
+    return {"title": f"{label}{title}" + (f" — {employer}" if employer else ""), "contract": kind,
+            "location": join_location((offer.get("cityName") or "").title(), (offer.get("countryName") or "").title()),
+            "posted": posted_iso(offer.get("creationDate")),
+            "description": facts + plain_text([offer.get("missionDescription"), offer.get("missionProfile")])}
+
+def extract_vie(s, t):
+    """Mon Volontariat International (Business France) : page publique, une recherche par mot-clé puis « Voir plus d'offres »."""
+    page = s.new_page()
+    # La page n'a besoin ni des images ni des polices
+    page.route("**/*", lambda r: r.abort() if r.request.resource_type in ("image", "font", "media") else r.continue_())
+    jobs, answered = {}, 0
+    for keyword in t["search_keywords"]:
+        total = None
+        for click in range(t.get("max_pages", 15)):
+            try:
+                with page.expect_response(lambda r: r.url.endswith("/Offers/search") and r.request.method == "POST", timeout=15_000) as answer:
+                    if click:
+                        # clic direct sur le bouton : le bandeau cookies, laissé sans réponse, recouvre la page
+                        page.locator("a.see-more-btn").evaluate("b => b.click()", timeout=5_000)
+                    else:
+                        page.goto(f"{t['url']}?query={quote(keyword)}", wait_until="domcontentloaded")
+                data = answer.value.json()
+            except Exception:
+                break
+            answered += 1
+            total = data.get("count") or 0
+            found = data.get("result") or []
+            jobs.update({f"{t['url'].rsplit('/', 1)[0]}/{o['id']}": vie_job(o) for o in found})
+            if not found or (click + 1) * len(found) >= total or len(found) < 6:
+                break
+    if not answered:
+        raise RuntimeError("La recherche d'offres VIE n'a pas répondu")
+    return jobs
+
 EXTRACTORS = {
     "links": extract_links, "lvmh_api": extract_lvmh_api, "porsche_api": extract_porsche_api,
-    "capgemini_api": extract_capgemini_api, "head_api": extract_head_api,
+    "capgemini_api": extract_capgemini_api, "head_api": extract_head_api, "vie": extract_vie,
 }
 
 def worker(target, out_queue):

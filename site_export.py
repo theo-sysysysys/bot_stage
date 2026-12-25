@@ -9,7 +9,7 @@ import re
 from datetime import timedelta
 from pathlib import Path
 
-from offers import TARGET, canonical_url, parse_date, parse_title, location_tier
+from offers import OVER_30_DAYS, TARGET, canonical_url, is_older_than_year, parse_date, parse_title, location_tier
 
 DOCS_DIR = Path(__file__).with_name("docs")
 JOBS_FILE = DOCS_DIR / "jobs.json"
@@ -25,7 +25,18 @@ ZONES = {"paca": "PACA", "france": "France", "international": "International", "
 def job_id(url):
     return hashlib.sha1(canonical_url(url).encode("utf-8")).hexdigest()[:12]
 
-def offer_record(company, url, title, location, analysis, score, published_at, first_seen, fresh_at, checked_at):
+def date_fields(posted, first_seen, now, discovered=None):
+    """Dates publiques d'une offre. `discovered` : date de découverte, si l'offre est vraiment nouvelle pour le bot.
+
+    « Plus de 30 jours » n'est pas une date : published_at reste vide et published_approx vaut "30+".
+    """
+    over_30 = posted == OVER_30_DAYS
+    exact = None if over_30 else posted or None
+    return {"published_at": exact, "published_approx": OVER_30_DAYS if over_30 else None,
+            "older_than_year": is_older_than_year(exact, now), "first_seen": first_seen,
+            "fresh_at": None if over_30 else exact or discovered}
+
+def offer_record(company, url, title, location, analysis, score, dates, checked_at):
     clean_title = parse_title(title)[0]
     return {
         "id": job_id(url), "title": clean_title, "company": company["name"], "sector": company["sector"],
@@ -33,8 +44,7 @@ def offer_record(company, url, title, location, analysis, score, published_at, f
         "start_date": analysis["start"] or None, "start_status": analysis["status"],
         "rentree_2027": analysis["status"] == TARGET,
         "duration": analysis["duration"] or None, **score,
-        "published_at": published_at, "first_seen": first_seen, "fresh_at": fresh_at,
-        "checked_at": checked_at, "unverified_days": 0, "url": url,
+        **dates, "checked_at": checked_at, "unverified_days": 0, "url": url,
     }
 
 def _read(path, default):
@@ -100,6 +110,11 @@ def export_health(results, companies, now):
     stamp = now.isoformat(timespec="seconds")
     scrapers = []
     for c in companies:
+        if c.get("manual"):                  # fermé aux robots : un lien à ouvrir soi-même, ni erreur ni site vide
+            scrapers.append({"company": c["name"], "sector": c["sector"], "source": "lien", "status": "manual", "error": None,
+                             "message": c["reason"], "url": c["url"], "analyzed": 0, "matched": 0, "seconds": 0,
+                             "checked_at": None, "tried_at": None, "last_ok": None, "failures": 0})
+            continue
         old, r = previous.get(c["name"], {}), results.get(c["name"])
         if r is None:
             if old:
@@ -126,7 +141,7 @@ def export_health(results, companies, now):
     for x in scrapers:
         if x["error"]:
             kinds[x["error"]] = kinds.get(x["error"], 0) + 1
-    summary = {"total": len(scrapers), "ok": count("ok"), "empty": count("empty"), "error": count("error"),
+    summary = {"total": len(scrapers) - count("manual"), "manual": count("manual"), "ok": count("ok"), "empty": count("empty"), "error": count("error"),
                "postponed": count("postponed"), "by_error": kinds}
     _write(HEALTH_FILE, {"generated_at": stamp, "summary": summary, "scrapers": scrapers})
     return summary

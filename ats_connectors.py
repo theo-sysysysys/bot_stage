@@ -8,7 +8,9 @@ ne donnent pas la description dans leurs listes : `ENRICHERS` la récupère, off
 """
 
 import gzip
+import html
 import json
+import re
 import threading
 import time
 import urllib.error
@@ -16,9 +18,9 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
-from urllib.parse import quote, urlencode
+from urllib.parse import quote, unquote, urlencode
 
-from offers import KEYWORD_RE, clean_location, join_location, plain_text, posted_iso
+from offers import EXCLUDE_RE, KEYWORD_RE, VIE_RE, clean_location, join_location, plain_text, posted_iso
 
 TIMEOUT_S = 25
 RETRY_STATUS = {429, 500, 502, 503, 504}
@@ -29,7 +31,8 @@ WORKDAY_MAX_WAIT_S = 480        # attente totale après des refus Workday, sur t
 MAX_RETRY_AFTER_S = 120         # si le serveur demande d'attendre plus longtemps, on renonce pour ce passage
 # Écart minimal entre deux requêtes vers une même « voie ». Workday limite par adresse IP et par datacenter,
 # toutes entreprises confondues : sans cadence commune, la plupart des portails répondent 429.
-MIN_INTERVAL_S = {"workday": 2.2, "workable": 2.0, "smartrecruiters": 0.12}
+# tal.net demande 10 s entre deux pages dans son robots.txt.
+MIN_INTERVAL_S = {"workday": 2.2, "workable": 2.0, "smartrecruiters": 0.12, "talnet": 10.0, "sitemap": 0.5}
 USER_AGENT = "Mozilla/5.0 (compatible; job-watcher/2.0)"
 
 class RateLimitError(RuntimeError):
@@ -201,7 +204,7 @@ def fetch_workday(http, c):
                     "title": p["title"], "contract": "", "location": join_location(location, c.get("location_suffix")),
                     "posted": posted_iso(p.get("postedOn"))}
             # Résultats triés par pertinence : une page sans aucun stage annonce la fin des résultats utiles
-            if not any(KEYWORD_RE.search(p["title"]) for p in postings):
+            if not any(KEYWORD_RE.search(p["title"]) or VIE_RE.search(p["title"]) for p in postings):
                 break
             offset += 20
     return jobs
@@ -236,14 +239,83 @@ def fetch_personio(http, c):
                 "description": plain_text([v.text for v in pos.iter("value")])}
             for pos in ET.fromstring(http.request(f"{base}/xml")).iter("position")}
 
+def fetch_successfactors(http, c):
+    """Portails SAP SuccessFactors : flux public /sitemal.xml, toutes les offres avec leur description (pas de date)."""
+    google = "{http://base.google.com/ns/1.0}"
+    jobs = {}
+    for item in ET.fromstring(http.request(f"https://{c['host']}/sitemal.xml")).iter("item"):
+        place = " ".join((item.findtext(f"{google}location") or "").split())
+        title = " ".join((item.findtext("title") or "").split()).removesuffix(f"({place})").strip()
+        jobs[item.findtext("link").strip()] = {
+            "title": title, "contract": "", "location": clean_location(place), "posted": "",
+            "description": plain_text(item.findtext("description"))}
+    return jobs
+
+def fetch_teamtailor(http, c):
+    """Flux public /jobs.rss. "host" : domaine du site carrières."""
+    tt = "{https://teamtailor.com/locations}"
+    jobs = {}
+    for item in ET.fromstring(http.request(f"https://{c['host']}/jobs.rss")).iter("item"):
+        place = item.find(f".//{tt}location")
+        city, country = ((place.findtext(f"{tt}{k}") or "" for k in ("city", "country")) if place is not None else ("", ""))
+        published = item.findtext("pubDate")
+        jobs[item.findtext("link").strip()] = {
+            "title": " ".join((item.findtext("title") or "").split()), "contract": "", "location": join_location(city, country),
+            "posted": posted_iso(parsedate_to_datetime(published).isoformat()) if published else "",
+            "description": plain_text(item.findtext("description"))}
+    return jobs
+
+_TALNET_OFFER_RE = re.compile(r'(?s)<a class="subject" href="([^"]+/opp/[^"]+)">(.*?)</a>(.*?)(?=<a class="subject"|\Z)')
+
+def fetch_talnet(http, c):
+    """Tableaux d'offres publics tal.net. "boards" : un chemin par région."""
+    jobs = {}
+    for board in c["boards"]:
+        page = http.request(f"https://{c['host']}{board}", lane=f"talnet:{c['host']}", interval=MIN_INTERVAL_S["talnet"])
+        for url, title, rest in _TALNET_OFFER_RE.findall(page):
+            place = re.search(r"(?s)Location:</span>(.*?)</div>", rest)
+            jobs[html.unescape(url)] = {"title": plain_text(title), "contract": "", "posted": "",
+                                        "location": clean_location(plain_text(place.group(1)) if place else "")}
+    if not jobs:
+        raise RuntimeError("Aucune offre reconnue sur les tableaux tal.net")
+    return jobs
+
+def fetch_sitemap(http, c):
+    """Site sans API : offres listées dans sitemap.xml, puis page de chaque stage lue dans son bloc JobPosting.
+
+    "link_pattern" capture la ville puis l'intitulé dans l'adresse. "suffix" complète le lieu.
+    """
+    pattern, jobs = re.compile(c["link_pattern"]), {}
+    slug = lambda text: unquote(text).replace("-", " ").strip()
+    for url in map(html.unescape, re.findall(r"<loc>\s*(.*?)\s*</loc>", http.request(f"https://{c['host']}/sitemap.xml"))):
+        m = pattern.search(url)
+        if m:
+            jobs[url] = {"title": slug(m.group(2)).capitalize(), "contract": "", "posted": "",
+                         "location": join_location(slug(m.group(1)).title(), c.get("suffix"))}
+    todo = [u for u, j in jobs.items() if KEYWORD_RE.search(j["title"]) and not EXCLUDE_RE.search(j["title"])]
+    failures = 0
+    for url in todo[:MAX_DETAILS["sitemap"]]:
+        try:
+            page = http.request(url, lane=f"sitemap:{c['host']}", interval=MIN_INTERVAL_S["sitemap"])
+            data = json.loads(re.search(r'(?s)<script[^>]*application/ld\+json[^>]*>(.*?)</script>', page).group(1), strict=False)
+            jobs[url].update(title=plain_text(data.get("title")) or jobs[url]["title"], posted=posted_iso(data.get("datePosted")),
+                             description=plain_text(data.get("description")))
+            failures = 0
+        except Exception:
+            failures += 1                    # l'adresse donne déjà l'intitulé et la ville
+            if failures == 3:
+                break
+    return jobs
+
 CONNECTORS = {
     "greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby, "smartrecruiters": fetch_smartrecruiters,
     "workable": fetch_workable, "workday": fetch_workday, "recruitee": fetch_recruitee, "pinpoint": fetch_pinpoint,
-    "personio": fetch_personio,
+    "personio": fetch_personio, "successfactors": fetch_successfactors, "teamtailor": fetch_teamtailor,
+    "talnet": fetch_talnet, "sitemap": fetch_sitemap,
 }
 ENRICHERS = {"smartrecruiters": enrich_smartrecruiters, "workday": enrich_workday}
 # Descriptions récupérées au plus par entreprise et par passage ; le reste suit aux passages suivants
-MAX_DETAILS = {"smartrecruiters": 60, "workday": 12}
+MAX_DETAILS = {"smartrecruiters": 60, "workday": 12, "sitemap": 60}
 
 def lane_of(company):
     """Les portails Workday partagent une limite de débit : une seule file, l'un après l'autre."""

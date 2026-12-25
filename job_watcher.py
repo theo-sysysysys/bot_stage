@@ -29,10 +29,10 @@ from urllib.parse import quote
 from ai_evaluator import GEMINI_MODEL, GeminiUnavailable, evaluate_job_with_gemini
 from ats_connectors import ENRICHERS, Http, RateLimitError, fetch_company, fetch_description, lane_of
 from browser_scrapers import worker
-from offers import (EXCLUDED, LOCATION_TIERS, PARIS, TARGET, UNKNOWN, analysis_of, canonical_url, detect_start, final_note,
+from offers import (EXCLUDED, LOCATION_TIERS, OVER_30_DAYS, PARIS, TARGET, UNKNOWN, analysis_of, canonical_url, detect_start, final_note,
                     fingerprint, is_match, location_from_title, location_tier, parse_date, parse_title,
                     rate_offer, utc_now, _norm_city)
-from site_export import (EMPTY_GRACE, STALE_GRACE, ZONES, export_health, export_jobs, kept_records, load_health, offer_record,
+from site_export import (EMPTY_GRACE, STALE_GRACE, ZONES, date_fields, export_health, export_jobs, kept_records, load_health, offer_record,
                          score_fields, sort_records, without_private)
 
 # --------------------------------------------------------------------------- configuration
@@ -58,6 +58,7 @@ RECAP_WINDOW = timedelta(hours=24)
 WEEKLY_WINDOW = timedelta(days=7)
 RECAP_HOUR = 20
 
+# "manual": true dans companies.json : site fermé aux robots, jamais interrogé, affiché comme lien à consulter
 TARGETS = json.loads(Path(__file__).with_name("companies.json").read_text(encoding="utf-8"))
 HTTP = Http()                   # partagé par tout le passage : un blocage Workday vaut aussi pour les descriptions à la demande
 
@@ -72,6 +73,8 @@ def workday_rotation(targets, health):
     """
     def last_try(t):
         h = health.get(t["name"], {})
+        if h.get("source", "workday") != "workday":          # connecteur changé : son ancien état ne compte pas
+            return ""
         return h.get("tried_at") or h.get("last_ok") or ""   # jamais lu : en premier
     workday = sorted((t for t in targets if t.get("ats") == "workday"), key=last_try)
     return [t for t in targets if t.get("ats") != "workday"] + workday[:WORKDAY_BATCH], workday[WORKDAY_BATCH:]
@@ -164,8 +167,32 @@ def load_seen():
         entry["fingerprint"] = fingerprint(entry.get("company") or "?", title, location)
         if str(entry.get("justification", "")).startswith(("Pas d'API", "Erreur API")):
             entry.pop("score", None)         # notes par défaut (10 ou 8) attribuées sans que l'IA ait répondu
+    workday = {t["name"] for t in TARGETS if t.get("ats") == "workday"}
+    for entry in data.values():
+        if entry.get("company") in workday and false_30_days(entry):
+            entry["posted"] = OVER_30_DAYS
     # Une justification écrite par une ancienne version du bot est effacée ici
     return expire({url: without_private(entry) for url, entry in data.items()}, utc_now())
+
+# Passage du 23/12/2026 qui a daté d'un coup les offres Workday déjà connues : 30 jours plus tôt, faute de mieux
+FALSE_DATES_WINDOW = ("2026-11-23T09:40", "2026-11-23T10:20")
+
+def false_30_days(entry):
+    """Date calculée à partir de « Posted 30+ Days Ago » par une ancienne version : 30 jours pile avant la découverte.
+
+    Workday ne donne que des durées : sa date enregistrée vaut toujours « passage moins N jours ».
+    """
+    posted, found = entry.get("posted") or "", parse_date(entry.get("first_seen"))
+    if FALSE_DATES_WINDOW[0] <= posted <= FALSE_DATES_WINDOW[1]:
+        return True
+    date = parse_date(posted)
+    return bool(date and found) and abs(found - date - timedelta(days=30)) < timedelta(hours=1)
+
+def reference_date(posted, found, now):
+    """Date qui sert à deviner l'année d'un mois cité seul : publication, ou au plus tard 30 jours avant la découverte."""
+    if posted == OVER_30_DAYS:
+        return (parse_date(found) or now) - timedelta(days=30)
+    return parse_date(posted) or now
 
 def expire(seen, now):
     """Oublie les offres que plus aucun site n'affiche depuis 150 jours : rouvertes, elles redeviennent nouvelles.
@@ -290,7 +317,7 @@ def slack_link(url, title):
     return f"<{url}|{slack_escape(' '.join(title.split())).replace('|', '-')}>"
 
 SECTOR_EMOJIS = {"Luxe": "💎", "Auto": "🏎️", "F1": "🏁", "Sport": "🏆", "Conseil": "📈",
-                 "Big 4": "💼", "Institutions": "🏛️", "Finance": "🏦", "Tech": "💻", "Industrie": "🏭",
+                 "Big 4": "💼", "Institutions": "🏛️", "Finance": "🏦", "Tech": "💻", "Industrie": "🏭", "Transport": "🚢",
                  "Hôtellerie": "🏨"}
 
 def format_score(score):
@@ -499,7 +526,7 @@ def run_recap(dry_run):
         payload = {"text": f"📋 Récap du {today} — aucune nouvelle offre",
                    "blocks": [{"type": "section", "text": {"type": "mrkdwn", "text":
                                f"📋 *Récap du {today}* — aucune nouvelle offre ces dernières 24 h. "
-                               f"Le bot surveille toujours {len(TARGETS)} entreprises ✅"}}]}
+                               f"Le bot surveille toujours {sum(not t.get('manual') for t in TARGETS)} entreprises ✅"}}]}
     return 0 if slack_send(payload, dry_run) else 1
 
 def analyse(job, cached, now):
@@ -510,26 +537,29 @@ def analyse(job, cached, now):
     if "description" not in job and cached and cached.get("described"):
         return {k: v for k, v in cached.items() if k != "base"}
     return {"v": ANALYSIS_VERSION, "described": "description" in job,
-            **analysis_of(job["title"], job.get("description", ""), parse_date(job.get("posted")) or now)}
+            **analysis_of(job["title"], job.get("description", ""), reference_date(job.get("posted"), job.get("first_seen"), now))}
 
 def rate_entry(entry):
     """(note, source, détail) d'une offre en mémoire, avec les règles actuelles."""
     title, location = legacy_location(entry)
     sector = next((t["sector"] for t in TARGETS if t["name"] == entry.get("company")), "")
-    analysis = entry.get("analysis") or analyse({"title": title, "posted": entry.get("posted")}, None, utc_now())
-    rating = rate_offer(title, location, entry.get("company") or "", sector, analysis)
+    analysis = entry.get("analysis") or analyse({"title": title, "posted": entry.get("posted"), "first_seen": entry.get("first_seen")},
+                                                None, utc_now())
+    rating = rate_offer(title, location, entry.get("company") or "", sector, analysis, entry.get("posted"))
     return *final_note(rating, analysis["status"], entry.get("ai_score")), rating
 
 def rate(offer):
     """Met à jour la note d'une offre du passage (règles, plafond, note de l'IA si elle existe)."""
     entry, company = offer["entry"], offer["company"]
-    offer["rating"] = rate_offer(offer["title"], offer["location"], company["name"], company["sector"], offer["analysis"])
+    offer["rating"] = rate_offer(offer["title"], offer["location"], company["name"], company["sector"], offer["analysis"],
+                                 entry.get("posted"))
     offer["score"], offer["source"] = final_note(offer["rating"], offer["analysis"]["status"], entry.get("ai_score"))
     entry["score"] = offer["score"]
 
 def read_description(offer, now):
     """Va chercher la description manquante (Workday, SmartRecruiters), puis refait l'analyse et la note."""
-    job = {"title": offer["title"], "location": offer["location"], "posted": offer["entry"].get("posted")}
+    job = {"title": offer["title"], "location": offer["location"], "posted": offer["entry"].get("posted"),
+           "first_seen": offer["entry"].get("first_seen")}
     job["description"] = offer["description"] = fetch_description(HTTP, offer["company"], offer["url"], job)
     offer["location"] = offer["entry"]["location"] = job["location"]
     offer["analysis"] = offer["entry"]["analysis"] = analyse(job, None, now)
@@ -609,6 +639,9 @@ def evaluate_with_ai(offers, now):
     print(f"🤖 Gemini : {rated} offres notées, {left} en attente" + (f", dont {unread} sans description lisible" if unread else "")
           + (f". Arrêt : {stop}" if stop else "") + (". Reprise au prochain passage, les mieux classées d'abord." if left else "."))
 
+def exact_date(posted):
+    return "" if posted in (None, OVER_30_DAYS) else posted
+
 def deduplicate(offers):
     """Même entreprise, même intitulé, même ville : on ne montre que l'annonce la plus récente."""
     best, new = {}, set()
@@ -616,7 +649,7 @@ def deduplicate(offers):
         key = fingerprint(o["company"]["name"], o["title"], o["location"])
         if o["verdict"] == "new":
             new.add(key)
-        if key not in best or (o["entry"].get("posted") or "") > (best[key]["entry"].get("posted") or ""):
+        if key not in best or exact_date(o["entry"].get("posted")) > exact_date(best[key]["entry"].get("posted")):
             best[key] = o
     for key in new:
         best[key]["verdict"] = "new"         # découverte en double au même passage : une alerte, pas zéro
@@ -655,6 +688,8 @@ def notify_pepites(offers, dry_run):
 def run_scrape(targets, dry_run, use_ai=True):
     global HTTP
     HTTP = Http()
+    everything = len(targets) == len(TARGETS)
+    targets = [t for t in targets if not t.get("manual")]
     seen = load_seen()
     index = SeenIndex(seen)
     now_dt = utc_now()
@@ -676,7 +711,7 @@ def run_scrape(targets, dry_run, use_ai=True):
         if not cached.get("described") and company["ats"] != "workday":
             return True
         location = job.get("location") or location_from_title(job["title"])
-        return not rate_offer(job["title"], location, company["name"], company["sector"])["eliminated"]
+        return not rate_offer(job["title"], location, company["name"], company["sector"], posted=job.get("posted"))["eliminated"]
 
     selected, waiting = workday_rotation(targets, health)
     results = {t["name"]: {"status": "postponed", "message": "Reporté : lu à tour de rôle avec les autres portails Workday",
@@ -705,7 +740,8 @@ def run_scrape(targets, dry_run, use_ai=True):
                 url = info
                 entry = seen[url]
                 entry["location"] = location = location or entry.get("location") or ""
-                entry["posted"] = entry.get("posted") or job.get("posted") or None
+                # Une date exacte déjà connue vaut mieux que « plus de 30 jours »
+                entry["posted"] = exact_date(entry.get("posted")) or job.get("posted") or entry.get("posted") or None
                 verdict = "seen"
             else:
                 original = seen.get(info, {}) if verdict == "republished" else {}
@@ -720,7 +756,7 @@ def run_scrape(targets, dry_run, use_ai=True):
                     verdict = "baseline"
                 index.add(url, name, job["title"], location)
             entry["last_seen"] = today
-            entry["analysis"] = analysis = analyse(job, entry.get("analysis"), now_dt)
+            entry["analysis"] = analysis = analyse({**job, "first_seen": entry.get("first_seen")}, entry.get("analysis"), now_dt)
             if analysis["status"] == EXCLUDED:
                 entry["skipped"] = "date"
                 excluded += 1
@@ -747,10 +783,11 @@ def run_scrape(targets, dry_run, use_ai=True):
     kept = []
     for record in kept_records(unavailable, now_dt):
         entry = seen.get(record.get("url")) or {"title": record["title"], "location": record.get("location") or "",
-                                                "posted": record.get("published_at")}
+                                                "posted": record.get("published_at") or record.get("published_approx")}
         title, location = legacy_location(entry)
         location = location or record.get("location") or ""
-        analysis = analyse({"title": title, "posted": entry.get("posted")}, entry.get("analysis"), now_dt)
+        analysis = analyse({"title": title, "posted": entry.get("posted"), "first_seen": entry.get("first_seen")},
+                           entry.get("analysis"), now_dt)
         kept.append({"company": by_name[record["company"]], "url": record.get("url") or "", "title": title, "location": location,
                      "entry": entry, "analysis": analysis, "verdict": "kept", "description": "", "record": record})
 
@@ -768,12 +805,12 @@ def run_scrape(targets, dry_run, use_ai=True):
         if o["verdict"] == "kept":
             records.append({**o["record"], "location": o["location"], "zone": ZONES[location_tier(o["location"])],
                             "start_date": analysis["start"] or None, "start_status": analysis["status"],
-                            "rentree_2027": analysis["status"] == TARGET, "duration": analysis["duration"] or None, **note})
+                            "rentree_2027": analysis["status"] == TARGET, "duration": analysis["duration"] or None, **note, **date_fields(entry.get("posted"), o["record"].get("first_seen"), now_dt)})
             continue
         posted = entry.get("posted")
         first_seen = None if entry.get("baseline") else entry.get("first_seen")
         records.append(offer_record(o["company"], o["url"], o["title"], o["location"], analysis, note,
-                                    posted, entry.get("first_seen"), posted or first_seen, now))
+                                    date_fields(posted, entry.get("first_seen"), now_dt, first_seen), now))
     records = sort_records(records)
 
     ok = [r for r in results.values() if r["status"] == "ok"]
@@ -791,7 +828,7 @@ def run_scrape(targets, dry_run, use_ai=True):
         print(f"🌐 docs/jobs.json : {len(records)} offres actives, dont {sum(r['rentree_2027'] for r in records)} pour la rentrée "
               f"2027 et {sum(r['zone'] == 'PACA' for r in records)} en PACA")
         print(f"🩺 docs/health.json : {health['ok']} ok · {health['empty']} vides · {health['postponed']} reportés · {health['error']} en erreur {health['by_error']}")
-        if len(targets) == len(TARGETS):
+        if everything:
             record_run({"at": now, "sites": len(results), "errors": len(results) - len(ok) - postponed, "postponed": postponed,
                         "analyzed": sum(r["analyzed"] for r in ok), "matched": sum(r["matched"] for r in ok),
                         "new": sum(r["new"] for r in ok), "skipped": sum(r["excluded"] for r in ok)})
@@ -831,7 +868,7 @@ def weekly_report(seen, runs, now):
     header = f"📊 Bilan hebdo du {period}"
     blocks = [{"type": "header", "text": {"type": "plain_text", "text": header, "emoji": True}},
               {"type": "context", "elements": [{"type": "mrkdwn", "text":
-               f"Veille de {len(TARGETS)} entreprises · offres découvertes entre le "
+               f"Veille de {sum(not t.get('manual') for t in TARGETS)} entreprises · offres découvertes entre le "
                f"{since.astimezone(PARIS):%d/%m %Hh} et le {until.astimezone(PARIS):%d/%m %Hh} (Paris)"}]},
               {"type": "divider"}]
 

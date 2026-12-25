@@ -135,6 +135,8 @@ FINANCE = {
     "secteurs_acceptes": ["horlogerie", "luxe"], "zones_acceptees": ["singapour", "londres", "international"],
     "points_exception": 2, "label_exception": "finance dans le luxe à l'international",
 }
+# Une annonce si ancienne est le plus souvent oubliée ou permanente. Seules les dates exactes comptent.
+ANCIENNETE = {"label": "publiée > 1 an", "jours": 365}
 LANGUES = {
     "label": "langue exigée",
     "langues": {

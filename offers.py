@@ -19,12 +19,19 @@ MATCH_CONTRACT_TYPE = False
 MATCH_ONLY_KEYWORDS = ["stages", "stagiaire", "stagiaires", "interns", "internships", "cesure", "gap year",
                        "praktikum", "praktikant", "praktikantin", "stagista", "tirocinio", "prácticas"]
 KEYWORD_RE = re.compile(r"\b(" + "|".join(map(re.escape, KEYWORDS + MATCH_ONLY_KEYWORDS)) + r")\b", re.IGNORECASE)
+# Volontariat International en Entreprise. En capitales, « VIE » est aussi un mot courant : « qualité de VIE », « VIE scolaire »
+VIE_RE = re.compile(
+    r"(?<!DE )(?<!LA )(?<!EN )(?<!SA )(?<!UNE )(?<!NON )(?<!NON-)(?<!ASSURANCE )(?<!ASSURANCE-)(?<!EPARGNE )(?<!ÉPARGNE )(?<!\w)"
+    r"V\.?I\.?E\b(?!\s*(?:&|SCOLAIRE|ASSOCIATIVE|[EÉ]TUDIANTE|PRIV[EÉ]E|PROFESSIONNELLE|SOCIALE|LOCALE|AU |DE |DES |DU ))"
+    r"|(?i:\bvolont(?:ariat|aire) international\b)")
+PERMANENT_RE = re.compile(r"(?i)\b(cdi|cdd|permanent|fixed[- ]term|contrat à durée)\b")
 EXCLUDE_RE = re.compile(r"\b(" + "|".join(map(re.escape, EXCLUDE)) + r")", re.IGNORECASE)
 
 # --------------------------------------------------------------------------- nettoyage du texte
 
 def clean_location(text):
     text = " ".join(str(text or "").replace("\xa0", " ").split())
+    text = re.sub(r"\bFR?-\d{5}\b\s*(.*)", r"\1, FR", text)      # « F-60200 Compiègne » : le code postal dit le pays
     if re.search(r"(?i)^(available in )?\d+ (locations?|lieux|standorte|emplacements)( available)?$", text):
         return ""
     text = re.sub(r"(?i)\s*\+\s*\d+\s*(more|autres?|weitere)\W*$", "", text)
@@ -64,6 +71,8 @@ def is_match(url, job):
     title = job["title"]
     if EXCLUDE_RE.search(title):
         return False
+    if VIE_RE.search(title) and not PERMANENT_RE.search(f"{title} {job.get('contract', '')}"):
+        return True
     path = unquote(urlparse(url).path).replace("_", " ").replace("-", " ")
     if STAGE_OR_WORK_STUDY_RE.search(f"{title} {path}"):
         return True
@@ -103,13 +112,53 @@ FRANCE_PLACES = [
     "rouen", "le havre", "caen", "reims", "metz", "nancy", "besancon", "limoges", "poitiers", "angers", "brest",
     "le mans", "amiens", "perpignan", "nimes", "pau", "bayonne", "biarritz", "la rochelle", "chamonix",
     "compiegne", "verneuil en halatte", "chateauneuf sur isere", "vendome", "cognac", "epernay", "ay", "saint jean de braye", "gien", "chartres", "evreux", "troyes",
+    # Île-de-France
+    "fontainebleau", "maisons alfort", "montigny le bretonneux", "neuilly", "pre saint gervais", "creteil", "vincennes",
+    "charenton le pont", "vitry sur seine", "villejuif", "arcueil", "cachan", "gentilly", "malakoff", "montrouge", "chatillon",
+    "clamart", "meudon", "bagneux", "antony", "asnieres sur seine", "bois colombes", "la garenne colombes", "suresnes",
+    "argenteuil", "aubervilliers", "bagnolet", "drancy", "villepinte", "tremblay en france", "noisy le grand", "poissy",
+    "saint germain en laye", "le chesnay", "plaisir", "trappes", "elancourt", "palaiseau", "saclay", "gif sur yvette", "les ulis",
+    "evry", "corbeil essonnes", "melun", "meaux", "chessy", "serris", "bussy saint georges", "torcy", "pontoise", "rungis", "orly",
+    # Hauts-de-France, Normandie, Grand Est
+    "chamant", "le meux", "venette", "chantilly", "senlis", "creil", "beauvais", "roubaix", "tourcoing", "villeneuve d ascq",
+    "marcq en baroeul", "marcq en bar ul", "wasquehal", "croix", "dunkerque", "calais", "valenciennes", "arras", "lens", "douai", "saint quentin",
+    "cherbourg", "sandouville", "alencon", "mulhouse", "colmar", "charleville mezieres", "epinal", "thionville", "haguenau",
+    # Ouest et Centre
+    "saint gregoire", "cesson sevigne", "vannes", "lorient", "quimper", "saint brieuc", "saint malo", "saint nazaire", "saint herblain",
+    "cholet", "la roche sur yon", "niort", "angouleme", "blois", "bourges", "chateauroux",
+    # Sud-Ouest, Occitanie
+    "labege", "colomiers", "albi", "castres", "montauban", "tarbes", "agen", "perigueux", "carcassonne", "narbonne", "beziers",
+    "sete", "ales", "thuir", "talence", "begles",
+    # Auvergne-Rhône-Alpes, Bourgogne
+    "courchevel", "meribel", "val d isere", "megeve", "chambery", "aix les bains", "annemasse", "archamps", "saint etienne", "roanne",
+    "venissieux", "ecully", "limonest", "saint priest", "echirolles", "meylan", "oyonnax", "bourg en bresse", "chalon sur saone",
+    "macon", "auxerre", "belfort", "montbeliard", "ajaccio", "bastia",
+    # Régions et départements sans homonyme étranger
+    "hauts de france", "normandie", "grand est", "bretagne", "pays de la loire", "centre val de loire", "nouvelle aquitaine",
+    "occitanie", "auvergne", "bourgogne", "franche comte", "corse", "hauts de seine", "seine saint denis", "val de marne", "val d oise",
+    "seine et marne", "yvelines", "essonne", "oise", "pas de calais", "seine maritime", "calvados", "bas rhin", "haut rhin",
+    "ille et vilaine", "finistere", "morbihan", "cotes d armor", "loire atlantique", "maine et loire", "vendee", "gironde",
+    "haute garonne", "herault", "savoie", "haute savoie", "isere", "puy de dome",
+    # Outre-mer
+    "guadeloupe", "martinique", "guyane", "mayotte", "la reunion", "saint barthelemy", "french overseas",
 ]
-_PLACES_RE = {tier: re.compile(r"\b(" + "|".join(map(re.escape, places)) + r")\b")
+_PLACES_RE = {tier: re.compile(r"\b(?<!new )(" + "|".join(map(re.escape, places)) + r")\b")
               for tier, places in (("paca", PACA_PLACES), ("france", FRANCE_PLACES))}
 # Grandes villes étrangères, pour reconnaître une offre ouverte à la fois en France et ailleurs
 _FOREIGN_RE = re.compile(r"\b(london|londres|singapore|singapour|new york|san francisco|hong kong|dubai|zurich|geneva|geneve"
                          r"|milan|milano|madrid|barcelona|berlin|munich|frankfurt|amsterdam|brussels|bruxelles|dublin|tokyo"
                          r"|shanghai|sydney|toronto|budapest|luxembourg|casablanca)\b")
+# Pays et États étrangers : « Paris, Texas » ou « Brest, Belarus » ne sont pas en France
+_FOREIGN_COUNTRY_RE = re.compile(
+    r"\b(united states|usa|etats unis|united kingdom|gbr|england|scotland|royaume uni|angleterre|ireland|irlande|germany|deutschland|allemagne"
+    r"|austria|autriche|switzerland|suisse|schweiz|che|belgium|belgique|netherlands|pays bas|spain|espagne|portugal|italy|italia|italie"
+    r"|poland|pologne|belarus|bielorussie|romania|roumanie|canada|quebec|ontario|mexico|mexique|brazil|bresil|china|chine|japan|japon"
+    r"|india|inde|morocco|maroc|tunisia|tunisie|algeria|algerie|senegal|cote d ivoire|cameroun|australia|australie|texas|tennessee"
+    r"|kentucky|louisiana|illinois|missouri|minnesota)\b")
+# Codes à deux lettres qui ne désignent pas l'étranger : la France, ses territoires, et « XX » (inconnu)
+_FRENCH_CODES = {"FR", "XX", "GP", "MQ", "GF", "RE", "YT", "BL", "MF", "PM", "NC", "PF"}
+_DEPARTMENT_RE = re.compile(r"\((0[1-9]|[1-8]\d|9[0-5]|2[AB]|97[1-6])\)")
+_PACA_DEPARTMENTS = {"04", "05", "06", "13", "83", "84"}
 LOCATION_TIERS = {
     "paca": ("💙💙", "Région PACA"),
     "france": ("🇫🇷", "France (hors PACA)"),
@@ -130,11 +179,19 @@ def location_tier(location):
     norm = _norm(location)
     if not norm:
         return ""
+    codes = {p.strip() for p in re.split(r"[,;/|()]", location) if re.fullmatch(r"\s*[A-Z]{2}\s*", p)}
+    in_france = "FR" in codes or re.search(r"\b(france|fra)\b", norm)
+    abroad = _FOREIGN_COUNTRY_RE.search(norm) or codes - _FRENCH_CODES
+    department = _DEPARTMENT_RE.search(location)                     # « Compiègne (60) »
+    if department and not abroad:
+        return "paca" if department.group(1) in _PACA_DEPARTMENTS else "france"
     for tier, pattern in _PLACES_RE.items():
         if pattern.search(norm):
+            if abroad and not in_france:
+                return "international"
             # « London, Paris, New York » : l'offre est ouverte aussi à l'étranger
-            return "international" if tier == "france" and _FOREIGN_RE.search(norm) else tier
-    return "international"
+            return "international" if tier == "france" and (_FOREIGN_RE.search(norm) or _FOREIGN_COUNTRY_RE.search(norm)) else tier
+    return "france" if codes & _FRENCH_CODES - {"XX"} else "international"
 
 # --------------------------------------------------------------------------- dates
 
@@ -256,6 +313,16 @@ NUMERIC_DATE_RE = re.compile(r"\b(\d{1,2})[./](\d{1,2})[./](20\d\d)\b")
 DAY_MONTH_RE = re.compile(rf"(?i)\b(\d{{1,2}})(?:er|st|nd|rd|th)?\.?\s+({_MONTH_NAMES})\.?,?\s+(20\d\d)\b")
 MONTH_DAY_RE = re.compile(rf"(?i)\b({_MONTH_NAMES})\.?\s+(\d{{1,2}})(?:st|nd|rd|th)?,?\s+(20\d\d)\b")
 
+# Workday ne donne pas la date au-delà de 30 jours : « Posted 30+ Days Ago ». Ce marqueur la remplace, sans rien inventer.
+OVER_30_DAYS = "30+"
+OVER_30_RE = re.compile(r"(?i)\b(?:\d+\s*\+\s*(?:days?|jours?|tagen?|tage)"
+                        r"|(?:plus de|more than|over|mehr als|vor über)\s+\d+\s+(?:days?|jours?|tagen?|tage))\b")
+
+def is_older_than_year(posted, now=None):
+    """Vrai si la date de publication exacte dépasse un an. Une date absente ou approximative ne prouve rien."""
+    d = parse_date(posted)
+    return bool(d) and (now or utc_now()) - d > timedelta(days=rules.ANCIENNETE["jours"])
+
 def _iso(d):
     return d.astimezone(timezone.utc).isoformat(timespec="seconds")
 
@@ -266,6 +333,7 @@ def _safe_date(year, month, day):
         return None
 
 def posted_iso(value, now=None):
+    """Date de publication ISO, OVER_30_DAYS si le site dit seulement « plus de 30 jours », ou "" si elle est inconnue."""
     now = now or utc_now()
     if value in (None, ""):
         return ""
@@ -282,6 +350,8 @@ def posted_iso(value, now=None):
         return _iso(now)
     if YESTERDAY_RE.search(text):
         return _iso(now - timedelta(days=1))
+    if OVER_30_RE.search(text) and RELATIVE_HINT_RE.search(text):
+        return OVER_30_DAYS
     m = RELATIVE_RE.search(text)
     if m and RELATIVE_HINT_RE.search(text):
         unit = next(delta for pattern, delta in _RELATIVE_UNITS if re.fullmatch(pattern, m.group(2), re.IGNORECASE))
@@ -529,7 +599,6 @@ _LANG_RES = {name: _words(words) for name, words in rules.LANGUES["langues"].ite
 _LANG_ADS = {name: _words(words) for name, words in rules.LANGUES["titres"].items()}
 _LANG_NEED, _LANG_OPTIONAL = _words(rules.LANGUES["exige"]), _words(rules.LANGUES["facultatif"])
 _EN_FR = r"(?:anglais|english|francais|french)"
-_VIE_RE = re.compile(r"\bV\.?I\.?E\b(?!\w)")
 
 def zone_of(location):
     """Clé de scoring_rules.ZONES. Une ville prioritaire l'emporte quand l'offre est ouverte à plusieurs lieux."""
@@ -588,8 +657,8 @@ def _months(duration):
         numbers = [n / 4 for n in numbers]
     return min(numbers), max(numbers)
 
-def rate_offer(title, location="", company="", sector="", analysis=None):
-    """Note d'une offre selon scoring_rules.py, sans réseau ni IA.
+def rate_offer(title, location="", company="", sector="", analysis=None, posted=""):
+    """Note d'une offre selon scoring_rules.py, sans réseau ni IA. `posted` : date de publication, si elle est connue.
 
     Renvoie {base, points, eliminated, reasons}. `base` ne compte pas le bonus de rentrée, ajouté par final_score ;
     `points` est le total non plafonné, qui départage les ex æquo ; `reasons` est public (libellés neutres).
@@ -650,7 +719,7 @@ def rate_offer(title, location="", company="", sector="", analysis=None):
     if gap:
         plus.append("césure")
         points += rules.BONUS_CESURE
-    if _VIE_RE.search(job_title):
+    if VIE_RE.search(job_title):
         plus.append("VIE")
         points += rules.BONUS_VIE
     months = _months(analysis.get("duration"))
@@ -667,6 +736,8 @@ def rate_offer(title, location="", company="", sector="", analysis=None):
     languages += [name for name, pattern in _LANG_ADS.items() if pattern.search(text)]
     if languages:
         out.append(f"{rules.LANGUES['label']} : {languages[0]}")
+    if is_older_than_year(posted):
+        out.append(rules.ANCIENNETE["label"])
 
     base = min(10.0, points)
     if out:                                  # chaque élimination de plus éloigne encore l'offre
