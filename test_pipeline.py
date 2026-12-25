@@ -59,7 +59,7 @@ class Pipeline(unittest.TestCase):
         jobs, health, _ = self.run_with({"https://a/1": job("Stage Data")}, "TimeoutError: Timeout")
         self.assertEqual(len(jobs), 2)
         self.assertEqual(next(s for s in health["scrapers"] if s["company"] == "Beta")["error"], "timeout")
-        later = jw.utc_now() + timedelta(days=8)
+        later = jw.utc_now() + timedelta(days=31)
         with mock.patch.object(jw, "utc_now", lambda: later):
             jobs, _, _ = self.run_with({"https://a/1": job("Stage Data")}, "TimeoutError: Timeout")
         self.assertEqual([j["company"] for j in jobs], ["Alpha"])

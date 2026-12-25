@@ -14,6 +14,8 @@ import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from urllib.parse import quote, urlencode
 
 from offers import KEYWORD_RE, clean_location, join_location, plain_text, posted_iso
@@ -21,15 +23,37 @@ from offers import KEYWORD_RE, clean_location, join_location, plain_text, posted
 TIMEOUT_S = 25
 RETRY_STATUS = {429, 500, 502, 503, 504}
 RETRY_DELAYS_S = [6, 15, 30]
+# Workday : un seul portail insiste par passage (la file s'arrête ensuite), il peut donc patienter plus longtemps
+WORKDAY_RETRY_DELAYS_S = [15, 45, 90]
+WORKDAY_MAX_WAIT_S = 480        # attente totale après des refus Workday, sur tout le passage
+MAX_RETRY_AFTER_S = 120         # si le serveur demande d'attendre plus longtemps, on renonce pour ce passage
 # Écart minimal entre deux requêtes vers une même « voie ». Workday limite par adresse IP et par datacenter,
 # toutes entreprises confondues : sans cadence commune, la plupart des portails répondent 429.
 MIN_INTERVAL_S = {"workday": 2.2, "workable": 2.0, "smartrecruiters": 0.12}
 USER_AGENT = "Mozilla/5.0 (compatible; job-watcher/2.0)"
 
+class RateLimitError(RuntimeError):
+    """429 qui persiste après les essais autorisés."""
+
+def retry_after_s(value, now=None):
+    """En-tête Retry-After en secondes : nombre de secondes ou date HTTP. None s'il est absent ou illisible."""
+    value = (value or "").strip()
+    if value.isdecimal():
+        return int(value)
+    try:
+        date = parsedate_to_datetime(value)
+    except (TypeError, ValueError):
+        return None
+    if date.tzinfo is None:
+        date = date.replace(tzinfo=timezone.utc)
+    return max(0, (date - (now or datetime.now(timezone.utc))).total_seconds())
+
 class Http:
     """Client JSON minimal : cadence par voie, nouveaux essais sur 429 / 5xx."""
 
     def __init__(self):
+        self.workday_blocked = False         # un 429 Workday a persisté : ne plus interroger Workday
+        self._workday_waited = 0
         self._lock = threading.Lock()
         self._next_slot = {}
 
@@ -46,7 +70,9 @@ class Http:
         if data is not None:
             headers["Content-Type"] = "application/json"
             data = json.dumps(data).encode("utf-8")
-        for attempt in range(len(RETRY_DELAYS_S) + 1):
+        workday = lane.startswith("workday")
+        delays = WORKDAY_RETRY_DELAYS_S if workday else RETRY_DELAYS_S
+        for attempt in range(len(delays) + 1):
             if interval:
                 self._wait(lane, interval)
             try:
@@ -56,14 +82,26 @@ class Http:
                         body = gzip.decompress(body)     # jusqu'à 10 fois moins à télécharger
                     return body.decode("utf-8", "replace")
             except urllib.error.HTTPError as e:
-                if e.code not in RETRY_STATUS or attempt == len(RETRY_DELAYS_S):
-                    raise RuntimeError(f"HTTP {e.code} sur {url[:80]}") from None
+                delay = delays[attempt] if e.code in RETRY_STATUS and attempt < len(delays) else None
+                if delay is not None:
+                    asked = retry_after_s(e.headers.get("Retry-After") if e.headers else None) or 0
+                    delay = max(delay, asked) if asked <= MAX_RETRY_AFTER_S else None
+                if delay is not None and workday:
+                    self._workday_waited += delay
+                    if self._workday_waited > WORKDAY_MAX_WAIT_S:
+                        delay = None
+                if delay is None:
+                    if e.code != 429:
+                        raise RuntimeError(f"HTTP {e.code} sur {url[:80]}") from None
+                    self.workday_blocked |= workday
+                    raise RateLimitError(f"HTTP 429 sur {url[:80]}") from None
             except (TimeoutError, urllib.error.URLError, ConnectionError) as e:
                 if attempt >= 1:
                     reason = getattr(e, "reason", e)
                     kind = "Timeout" if isinstance(reason, TimeoutError) else "Réseau"
                     raise RuntimeError(f"{kind} : {reason or type(e).__name__} sur {url[:80]}") from None
-            time.sleep(RETRY_DELAYS_S[attempt])
+                delay = delays[attempt]
+            time.sleep(delay)
 
     def json(self, url, data=None, **kwargs):
         return json.loads(self.request(url, data, **kwargs))
@@ -208,9 +246,9 @@ ENRICHERS = {"smartrecruiters": enrich_smartrecruiters, "workday": enrich_workda
 MAX_DETAILS = {"smartrecruiters": 60, "workday": 12}
 
 def lane_of(company):
-    """Les entreprises d'un même datacenter Workday partagent une limite de débit : elles passent l'une après l'autre."""
+    """Les portails Workday partagent une limite de débit : une seule file, l'un après l'autre."""
     if company["ats"] == "workday":
-        return "workday:" + company["host"].split(".")[1]
+        return "workday"
     return f"{company['ats']}:{company['name']}"
 
 def fetch_company(http, company, wants_detail):
@@ -224,6 +262,8 @@ def fetch_company(http, company, wants_detail):
             try:
                 job["description"] = enrich(http, company, url, job)
                 failures = 0
+            except RateLimitError:
+                break                        # insister ne ferait que prolonger le blocage
             except Exception:
                 failures += 1                # la liste reste valable : on réessaiera au prochain passage
                 if failures == 3:

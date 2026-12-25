@@ -3,7 +3,8 @@ name: Job watcher
 on:
   schedule:
     # ⚠️ Les crons GitHub sont en UTC.
-    - cron: "0 */2 * * *"   # scraping toutes les 2 heures
+    # Hors de l'heure pile, où GitHub retarde ou saute beaucoup de lancements. Un passage dure 20 à 40 min.
+    - cron: "17 */3 * * *"  # scraping toutes les 3 heures au mieux
   # Les récaps Slack quotidiens ne sont plus planifiés : les offres se consultent sur le site.
   # Ils restent disponibles à la demande (mode recap ou weekly ci-dessous).
   workflow_dispatch:        # lancement manuel depuis l'onglet Actions (pour tester)
@@ -20,7 +21,7 @@ permissions:
 jobs:
   scrape:
     if: >-
-      github.event.schedule == '0 */2 * * *' ||
+      github.event_name == 'schedule' ||
       (github.event_name == 'workflow_dispatch' && inputs.mode == 'scrape')
     runs-on: ubuntu-latest
     timeout-minutes: 45

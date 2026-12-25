@@ -32,7 +32,7 @@ from browser_scrapers import worker
 from offers import (EXCLUDED, LOCATION_TIERS, PARIS, TARGET, UNKNOWN, canonical_url, detect_duration, detect_start,
                     fingerprint, final_score, is_match, location_from_title, location_tier, parse_date, parse_title,
                     score_offer, utc_now, _norm_city)
-from site_export import export_health, export_jobs, merge_active, offer_record, without_private
+from site_export import EMPTY_GRACE, STALE_GRACE, export_health, export_jobs, merge_active, load_health, offer_record, without_private
 
 # --------------------------------------------------------------------------- configuration
 
@@ -42,6 +42,8 @@ STATS_RETENTION = timedelta(days=60)
 COMPANY_TIMEOUT_S = 120
 PARALLEL = 4                    # navigateurs simultanés
 API_PARALLEL = 10               # appels ATS simultanés
+WORKDAY_BATCH = int(os.environ.get("WORKDAY_BATCH", "5"))   # portails Workday interrogés par passage, à tour de rôle
+WORKDAY_PAUSE_S = 10            # pause entre deux portails Workday
 MEMORY_EXPIRY = timedelta(days=150)
 ANALYSIS_VERSION = 1            # à incrémenter si les règles de date changent : les descriptions seront relues
 MAX_AI_PER_RUN = int(os.environ.get("MAX_AI_PER_RUN", "25"))
@@ -51,7 +53,6 @@ SLACK_MODE = os.environ.get("SLACK_MODE", "pepites").strip().lower() or "pepites
 PEPITE_MIN_SCORE = 9
 RECAP_WINDOW = timedelta(hours=24)
 WEEKLY_WINDOW = timedelta(days=7)
-MAX_POST_AGE = timedelta(hours=48)
 RECAP_HOUR = 20
 
 TARGETS = json.loads(Path(__file__).with_name("companies.json").read_text(encoding="utf-8"))
@@ -59,14 +60,32 @@ TARGETS = json.loads(Path(__file__).with_name("companies.json").read_text(encodi
 
 # --------------------------------------------------------------------------- collecte
 
+def workday_rotation(targets, health):
+    """(entreprises à interroger, portails Workday reportés) : seuls passent les WORKDAY_BATCH portails les plus anciens.
+
+    On trie sur la dernière tentative (tried_at), égale à la dernière lecture tant que tout va bien. Un portail qui
+    vient d'échouer rejoint ainsi la fin de la file, au lieu de la bloquer en tête à chaque passage.
+    """
+    def last_try(t):
+        h = health.get(t["name"], {})
+        return h.get("tried_at") or h.get("last_ok") or ""   # jamais lu : en premier
+    workday = sorted((t for t in targets if t.get("ats") == "workday"), key=last_try)
+    return [t for t in targets if t.get("ats") != "workday"] + workday[:WORKDAY_BATCH], workday[WORKDAY_BATCH:]
+
 def _run_api(targets, wants_detail, results):
-    """Interroge les API ATS en parallèle ; une seule entreprise à la fois par voie Workday."""
+    """Interroge les API ATS en parallèle, et les portails Workday un par un jusqu'au premier 429 persistant."""
     http, lanes = Http(), {}
     for t in targets:
         lanes.setdefault(lane_of(t), []).append(t)
 
     def run_lane(companies):
-        for t in companies:
+        for i, t in enumerate(companies):
+            workday = t["ats"] == "workday"
+            if workday and http.workday_blocked:
+                results.put((t, "postponed", "Reporté : Workday limite les requêtes (429)", 0.0))
+                continue
+            if workday and i:
+                time.sleep(WORKDAY_PAUSE_S)
             start = time.monotonic()
             try:
                 status, payload = "ok", fetch_company(http, t, lambda url, job, t=t: wants_detail(t, url, job))
@@ -204,16 +223,14 @@ class SeenIndex:
             return self.by_title.get(title_fp)
         return self.by_place.get(fingerprint(company, title, location)) or self.by_title_noloc.get(title_fp)
 
-def classify(index, company, url, job, now):
+def classify(index, company, url, job):
+    """« new » = découverte à ce passage, quelle que soit la date de publication."""
     original = index.known_url(url)
     if original:
         return "known", original
     original = index.republished_from(company, job["title"], job.get("location", ""))
     if original:
         return "republished", original
-    posted = parse_date(job.get("posted"))
-    if posted and now - posted > MAX_POST_AGE:
-        return "stale", posted
     return "new", None
 
 # --------------------------------------------------------------------------- Google Docs
@@ -521,11 +538,15 @@ def evaluate_with_ai(offers):
 
 def deduplicate(offers):
     """Même entreprise, même intitulé, même ville : on ne montre que l'annonce la plus récente."""
-    best = {}
+    best, new = {}, set()
     for o in offers:
         key = fingerprint(o["company"]["name"], o["title"], o["location"])
+        if o["verdict"] == "new":
+            new.add(key)
         if key not in best or (o["entry"].get("posted") or "") > (best[key]["entry"].get("posted") or ""):
             best[key] = o
+    for key in new:
+        best[key]["verdict"] = "new"         # découverte en double au même passage : une alerte, pas zéro
     return list(best.values())
 
 def notify_pepites(offers, dry_run):
@@ -563,7 +584,9 @@ def run_scrape(targets, dry_run, use_ai=True):
     index = SeenIndex(seen)
     now_dt = utc_now()
     now, today = now_dt.isoformat(timespec="seconds"), now_dt.date().isoformat()
-    known_companies = {e.get("company") for e in seen.values()}
+    health = load_health()
+    # Déjà lue une fois, même sans aucun stage alors : ses prochaines offres sont de vraies découvertes
+    known_companies = {e.get("company") for e in seen.values()} | {n for n, h in health.items() if h.get("last_ok")}
     mode = " (TEST À BLANC : rien n'est enregistré ni envoyé)" if dry_run else ""
     print(f"🔎 Analyse de {len(targets)} entreprises{mode}\n")
 
@@ -574,9 +597,18 @@ def run_scrape(targets, dry_run, use_ai=True):
         cached = seen.get(index.known_url(url), {}).get("analysis") or {}
         return not (cached.get("described") and cached.get("v") == ANALYSIS_VERSION)
 
-    results, offers = {}, []
-    for t, status, payload, elapsed in run_all(targets, wants_detail):
+    selected, waiting = workday_rotation(targets, health)
+    results = {t["name"]: {"status": "postponed", "message": "Reporté : lu à tour de rôle avec les autres portails Workday",
+                           "analyzed": 0, "matched": 0, "seconds": 0} for t in waiting}
+    if waiting:
+        print(f"⏭️  {len(waiting)} portails Workday attendent leur tour")
+    offers = []
+    for t, status, payload, elapsed in run_all(selected, wants_detail):
         name = t["name"]
+        if status == "postponed":
+            print(f"⏭️  {name:<30} {payload}")
+            results[name] = {"status": "postponed", "message": payload, "analyzed": 0, "matched": 0, "seconds": 0}
+            continue
         if status != "ok":
             print(f"❌ {name:<30} {payload}  [{elapsed:.0f}s]")
             results[name] = {"status": "error", "message": payload, "analyzed": 0, "matched": 0, "seconds": elapsed}
@@ -586,7 +618,7 @@ def run_scrape(targets, dry_run, use_ai=True):
         excluded = new = 0
         for url, job in matching.items():
             job["location"] = job.get("location") or location_from_title(job["title"])
-            verdict, info = classify(index, name, url, job, now_dt)
+            verdict, info = classify(index, name, url, job)
             location = job["location"]
             if verdict == "known":
                 url = info
@@ -602,8 +634,6 @@ def run_scrape(targets, dry_run, use_ai=True):
                     "fingerprint": fingerprint(name, job["title"], location)}
                 if verdict == "republished":
                     entry["skipped"] = "republication"
-                elif verdict == "stale":
-                    entry["skipped"] = "ancienne"
                 if name not in known_companies:
                     entry["baseline"] = True
                     verdict = "baseline"
@@ -640,22 +670,26 @@ def run_scrape(targets, dry_run, use_ai=True):
             posted, entry.get("first_seen"), posted or first_seen, now))
 
     ok = [r for r in results.values() if r["status"] == "ok"]
-    print(f"\n📊 {len(ok)}/{len(results)} sites lus · {sum(r['analyzed'] for r in ok)} offres · "
+    postponed = sum(r["status"] == "postponed" for r in results.values())
+    print(f"\n📊 {len(ok)}/{len(results)} sites lus, {postponed} reportés · {sum(r['analyzed'] for r in ok)} offres · "
           f"{sum(r['matched'] for r in ok)} stages · {sum(r['excluded'] for r in ok)} hors période · "
           f"{sum(r['new'] for r in ok)} nouvelles")
     if not dry_run:
         save_seen(seen)
-        names = {t["name"] for t in TARGETS}
-        # Un site qui répond mais ne liste plus rien est traité comme indisponible : ses offres gardent un sursis
-        unavailable = {n for n in names if results.get(n, {}).get("analyzed", 0) == 0}
-        records = merge_active(fresh, unavailable, names, now_dt)
+        # Sites non lus à ce passage : leurs offres gardent un sursis, plus court si le site a répondu sans rien lister
+        unavailable = {}
+        for t in TARGETS:
+            r = results.get(t["name"], {})
+            if not r.get("analyzed"):
+                unavailable[t["name"]] = EMPTY_GRACE if r.get("status") == "ok" else STALE_GRACE
+        records = merge_active(fresh, unavailable, now_dt)
         export_jobs(records, now_dt)
         health = export_health(results, TARGETS, now_dt)
         print(f"🌐 docs/jobs.json : {len(records)} offres actives, dont {sum(r['rentree_2027'] for r in records)} pour la rentrée "
               f"2027 et {sum(r['zone'] == 'PACA' for r in records)} en PACA")
-        print(f"🩺 docs/health.json : {health['ok']} ok · {health['empty']} vides · {health['error']} en erreur {health['by_error']}")
+        print(f"🩺 docs/health.json : {health['ok']} ok · {health['empty']} vides · {health['postponed']} reportés · {health['error']} en erreur {health['by_error']}")
         if len(targets) == len(TARGETS):
-            record_run({"at": now, "sites": len(results), "errors": len(results) - len(ok),
+            record_run({"at": now, "sites": len(results), "errors": len(results) - len(ok) - postponed, "postponed": postponed,
                         "analyzed": sum(r["analyzed"] for r in ok), "matched": sum(r["matched"] for r in ok),
                         "new": sum(r["new"] for r in ok), "skipped": sum(r["excluded"] for r in ok)})
     notify_pepites(offers, dry_run)

@@ -113,6 +113,9 @@ function card(j) {
     ? tag(`🎯 Rentrée 2027${/^Rentrée/.test(j.start_date) ? '' : ` · ${j.start_date}`}`, 'bg-brand-200 text-zinc-900 dark:bg-brand-400 dark:text-zinc-950')
     : j.start_date ? tag(j.start_date, 'bg-zinc-100 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300')
       : '<span class="text-xs text-zinc-500 dark:text-zinc-400">Date non précisée</span>';
+  const days = j.gone ? 0 : j.unverified_days || 0;
+  const unverified = days >= 1
+    ? tag(`Non revérifiée depuis ${days} jour${days > 1 ? 's' : ''}`, 'bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-200') : '';
   const published = j.published_at ? `Publiée ${ago(j.published_at)}` : j.first_seen ? `Repérée ${ago(j.first_seen)}` : '';
   const action = (what, icon, on, off) => {
     const active = marked(j.id, what);
@@ -133,7 +136,7 @@ function card(j) {
     <div class="mb-4 mt-3 flex flex-wrap items-center gap-1.5">
       ${j.gone ? tag('Offre retirée', 'bg-red-100 text-red-900 dark:bg-red-950 dark:text-red-200') : ''}
       ${!j.gone && isFresh(j) ? tag('Nouveau', 'bg-emerald-100 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-200') : ''}
-      ${start}${tag(zoneText, zoneCls)}
+      ${start}${tag(zoneText, zoneCls)}${unverified}
     </div>
     <div class="mt-auto flex flex-wrap items-center gap-1.5 border-t border-zinc-100 pt-3 dark:border-zinc-800">
       ${action('favorite', '⭐', 'Favori', 'Favori')}
@@ -173,19 +176,20 @@ function renderHealth() {
     view.innerHTML = '<p class="py-10 text-center text-zinc-600 dark:text-zinc-400">Le rapport de santé n’est pas disponible.</p>';
     return;
   }
-  const rank = { error: 0, empty: 1, ok: 2 };
+  const rank = { error: 0, empty: 1, postponed: 2, ok: 3 };
   const LABELS = {
     error: ['En erreur', 'bg-red-100 text-red-900 dark:bg-red-950 dark:text-red-200'],
     empty: ['Vide', 'bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-200'],
+    postponed: ['Reporté', 'bg-zinc-100 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300'],
     ok: ['OK', 'bg-emerald-100 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-200'],
   };
   const s = health.summary;
   const rows = [...health.scrapers].sort((a, b) => rank[a.status] - rank[b.status] || a.company.localeCompare(b.company, 'fr'));
   view.innerHTML = `
     <p class="text-sm text-zinc-600 dark:text-zinc-400">Dernier passage ${esc(ago(health.generated_at))} :
-      <strong class="text-zinc-900 dark:text-white">${s.ok} sites sur ${s.total}</strong> répondent normalement, ${s.error} en erreur, ${s.empty} sans aucune offre lue.
+      <strong class="text-zinc-900 dark:text-white">${s.ok} sites sur ${s.total}</strong> répondent normalement, ${s.error} en erreur, ${s.empty} sans aucune offre lue${s.postponed ? `, ${s.postponed} reporté${s.postponed > 1 ? 's' : ''} à un prochain passage` : ''}.
       ${Object.entries(s.by_error).map(([k, n]) => `${esc(/^\d+$/.test(k) ? 'HTTP ' + k : k)} : ${n}`).join(', ')}</p>
-    <p class="mt-1 text-sm text-zinc-600 dark:text-zinc-400">Quand un site tombe, ses dernières offres connues restent affichées 7 jours.</p>
+    <p class="mt-1 text-sm text-zinc-600 dark:text-zinc-400">Quand un site tombe ou attend son tour, ses dernières offres connues restent affichées jusqu’à 30 jours, avec la mention « Non revérifiée depuis X jours ».</p>
     <ul class="mt-4 divide-y divide-zinc-200 rounded-xl border border-zinc-200 bg-white dark:divide-zinc-800 dark:border-zinc-800 dark:bg-zinc-900">
       ${rows.map(r => `
       <li class="flex flex-wrap items-center gap-x-3 gap-y-1 px-4 py-2.5 text-sm">
