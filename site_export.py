@@ -32,7 +32,7 @@ def offer_record(company, url, title, location, analysis, score, published_at, f
         "location": location, "zone": ZONES[location_tier(location)],
         "start_date": analysis["start"] or None, "start_status": analysis["status"],
         "rentree_2027": analysis["status"] == TARGET,
-        "duration": analysis["duration"] or None, "score": score,
+        "duration": analysis["duration"] or None, **score,
         "published_at": published_at, "first_seen": first_seen, "fresh_at": fresh_at,
         "checked_at": checked_at, "unverified_days": 0, "url": url,
     }
@@ -53,18 +53,26 @@ def _write(path, data):
 def without_private(record):
     return {k: v for k, v in record.items() if k not in PRIVATE_FIELDS}
 
-def merge_active(fresh_by_company, unavailable, now):
-    """Offres de ce passage + dernières offres connues des sites non lus. `unavailable` : {entreprise: délai de garde}.
+def kept_records(unavailable, now):
+    """Dernières offres connues des sites non lus. `unavailable` : {entreprise: délai de garde}.
 
-    Les offres gardées portent `unverified_days`, le nombre de jours entiers depuis leur dernière vérification.
+    Elles portent `unverified_days`, le nombre de jours entiers depuis leur dernière vérification.
     """
-    records = [r for offers in fresh_by_company.values() for r in offers]
+    records = []
     for old in _read(JOBS_FILE, {}).get("jobs", []):
         checked = parse_date(old.get("checked_at"))
         if old["company"] in unavailable and checked and now - checked <= unavailable[old["company"]]:
             records.append({**old, "unverified_days": max(0, (now - checked).days)})
+    return records
+
+def score_fields(score, source, rating):
+    """Champs publics de la note : raisons = libellés de scoring_rules.py, jamais un texte de l'IA."""
+    return {"score": score, "score_source": source, "score_points": rating["points"], "score_reasons": rating["reasons"]}
+
+def sort_records(records):
+    """À note égale, le total de points non plafonné départage (même ordre que docs/app.js)."""
     unique = {r["id"]: r for r in reversed(records)}
-    return sorted(unique.values(), key=lambda r: (-r["score"], r["company"], r["title"], r["id"]))
+    return sorted(unique.values(), key=lambda r: (-r["score"], -r.get("score_points", 0), r["company"], r["title"], r["id"]))
 
 def export_jobs(records, now):
     records = [without_private(r) for r in records]

@@ -81,8 +81,8 @@ function visibleJobs() {
   const date = j => Date.parse(j.fresh_at || j.first_seen) || 0;
   return list.sort(filters.sort === 'recent'
     ? (a, b) => date(b) - date(a) || b.score - a.score
-    // À score égal : rentrée 2027, puis PACA, puis les plus récentes
-    : (a, b) => b.score - a.score || b.rentree_2027 - a.rentree_2027
+    // À score égal : total de points non plafonné, puis rentrée 2027, puis PACA, puis les plus récentes
+    : (a, b) => b.score - a.score || (b.score_points || 0) - (a.score_points || 0) || b.rentree_2027 - a.rentree_2027
         || (b.zone === 'PACA') - (a.zone === 'PACA') || date(b) - date(a));
 }
 

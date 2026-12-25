@@ -251,6 +251,10 @@ def lane_of(company):
         return "workday"
     return f"{company['ats']}:{company['name']}"
 
+def fetch_description(http, company, url, job):
+    """Description d'une seule offre, à la demande. Complète aussi job["location"] si la liste ne la donnait pas."""
+    return ENRICHERS[company["ats"]](http, company, url, job)
+
 def fetch_company(http, company, wants_detail):
     """Offres d'une entreprise ; `wants_detail(url, job)` dit quelles descriptions valent une requête de plus."""
     jobs = CONNECTORS[company["ats"]](http, company)

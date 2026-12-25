@@ -8,6 +8,8 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import unquote, urlparse
 from zoneinfo import ZoneInfo
 
+import scoring_rules as rules
+
 PARIS = ZoneInfo("Europe/Paris")
 
 KEYWORDS = ["stage", "intern", "internship", "trainee", "césure", "placement"]
@@ -100,10 +102,14 @@ FRANCE_PLACES = [
     "strasbourg", "rennes", "montpellier", "grenoble", "annecy", "clermont ferrand", "dijon", "tours", "orleans",
     "rouen", "le havre", "caen", "reims", "metz", "nancy", "besancon", "limoges", "poitiers", "angers", "brest",
     "le mans", "amiens", "perpignan", "nimes", "pau", "bayonne", "biarritz", "la rochelle", "chamonix",
-    "vendome", "cognac", "epernay", "ay", "saint jean de braye", "gien", "chartres", "evreux", "troyes",
+    "compiegne", "verneuil en halatte", "chateauneuf sur isere", "vendome", "cognac", "epernay", "ay", "saint jean de braye", "gien", "chartres", "evreux", "troyes",
 ]
 _PLACES_RE = {tier: re.compile(r"\b(" + "|".join(map(re.escape, places)) + r")\b")
               for tier, places in (("paca", PACA_PLACES), ("france", FRANCE_PLACES))}
+# Grandes villes étrangères, pour reconnaître une offre ouverte à la fois en France et ailleurs
+_FOREIGN_RE = re.compile(r"\b(london|londres|singapore|singapour|new york|san francisco|hong kong|dubai|zurich|geneva|geneve"
+                         r"|milan|milano|madrid|barcelona|berlin|munich|frankfurt|amsterdam|brussels|bruxelles|dublin|tokyo"
+                         r"|shanghai|sydney|toronto|budapest|luxembourg|casablanca)\b")
 LOCATION_TIERS = {
     "paca": ("💙💙", "Région PACA"),
     "france": ("🇫🇷", "France (hors PACA)"),
@@ -126,7 +132,8 @@ def location_tier(location):
         return ""
     for tier, pattern in _PLACES_RE.items():
         if pattern.search(norm):
-            return tier
+            # « London, Paris, New York » : l'offre est ouverte aussi à l'étranger
+            return "international" if tier == "france" and _FOREIGN_RE.search(norm) else tier
     return "international"
 
 # --------------------------------------------------------------------------- dates
@@ -483,7 +490,8 @@ def detect_duration(title, description=""):
     duration = parse_title(title)[2]
     if duration:
         return duration
-    m = _DESC_DURATION_RE.search(_fold(description))
+    text = re.sub(r"periode d.essai[^.;]{0,40}?mois", " ", _fold(description))
+    m = _DESC_DURATION_RE.search(text)
     if not m:
         return ""
     low, high = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
@@ -492,66 +500,190 @@ def detect_duration(title, description=""):
     return f"{low}-{high} mois" if high else f"{low} mois"
 
 # --------------------------------------------------------------------------- note de compatibilité
-# Note sur 10 de l'adéquation avec un profil Finance / Stratégie / Data / Gestion, calculée
-# sur le titre (et, en bonus léger, sur la description quand l'API la fournit). Les motifs
-# s'appliquent au texte normalisé par _norm() : minuscules, sans accents ni ponctuation.
+# Les critères sont dans scoring_rules.py ; ici, seulement la façon de les appliquer. Les mots sont cherchés
+# dans le texte normalisé par _plain() : minuscules, sans accents ni ponctuation.
 
-PROFILE_DOMAINS = {
-    "Finance": r"financ\w*|corporate finance|m a|fusions?|acquisitions?|invest\w*|private equity|venture capital"
-               r"|banking|banque|bancaire|tresorerie|treasury|fp a|consolidation|valuation|valorisation"
-               r"|asset management|gestion d actifs|credit|risks?|risques?|capital markets|marches financiers"
-               r"|funds?|fundraising|fonds|controle interne|internal control|compliance|conformite",
-    "Stratégie": r"strat\w*|corporate development|consult\w*|conseil|transformation|business analys\w*"
-                 r"|market research|etudes? de marche|market intelligence|pricing|business plan|due diligence"
-                 r"|growth|business development",
-    "Data": r"data|donnees|analytics?|analyst|analyste|business intelligence|bi|power bi|sql|python"
-            r"|machine learning|ai|ia|intelligence artificielle|statisti\w*|quantitati\w*|quant|insights?"
-            r"|reporting|kpis?|dashboards?|tableaux? de bord",
-    "Gestion": r"controle de gestion|controleur|controlling|controller|gestion|management control|performance"
-               r"|budget\w*|pilotage|planning|planner|planification|operations?|project management"
-               r"|chef de projet|pmo|procurement|achats?|purchasing|supply chain|business management",
-}
-# Intitulés qui correspondent pile au profil : bonus
-PROFILE_STRONG = (r"m a|private equity|corporate finance|fp a|controle de gestion|controleur de gestion|strateg\w*"
-                  r"|strategy|corporate development|data analyst|data scientist|business analyst|investment banking"
-                  r"|transaction services|due diligence|pricing|revenue management|financial analyst"
-                  r"|analyste financier")
-# Métiers éloignés du profil : malus
-OFF_PROFILE = (r"design\w*|graphi\w*|stylis\w*|boutique|retail|store|vente|vendeu\w*|sales associate"
-               r"|client advisor|conseillere? de vente|visual merchandis\w*|atelier|couture|artisan\w*|craft\w*"
-               r"|communication|relations presse|press|pr|public relations|social media|influence\w*|events?"
-               r"|evenement\w*|rh|hr|human resources|ressources humaines|talent acquisition|recrut\w*|recruit\w*"
-               r"|juridique|legal|juriste|droit|(?<!data )engineer\w*|ingenieur\w*|mecani\w*|aero\w*"
-               r"|electroni\w*|electrotech\w*|it support|helpdesk|logisti\w*|warehouse|entrepot|cuisine"
-               r"|culinary|conferencier\w*|photo\w*|video\w*|content|contenu|seo|textile")
-_DOMAIN_RES = {name: re.compile(rf"\b(?:{p})\b") for name, p in PROFILE_DOMAINS.items()}
-_STRONG_RE = re.compile(rf"\b(?:{PROFILE_STRONG})\b")
-_OFF_RE = re.compile(rf"\b(?:{OFF_PROFILE})\b")
-PROFILE_SECTORS = {"Conseil", "Big 4", "Institutions"}  # un stage y est presque toujours stratégie / finance
+def _plain(text):
+    return _norm(re.sub(r"[’‘`´·]", " ", text or ""))      # sinon « fin d’études » devient « fin detudes »
 
-def score_offer(title, description="", sector=""):
-    """Note sur 10, arrondie au demi-point.
-    Base 3 · +3.5 pour le premier domaine du profil reconnu dans le titre, +1.5 par domaine en plus ·
-    +1 intitulé phare (M&A, contrôle de gestion, data analyst...) · +1 secteur conseil / Big 4 /
-    institutions · +0.5 par domaine que seule la description évoque (max +1) · malus métier éloigné
-    (-3 sans domaine du profil, -1.5 sinon)."""
+def _words(words):
+    parts = (re.escape(w).replace(r"\ ", " ").replace(r"\*", r"\w*") for w in words)
+    return re.compile(r"\b(?:" + "|".join(parts) + r")(?!\w)")
+
+class _Rule:
+    """Une règle « mots / sauf » de scoring_rules.py."""
+
+    def __init__(self, rule):
+        self.words = _words(rule["mots"])
+        self.ignored = _words(rule["sauf"]) if rule.get("sauf") else None
+
+    def search(self, text):
+        return bool(self.words.search(self.ignored.sub(" | ", text) if self.ignored else text))
+
+_MISSION_RES = [(m, _Rule(m)) for m in rules.MISSIONS]
+_SECTOR_RES = [(s, _words(s["mots"]) if s.get("mots") else None) for s in rules.SECTEURS]
+_ZONE_RES = [(key, _words(z["mots"])) for key, z in rules.ZONES.items() if z.get("mots")]
+_TECH, _SHOP, _FINANCE, _OFF = (_Rule(r) for r in (rules.TECHNIQUE, rules.BOUTIQUE, rules.FINANCE, rules.HORS_CIBLE))
+_END_TITLE, _END_DESC, _GAP = (_words(rules.FIN_ETUDES[k]) for k in ("titre", "description", "accepte_si"))
+_LANG_RES = {name: _words(words) for name, words in rules.LANGUES["langues"].items()}
+_LANG_ADS = {name: _words(words) for name, words in rules.LANGUES["titres"].items()}
+_LANG_NEED, _LANG_OPTIONAL = _words(rules.LANGUES["exige"]), _words(rules.LANGUES["facultatif"])
+_EN_FR = r"(?:anglais|english|francais|french)"
+_VIE_RE = re.compile(r"\bV\.?I\.?E\b(?!\w)")
+
+def zone_of(location):
+    """Clé de scoring_rules.ZONES. Une ville prioritaire l'emporte quand l'offre est ouverte à plusieurs lieux."""
+    text = _plain(location)
+    for key, pattern in _ZONE_RES:
+        if pattern.search(text):
+            return key
+    return location_tier(location)
+
+def sector_of(company, sector, title=""):
+    text = _plain(title)
+    for rule, words in _SECTOR_RES:
+        if (company in rule.get("entreprises", ()) or sector in rule.get("secteurs", ())
+                or (words and sector in rule["dans"] and words.search(text))):
+            return rule
+    return None
+
+def required_languages(text):
+    """Langues autres que le français et l'anglais exigées par un texte, phrase par phrase."""
+    found = []
+    for sentence in re.split(r"[.;!?•\n]+", _fold(text)):
+        sentence = _plain(sentence)
+        if _LANG_OPTIONAL.search(sentence):
+            continue
+        for name, pattern in _LANG_RES.items():
+            for m in pattern.finditer(sentence):
+                near = sentence[max(0, m.start() - 45):m.end() + 45]
+                either = re.search(rf"{_EN_FR} (?:ou|or) (?:\w+ )?{re.escape(m.group(0))}|{re.escape(m.group(0))} (?:ou|or) (?:\w+ )?{_EN_FR}", near)
+                if name not in found and _LANG_NEED.search(near) and not either:
+                    found.append(name)
+    return found
+
+def description_flags(description):
+    """Ce que la note retient d'une description. Seuls ces mots-clés sont mis en mémoire, jamais le texte."""
+    text = _plain(description)
+    flags = []
+    if _GAP.search(text):
+        flags.append("cesure")
+    if _END_DESC.search(text):
+        flags.append("fin_etudes")
+    if any(rule.get("cible") and pattern.search(text) for rule, pattern in _MISSION_RES if rule["label"] != "conseil"):
+        flags.append("mission")
+    return flags + [f"langue:{name}" for name in required_languages(description)]
+
+def analysis_of(title, description="", ref=None):
+    """Début, durée et mots-clés d'une offre : tout ce que la note utilise en plus du titre, du lieu et de l'entreprise."""
+    status, start = detect_start(title, description, ref)
+    return {"status": status, "start": start, "duration": detect_duration(title, description), "flags": description_flags(description)}
+
+def _months(duration):
+    """(min, max) en mois d'un libellé de detect_duration : « 4-6 mois », « 12 semaines »."""
+    numbers = [int(n) for n in re.findall(r"\d+", duration or "")]
+    if not numbers:
+        return None
+    if "semaine" in duration:
+        numbers = [n / 4 for n in numbers]
+    return min(numbers), max(numbers)
+
+def rate_offer(title, location="", company="", sector="", analysis=None):
+    """Note d'une offre selon scoring_rules.py, sans réseau ni IA.
+
+    Renvoie {base, points, eliminated, reasons}. `base` ne compte pas le bonus de rentrée, ajouté par final_score ;
+    `points` est le total non plafonné, qui départage les ex æquo ; `reasons` est public (libellés neutres).
+    """
+    analysis = analysis or {}
+    flags = analysis.get("flags") or []
     # "Titre — Maison" (LVMH) : le nom de la maison ("Christian Dior Couture") n'est pas le métier
-    text = _norm(GENDER_RE.sub(" ", title.split(" — ")[0]))
-    desc = _norm(description)
-    domains = [name for name, pattern in _DOMAIN_RES.items() if pattern.search(text)]
-    score = 3.0 + (3.5 + 1.5 * (len(domains) - 1) if domains else 0)
-    if _STRONG_RE.search(text):
-        score += 1
-    if sector in PROFILE_SECTORS:
-        score += 1
-    if desc:
-        score += min(1.0, 0.5 * sum(1 for name, p in _DOMAIN_RES.items() if name not in domains and p.search(desc)))
-    if _OFF_RE.search(text):
-        score -= 1.5 if domains else 3
-    return max(1.0, min(10.0, round(score * 2) / 2))
+    job_title = GENDER_RE.sub(" ", title.split(" — ")[0])
+    text = _plain(job_title)
+    zone, sector_rule = zone_of(location), sector_of(company, sector, title)
+    sector_id = sector_rule["id"] if sector_rule else ""
+    plus, minus, out = [], [], []
+    points = rules.BASE + rules.ZONES[zone]["points"]
+    if zone == "france":
+        out.append(rules.ZONES[zone]["label"])
+    elif zone:
+        plus.append(rules.ZONES[zone]["label"])
 
-START_BONUS = 1
+    status, start = analysis.get("status"), (analysis.get("start") or "").lower()
+    if status == TARGET:
+        plus.append(start or "rentrée 2027")
+        if "septembre" in start:
+            points += rules.BONUS_SEPTEMBRE
+    elif status == OTHER:
+        minus.append(f"début : {start}" if start else "début hors période")
+        points += rules.MALUS_AUTRE_DATE
 
-def final_score(base, start_status):
-    """Bonus de +1 pour un début de stage à la rentrée 2027, plafonné à 10."""
-    return min(10.0, base + (START_BONUS if start_status == TARGET else 0))
+    if sector_rule:
+        plus.append(sector_rule["label"])
+        points += sector_rule["points"]
+
+    best = None
+    for rule, pattern in _MISSION_RES:
+        if pattern.search(text):
+            value = rules.POINTS_CONSEIL_STRATEGIE if rule["label"] == "conseil" and sector_id == "strategie" else rule["points"]
+            if best is None or value > best[1]:
+                best = (rule, value)
+    target_mission = bool(best and best[0].get("cible"))
+    if _FINANCE.search(text) and not target_mission:
+        if sector_id in rules.FINANCE["secteurs_acceptes"] and zone in rules.FINANCE["zones_acceptees"]:
+            best = (rules.FINANCE, rules.FINANCE["points_exception"])
+            plus.append(rules.FINANCE["label_exception"])
+        else:
+            out.append(rules.FINANCE["label"])
+    elif best:
+        plus.append(best[0]["label"])
+    if best:
+        points += best[1]
+    elif "mission" in flags:
+        points += rules.POINTS_MISSION_DESCRIPTION
+    if _OFF.search(text):
+        minus.append(rules.HORS_CIBLE["label"])
+        points += rules.HORS_CIBLE["points"]
+
+    gap = "cesure" in flags or _GAP.search(text)
+    if not gap and (_END_TITLE.search(text) or "fin_etudes" in flags):
+        out.append(rules.FIN_ETUDES["label"])
+    if gap:
+        plus.append("césure")
+        points += rules.BONUS_CESURE
+    if _VIE_RE.search(job_title):
+        plus.append("VIE")
+        points += rules.BONUS_VIE
+    months = _months(analysis.get("duration"))
+    if months and months[1] < rules.DUREE_MIN_MOIS:
+        out.append(f"moins de {rules.DUREE_MIN_MOIS} mois")
+    elif months and months[0] <= rules.DUREE_IDEALE_MOIS[1] and months[1] >= rules.DUREE_IDEALE_MOIS[0]:
+        plus.append(analysis["duration"])
+        points += rules.BONUS_DUREE
+    if _TECH.search(text):
+        out.append(rules.TECHNIQUE["label"])
+    if _SHOP.search(text):
+        out.append(rules.BOUTIQUE["label"])
+    languages = [f[7:] for f in flags if f.startswith("langue:")] + required_languages(job_title)
+    languages += [name for name, pattern in _LANG_ADS.items() if pattern.search(text)]
+    if languages:
+        out.append(f"{rules.LANGUES['label']} : {languages[0]}")
+
+    base = min(10.0, points)
+    if out:                                  # chaque élimination de plus éloigne encore l'offre
+        base = min(base, rules.PLAFOND) - 0.5 * (len(out) - 1)
+    total = points + (rules.BONUS_RENTREE if status == TARGET else 0)
+    return {"base": round(max(1.0, base), 1), "points": round(total, 2), "eliminated": out,
+            "reasons": [f"– {r}" for r in out] + [f"+ {r}" for r in plus] + [f"– {r}" for r in minus]}
+
+def final_score(base, start_status, eliminated=False):
+    """Bonus de +1 pour un début à la rentrée 2027 ; plafond de 10, ou de 4 si l'offre est éliminée."""
+    bonus = rules.BONUS_RENTREE if start_status == TARGET else 0
+    return round(min(rules.PLAFOND if eliminated else 10.0, base + bonus), 1)
+
+def final_note(rating, start_status, ai_score=None):
+    """(note, source). L'IA a déjà tenu compte des dates : pas de bonus en plus. Le plafond s'applique à elle aussi."""
+    if ai_score is None:
+        return final_score(rating["base"], start_status, bool(rating["eliminated"])), "rules"
+    if rating["eliminated"] and ai_score > rules.PLAFOND:
+        return float(rules.PLAFOND), "rules"
+    return round(float(ai_score), 1), "ai"

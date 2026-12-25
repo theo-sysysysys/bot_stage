@@ -26,13 +26,14 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote
 
-from ai_evaluator import evaluate_job_with_gemini
-from ats_connectors import Http, fetch_company, lane_of
+from ai_evaluator import GEMINI_MODEL, GeminiUnavailable, evaluate_job_with_gemini
+from ats_connectors import ENRICHERS, Http, RateLimitError, fetch_company, fetch_description, lane_of
 from browser_scrapers import worker
-from offers import (EXCLUDED, LOCATION_TIERS, PARIS, TARGET, UNKNOWN, canonical_url, detect_duration, detect_start,
-                    fingerprint, final_score, is_match, location_from_title, location_tier, parse_date, parse_title,
-                    score_offer, utc_now, _norm_city)
-from site_export import EMPTY_GRACE, STALE_GRACE, export_health, export_jobs, merge_active, load_health, offer_record, without_private
+from offers import (EXCLUDED, LOCATION_TIERS, PARIS, TARGET, UNKNOWN, analysis_of, canonical_url, detect_start, final_note,
+                    fingerprint, is_match, location_from_title, location_tier, parse_date, parse_title,
+                    rate_offer, utc_now, _norm_city)
+from site_export import (EMPTY_GRACE, STALE_GRACE, ZONES, export_health, export_jobs, kept_records, load_health, offer_record,
+                         score_fields, sort_records, without_private)
 
 # --------------------------------------------------------------------------- configuration
 
@@ -45,9 +46,11 @@ API_PARALLEL = 10               # appels ATS simultanés
 WORKDAY_BATCH = int(os.environ.get("WORKDAY_BATCH", "5"))   # portails Workday interrogés par passage, à tour de rôle
 WORKDAY_PAUSE_S = 10            # pause entre deux portails Workday
 MEMORY_EXPIRY = timedelta(days=150)
-ANALYSIS_VERSION = 1            # à incrémenter si les règles de date changent : les descriptions seront relues
+ANALYSIS_VERSION = 2            # à incrémenter si la lecture des descriptions change : elles seront relues
 MAX_AI_PER_RUN = int(os.environ.get("MAX_AI_PER_RUN", "25"))
-AI_MIN_SCORE = 6                # Gemini ne relit que les offres déjà jugées pertinentes
+AI_MIN_SCORE = 6                # Gemini ne relit que les offres déjà jugées pertinentes par les règles
+AI_INTERVAL_S = float(os.environ.get("GEMINI_INTERVAL_S", "13"))    # soit moins de 5 appels par minute (offre gratuite)
+AI_MAX_S = 600                  # temps total accordé à Gemini par passage ; le reste suit au passage suivant
 # "pepites" (défaut) : seulement les offres exceptionnelles · "off" : aucun message
 SLACK_MODE = os.environ.get("SLACK_MODE", "pepites").strip().lower() or "pepites"
 PEPITE_MIN_SCORE = 9
@@ -56,6 +59,7 @@ WEEKLY_WINDOW = timedelta(days=7)
 RECAP_HOUR = 20
 
 TARGETS = json.loads(Path(__file__).with_name("companies.json").read_text(encoding="utf-8"))
+HTTP = Http()                   # partagé par tout le passage : un blocage Workday vaut aussi pour les descriptions à la demande
 
 
 # --------------------------------------------------------------------------- collecte
@@ -72,9 +76,9 @@ def workday_rotation(targets, health):
     workday = sorted((t for t in targets if t.get("ats") == "workday"), key=last_try)
     return [t for t in targets if t.get("ats") != "workday"] + workday[:WORKDAY_BATCH], workday[WORKDAY_BATCH:]
 
-def _run_api(targets, wants_detail, results):
+def _run_api(targets, wants_detail, results, http=None):
     """Interroge les API ATS en parallèle, et les portails Workday un par un jusqu'au premier 429 persistant."""
-    http, lanes = Http(), {}
+    http, lanes = http or Http(), {}
     for t in targets:
         lanes.setdefault(lane_of(t), []).append(t)
 
@@ -103,7 +107,7 @@ def run_all(targets, wants_detail):
     api = [t for t in targets if "ats" in t]
     pending = [t for t in targets if "ats" not in t]
     api_results, api_left = queue.Queue(), len(api)
-    threading.Thread(target=_run_api, args=(api, wants_detail, api_results), daemon=True).start()
+    threading.Thread(target=_run_api, args=(api, wants_detail, api_results, HTTP), daemon=True).start()
     ctx = mp.get_context("spawn")            # fork est dangereux une fois des threads lancés
     running = []
     while pending or running or api_left:
@@ -451,7 +455,6 @@ def recap_window(now, length=RECAP_WINDOW):
     return end - length, end
 
 def offers_between(seen, since, until):
-    sectors = {t["name"]: t["sector"] for t in TARGETS}
     announced, skipped = [], []
     for url, entry in seen.items():
         found = parse_date(entry.get("first_seen"))
@@ -469,7 +472,7 @@ def offers_between(seen, since, until):
         if offer["score"] is None:
             if not is_match(url, {"title": title}):
                 continue
-            offer["score"] = score_offer(title, "", sectors.get(company, ""))
+            offer["score"] = rate_entry(entry)[0]
         announced.append(offer)
     announced.sort(key=lambda o: o["found"])
     return announced, skipped
@@ -499,42 +502,112 @@ def run_recap(dry_run):
                                f"Le bot surveille toujours {len(TARGETS)} entreprises ✅"}}]}
     return 0 if slack_send(payload, dry_run) else 1
 
-def analyse(job, sector, cached, now):
-    """Début, durée et note de base d'une offre. L'analyse faite avec la description est mise en mémoire,
-    pour ne pas redemander cette description à chaque passage."""
-    if "description" not in job and cached and cached.get("v") == ANALYSIS_VERSION and cached.get("described"):
-        return cached
-    description = job.get("description", "")
-    status, start = detect_start(job["title"], description, parse_date(job.get("posted")) or now)
-    return {"v": ANALYSIS_VERSION, "described": "description" in job, "status": status, "start": start,
-            "duration": detect_duration(job["title"], description),
-            "base": score_offer(job["title"], description, sector)}
+def analyse(job, cached, now):
+    """Ce qu'il faut retenir d'une offre : début, durée et mots-clés de la description (jamais son texte).
 
-def evaluate_with_ai(offers):
-    """Affine la note des offres les plus prometteuses avec Gemini, dans la limite de MAX_AI_PER_RUN."""
-    todo = [o for o in offers if "ai_score" not in o["entry"] and o["analysis"]["base"] >= AI_MIN_SCORE]
+    Sans description à ce passage, on garde ce qu'elle avait appris la dernière fois, même avec une ancienne version.
+    """
+    if "description" not in job and cached and cached.get("described"):
+        return {k: v for k, v in cached.items() if k != "base"}
+    return {"v": ANALYSIS_VERSION, "described": "description" in job,
+            **analysis_of(job["title"], job.get("description", ""), parse_date(job.get("posted")) or now)}
+
+def rate_entry(entry):
+    """(note, source, détail) d'une offre en mémoire, avec les règles actuelles."""
+    title, location = legacy_location(entry)
+    sector = next((t["sector"] for t in TARGETS if t["name"] == entry.get("company")), "")
+    analysis = entry.get("analysis") or analyse({"title": title, "posted": entry.get("posted")}, None, utc_now())
+    rating = rate_offer(title, location, entry.get("company") or "", sector, analysis)
+    return *final_note(rating, analysis["status"], entry.get("ai_score")), rating
+
+def rate(offer):
+    """Met à jour la note d'une offre du passage (règles, plafond, note de l'IA si elle existe)."""
+    entry, company = offer["entry"], offer["company"]
+    offer["rating"] = rate_offer(offer["title"], offer["location"], company["name"], company["sector"], offer["analysis"])
+    offer["score"], offer["source"] = final_note(offer["rating"], offer["analysis"]["status"], entry.get("ai_score"))
+    entry["score"] = offer["score"]
+
+def read_description(offer, now):
+    """Va chercher la description manquante (Workday, SmartRecruiters), puis refait l'analyse et la note."""
+    job = {"title": offer["title"], "location": offer["location"], "posted": offer["entry"].get("posted")}
+    job["description"] = offer["description"] = fetch_description(HTTP, offer["company"], offer["url"], job)
+    offer["location"] = offer["entry"]["location"] = job["location"]
+    offer["analysis"] = offer["entry"]["analysis"] = analyse(job, None, now)
+    if offer["analysis"]["status"] == EXCLUDED:
+        offer["entry"]["skipped"] = "date"
+    rate(offer)
+
+def worth_ai(offer):
+    return ("ai_score" not in offer["entry"] and not offer["rating"]["eliminated"]
+            and offer["analysis"]["status"] != EXCLUDED and offer["score"] >= AI_MIN_SCORE)
+
+def evaluate_with_ai(offers, now):
+    """Fait noter par Gemini les offres non éliminées, les mieux classées par les règles d'abord.
+
+    Ce qui n'est pas noté (quota, panne, description illisible) garde sa note par règles et repasse au passage suivant.
+    """
+    todo = [o for o in offers if worth_ai(o)]
     if not todo:
         return
     if not os.environ.get("GEMINI_API_KEY"):
-        print(f"\nℹ️  GEMINI_API_KEY absente : notes calculées par mots-clés ({len(todo)} offres auraient été relues par l'IA).")
+        print(f"\nℹ️  GEMINI_API_KEY absente : notes calculées par les règles ({len(todo)} offres auraient été relues par l'IA).")
         return
-    todo.sort(key=lambda o: (o["verdict"] != "new", o["analysis"]["status"] != TARGET,
-                             location_tier(o["location"]) != "paca", -o["analysis"]["base"]))
-    print(f"\n🤖 Relecture Gemini de {min(len(todo), MAX_AI_PER_RUN)} offres sur {len(todo)} en attente")
-    failures = 0
-    for o in todo[:MAX_AI_PER_RUN]:
-        result = evaluate_job_with_gemini(o["title"], o["company"]["name"], o["location"],
-                                          o["description"] or "Pas de description fournie, juge sur le titre.")
+    # Une offre que Gemini a déjà refusée deux fois ne doit pas bloquer la tête de la file
+    todo.sort(key=lambda o: (o["entry"].get("ai_failures", 0) >= 2, -o["score"], -o["rating"]["points"], o["verdict"] != "new"))
+    print(f"\n🤖 Gemini ({GEMINI_MODEL}) : {len(todo)} offres en attente, {MAX_AI_PER_RUN} au plus par passage")
+    started, last_call = time.monotonic(), None
+    calls = rated = failures = unread = 0
+    unreadable = {"workday": 3} if HTTP.workday_blocked else {}      # échecs de lecture par ATS ; à 3, on n'insiste plus
+    stop = ""
+    for o in todo:
+        if calls >= MAX_AI_PER_RUN:
+            stop = f"limite de {MAX_AI_PER_RUN} appels par passage"
+        elif time.monotonic() - started > AI_MAX_S:
+            stop = f"limite de {AI_MAX_S // 60} min par passage"
+        if stop:
+            break
+        ats = o["company"].get("ats")
+        if not o["description"] and ats in ENRICHERS:
+            if unreadable.get(ats, 0) >= 3:
+                unread += 1
+                continue
+            try:
+                read_description(o, now)
+                unreadable[ats] = 0
+            except Exception as e:
+                unread += 1
+                unreadable[ats] = 3 if isinstance(e, RateLimitError) else unreadable.get(ats, 0) + 1
+                print(f"   ⏭️  Description illisible, note par règles gardée : {o['title'][:60]} ({o['company']['name']}) · {str(e)[:100]}")
+                continue
+            if not worth_ai(o):
+                continue                     # la description a révélé un critère éliminatoire ou une mauvaise date
+        if last_call is not None:
+            time.sleep(max(0, AI_INTERVAL_S - (time.monotonic() - last_call)))
+        last_call = time.monotonic()
+        calls += 1
+        try:
+            result = evaluate_job_with_gemini(o["title"], o["company"]["name"], o["location"],
+                                              o["description"] or "Pas de description fournie, juge sur le titre.")
+        except GeminiUnavailable as e:
+            stop = f"Gemini indisponible : {e}"
+            break
         if result is None:
+            o["entry"]["ai_failures"] = o["entry"].get("ai_failures", 0) + 1
             failures += 1
-            if failures == 2:
-                print("⚠️  Gemini indisponible : les offres restantes gardent leur note par mots-clés.")
-                return
+            if failures == 3:
+                stop = "3 échecs de suite, causes ci-dessus"
+                break
             continue
         failures = 0
+        rated += 1
+        o["entry"].pop("ai_failures", None)
         o["entry"]["ai_score"] = result["score"]
         o["ai"] = result                     # justification et lettre : en mémoire seulement, pour Slack
-        print(f"   {result['score']:>2}/10  {o['title'][:80]} ({o['company']['name']})")
+        rate(o)
+        print(f"   {result['score']:>4g}/10  {o['title'][:80]} ({o['company']['name']})")
+    left = sum(worth_ai(o) for o in todo)
+    print(f"🤖 Gemini : {rated} offres notées, {left} en attente" + (f", dont {unread} sans description lisible" if unread else "")
+          + (f". Arrêt : {stop}" if stop else "") + (". Reprise au prochain passage, les mieux classées d'abord." if left else "."))
 
 def deduplicate(offers):
     """Même entreprise, même intitulé, même ville : on ne montre que l'annonce la plus récente."""
@@ -580,6 +653,8 @@ def notify_pepites(offers, dry_run):
                    dry_run, mention=False)
 
 def run_scrape(targets, dry_run, use_ai=True):
+    global HTTP
+    HTTP = Http()
     seen = load_seen()
     index = SeenIndex(seen)
     now_dt = utc_now()
@@ -591,11 +666,17 @@ def run_scrape(targets, dry_run, use_ai=True):
     print(f"🔎 Analyse de {len(targets)} entreprises{mode}\n")
 
     def wants_detail(company, url, job):
-        # Une requête de plus seulement si le titre ne dit rien de la date et que l'offre n'a jamais été lue
+        # Une requête de plus seulement si le titre ne dit rien de la date et que l'offre n'a pas déjà été lue.
+        # Une offre éliminée par son titre ou son lieu ne vaut ni une relecture, ni une requête Workday.
         if not is_match(url, job) or detect_start(job["title"], "", now_dt)[0] != UNKNOWN:
             return False
         cached = seen.get(index.known_url(url), {}).get("analysis") or {}
-        return not (cached.get("described") and cached.get("v") == ANALYSIS_VERSION)
+        if cached.get("described") and cached.get("v") == ANALYSIS_VERSION:
+            return False
+        if not cached.get("described") and company["ats"] != "workday":
+            return True
+        location = job.get("location") or location_from_title(job["title"])
+        return not rate_offer(job["title"], location, company["name"], company["sector"])["eliminated"]
 
     selected, waiting = workday_rotation(targets, health)
     results = {t["name"]: {"status": "postponed", "message": "Reporté : lu à tour de rôle avec les autres portails Workday",
@@ -639,7 +720,7 @@ def run_scrape(targets, dry_run, use_ai=True):
                     verdict = "baseline"
                 index.add(url, name, job["title"], location)
             entry["last_seen"] = today
-            entry["analysis"] = analysis = analyse(job, t["sector"], entry.get("analysis"), now_dt)
+            entry["analysis"] = analysis = analyse(job, entry.get("analysis"), now_dt)
             if analysis["status"] == EXCLUDED:
                 entry["skipped"] = "date"
                 excluded += 1
@@ -655,19 +736,45 @@ def run_scrape(targets, dry_run, use_ai=True):
         print(f"{'✅' if payload else '⚠️ '} {name:<30} {len(payload):>5} lues · {len(matching):>4} stages · "
               f"{excluded:>4} hors période · {new:>3} nouvelles  [{elapsed:.0f}s]")
 
-    offers = deduplicate(offers)
-    if use_ai and not dry_run:
-        evaluate_with_ai(offers)
+    # Sites non lus à ce passage : leurs offres gardent un sursis, plus court si le site a répondu sans rien lister
+    unavailable = {}
+    for t in TARGETS:
+        r = results.get(t["name"], {})
+        if not r.get("analyzed"):
+            unavailable[t["name"]] = EMPTY_GRACE if r.get("status") == "ok" else STALE_GRACE
+    # Elles sont renotées comme les autres : les nouvelles règles valent tout de suite, même pour un site en panne
+    by_name = {t["name"]: t for t in TARGETS}
+    kept = []
+    for record in kept_records(unavailable, now_dt):
+        entry = seen.get(record.get("url")) or {"title": record["title"], "location": record.get("location") or "",
+                                                "posted": record.get("published_at")}
+        title, location = legacy_location(entry)
+        location = location or record.get("location") or ""
+        analysis = analyse({"title": title, "posted": entry.get("posted")}, entry.get("analysis"), now_dt)
+        kept.append({"company": by_name[record["company"]], "url": record.get("url") or "", "title": title, "location": location,
+                     "entry": entry, "analysis": analysis, "verdict": "kept", "description": "", "record": record})
 
-    fresh = {}
+    offers = deduplicate(offers) + kept
+    for o in offers:
+        rate(o)
+    if use_ai and not dry_run:
+        evaluate_with_ai(offers, now_dt)
+    offers = [o for o in offers if o["analysis"]["status"] != EXCLUDED]
+
+    records = []
     for o in offers:
         entry, analysis = o["entry"], o["analysis"]
-        o["score"] = entry["score"] = final_score(entry.get("ai_score", analysis["base"]), analysis["status"])
+        note = score_fields(o["score"], o["source"], o["rating"])
+        if o["verdict"] == "kept":
+            records.append({**o["record"], "location": o["location"], "zone": ZONES[location_tier(o["location"])],
+                            "start_date": analysis["start"] or None, "start_status": analysis["status"],
+                            "rentree_2027": analysis["status"] == TARGET, "duration": analysis["duration"] or None, **note})
+            continue
         posted = entry.get("posted")
         first_seen = None if entry.get("baseline") else entry.get("first_seen")
-        fresh.setdefault(o["company"]["name"], []).append(offer_record(
-            o["company"], o["url"], o["title"], o["location"], analysis, o["score"],
-            posted, entry.get("first_seen"), posted or first_seen, now))
+        records.append(offer_record(o["company"], o["url"], o["title"], o["location"], analysis, note,
+                                    posted, entry.get("first_seen"), posted or first_seen, now))
+    records = sort_records(records)
 
     ok = [r for r in results.values() if r["status"] == "ok"]
     postponed = sum(r["status"] == "postponed" for r in results.values())
@@ -675,14 +782,10 @@ def run_scrape(targets, dry_run, use_ai=True):
           f"{sum(r['matched'] for r in ok)} stages · {sum(r['excluded'] for r in ok)} hors période · "
           f"{sum(r['new'] for r in ok)} nouvelles")
     if not dry_run:
+        for entry in seen.values():          # offres plus en ligne : même barème, pour le récap et le bilan
+            if "score" in entry:
+                entry["score"] = rate_entry(entry)[0]
         save_seen(seen)
-        # Sites non lus à ce passage : leurs offres gardent un sursis, plus court si le site a répondu sans rien lister
-        unavailable = {}
-        for t in TARGETS:
-            r = results.get(t["name"], {})
-            if not r.get("analyzed"):
-                unavailable[t["name"]] = EMPTY_GRACE if r.get("status") == "ok" else STALE_GRACE
-        records = merge_active(fresh, unavailable, now_dt)
         export_jobs(records, now_dt)
         health = export_health(results, TARGETS, now_dt)
         print(f"🌐 docs/jobs.json : {len(records)} offres actives, dont {sum(r['rentree_2027'] for r in records)} pour la rentrée "

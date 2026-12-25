@@ -47,7 +47,8 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(len(jobs), 2)                       # a/2 et a/4 : même offre publiée deux fois
         top, other = jobs
         self.assertEqual((top["zone"], top["start_date"], top["rentree_2027"]), ("PACA", "Septembre 2027", True))
-        self.assertEqual(top["score"], other["score"] + 1)
+        self.assertEqual(other["score"], 4)                  # Paris : plafonné, quelle que soit la mission
+        self.assertGreaterEqual(top["score"], 9)
         self.assertIsNone(other["start_date"])
         self.assertEqual(seen["https://a/3"]["skipped"], "date")
         self.assertEqual(health["summary"]["by_error"], {"403": 1})
