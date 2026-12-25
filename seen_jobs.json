@@ -8947,7 +8947,8 @@
       "duration": "6 mois",
       "base": 6.5
     },
-    "score": 7.5
+    "score": 4,
+    "ai_score": 3
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/LVMH03192": {
     "company": "LVMH",
@@ -34813,7 +34814,7 @@
     "first_seen": "2026-10-20T22:52:48+00:00",
     "posted": null,
     "fingerprint": "f7e89899e1a05899",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": false,
@@ -52384,7 +52385,8 @@
       "duration": "",
       "base": 6.5
     },
-    "score": 7.5
+    "score": 4,
+    "ai_score": 3
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/GIV02784": {
     "company": "LVMH",
@@ -57924,7 +57926,8 @@
       "duration": "6 mois",
       "base": 6.5
     },
-    "score": 7.5
+    "score": 5,
+    "ai_score": 4
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/LVMH03255": {
     "company": "LVMH",
@@ -86663,7 +86666,7 @@
     "fingerprint": "9bcc2c52f0cf8573",
     "skipped": "date",
     "baseline": true,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "analysis": {
       "v": 1,
       "described": true,
@@ -88087,7 +88090,8 @@
       "duration": "6 mois",
       "base": 7.0
     },
-    "score": 8.0
+    "score": 4,
+    "ai_score": 3
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/LVMH03269": {
     "company": "LVMH",
@@ -88179,7 +88183,8 @@
       "duration": "6 mois",
       "base": 7.0
     },
-    "score": 8.0
+    "score": 5,
+    "ai_score": 4
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/LOEW02760": {
     "company": "LVMH",
@@ -88251,7 +88256,8 @@
       "duration": "6 mois",
       "base": 7.0
     },
-    "score": 8.0
+    "score": 4,
+    "ai_score": 3
   },
   "https://iagtme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/10393/": {
     "company": "Red Bull Racing",

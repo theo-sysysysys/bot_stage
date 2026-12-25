@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T04:05:10+00:00",
+ "generated_at": "2026-12-25T10:35:55+00:00",
  "summary": {
   "total": 116,
-  "ok": 82,
+  "ok": 85,
   "empty": 9,
-  "error": 25,
+  "error": 22,
   "by_error": {
-   "429": 18,
+   "429": 16,
    "404": 1,
-   "403": 4,
+   "403": 3,
    "réseau": 1,
    "timeout": 1
   }
@@ -21,11 +21,11 @@
    "status": "ok",
    "error": null,
    "message": null,
-   "analyzed": 1779,
+   "analyzed": 1777,
    "matched": 494,
-   "seconds": 38,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 35,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -38,9 +38,9 @@
    "analyzed": 0,
    "matched": 0,
    "seconds": 53,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-23T10:04:08+00:00",
-   "failures": 7
+   "failures": 8
   },
   {
    "company": "Audemars Piguet",
@@ -52,8 +52,8 @@
    "analyzed": 98,
    "matched": 4,
    "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -66,7 +66,7 @@
    "analyzed": 0,
    "matched": 0,
    "seconds": 4,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": null,
    "failures": 0
   },
@@ -79,9 +79,9 @@
    "message": null,
    "analyzed": 20,
    "matched": 1,
-   "seconds": 12,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 10,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -94,9 +94,9 @@
    "analyzed": 0,
    "matched": 0,
    "seconds": 4,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": null,
-   "failures": 9
+   "failures": 10
   },
   {
    "company": "Swatch Group",
@@ -107,9 +107,9 @@
    "message": null,
    "analyzed": 10,
    "matched": 0,
-   "seconds": 6,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 7,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -121,24 +121,24 @@
    "message": null,
    "analyzed": 11,
    "matched": 0,
-   "seconds": 15,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 12,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
    "company": "Tudor",
    "sector": "Luxe",
    "source": "site web",
-   "status": "error",
-   "error": "403",
-   "message": "HTTP 403 sur https://talent.tudorwatch.com/nos-offres",
-   "analyzed": 0,
+   "status": "ok",
+   "error": null,
+   "message": null,
+   "analyzed": 13,
    "matched": 0,
-   "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-24T13:02:25+00:00",
-   "failures": 3
+   "seconds": 4,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
+   "failures": 0
   },
   {
    "company": "Chopard",
@@ -149,9 +149,9 @@
    "message": null,
    "analyzed": 30,
    "matched": 1,
-   "seconds": 11,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 8,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -163,9 +163,9 @@
    "message": null,
    "analyzed": 12,
    "matched": 2,
-   "seconds": 5,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 4,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -177,10 +177,10 @@
    "message": "HTTP 429 sur https://cc.wd3.myworkdayjobs.com/wday/cxs/cc/ChanelCareers/jobs",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 112,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 54,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-23T10:04:08+00:00",
-   "failures": 7
+   "failures": 8
   },
   {
    "company": "Hermès",
@@ -189,11 +189,11 @@
    "status": "ok",
    "error": null,
    "message": null,
-   "analyzed": 21,
-   "matched": 12,
-   "seconds": 31,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "analyzed": 9,
+   "matched": 4,
+   "seconds": 42,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -205,10 +205,10 @@
    "message": "HTTP 429 sur https://swarovski.wd3.myworkdayjobs.com/wday/cxs/swarovski/Swarovski/jobs",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 55,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 54,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-23T22:28:59+00:00",
-   "failures": 5
+   "failures": 6
   },
   {
    "company": "Pernod Ricard",
@@ -219,10 +219,10 @@
    "message": "HTTP 429 sur https://pernodricard.wd3.myworkdayjobs.com/wday/cxs/pernodricard/pernod-ricard/j",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 55,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 78,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-23T10:04:08+00:00",
-   "failures": 7
+   "failures": 8
   },
   {
    "company": "SMCP (Sandro, Maje)",
@@ -233,9 +233,9 @@
    "message": null,
    "analyzed": 32,
    "matched": 32,
-   "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -247,9 +247,9 @@
    "message": null,
    "analyzed": 14,
    "matched": 1,
-   "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -262,8 +262,8 @@
    "analyzed": 62,
    "matched": 42,
    "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -275,9 +275,9 @@
    "message": null,
    "analyzed": 694,
    "matched": 304,
-   "seconds": 3,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 2,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -289,8 +289,8 @@
    "message": null,
    "analyzed": 0,
    "matched": 0,
-   "seconds": 35,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 34,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": null,
    "failures": 0
   },
@@ -302,10 +302,10 @@
    "error": null,
    "message": null,
    "analyzed": 5,
-   "matched": 2,
-   "seconds": 13,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "matched": 1,
+   "seconds": 12,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -318,9 +318,9 @@
    "analyzed": 0,
    "matched": 0,
    "seconds": 3,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-24T13:02:25+00:00",
-   "failures": 3
+   "failures": 4
   },
   {
    "company": "Bentley",
@@ -331,8 +331,8 @@
    "message": null,
    "analyzed": 0,
    "matched": 0,
-   "seconds": 23,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 16,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": null,
    "failures": 0
   },
@@ -345,9 +345,9 @@
    "message": null,
    "analyzed": 4,
    "matched": 2,
-   "seconds": 14,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 11,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -359,10 +359,10 @@
    "message": "HTTP 429 sur https://formulaone.wd3.myworkdayjobs.com/wday/cxs/formulaone/F1/jobs",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 55,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 54,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-24T19:44:29+00:00",
-   "failures": 2
+   "failures": 3
   },
   {
    "company": "McLaren Racing",
@@ -373,9 +373,9 @@
    "message": null,
    "analyzed": 12,
    "matched": 3,
-   "seconds": 7,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 6,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -387,9 +387,9 @@
    "message": null,
    "analyzed": 9,
    "matched": 0,
-   "seconds": 7,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 4,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -401,9 +401,9 @@
    "message": null,
    "analyzed": 12,
    "matched": 2,
-   "seconds": 23,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 19,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -415,9 +415,9 @@
    "message": null,
    "analyzed": 22,
    "matched": 0,
-   "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -429,10 +429,10 @@
    "message": "HTTP 403 sur https://www.alpinecars.com/en/formula-1/careers/",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 3,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 2,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": null,
-   "failures": 9
+   "failures": 10
   },
   {
    "company": "City Football Group",
@@ -443,9 +443,9 @@
    "message": null,
    "analyzed": 18,
    "matched": 0,
-   "seconds": 11,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 9,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -457,9 +457,9 @@
    "message": null,
    "analyzed": 3,
    "matched": 1,
-   "seconds": 9,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 8,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -472,8 +472,8 @@
    "analyzed": 24,
    "matched": 0,
    "seconds": 1,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -485,10 +485,10 @@
    "message": "HTTP 429 sur https://parissaintgermain.wd3.myworkdayjobs.com/wday/cxs/parissaintgermain/rejoi",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 55,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 54,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-23T22:28:59+00:00",
-   "failures": 5
+   "failures": 6
   },
   {
    "company": "Nike",
@@ -500,9 +500,9 @@
    "analyzed": 0,
    "matched": 0,
    "seconds": 52,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-24T19:44:29+00:00",
-   "failures": 2
+   "failures": 3
   },
   {
    "company": "Adidas",
@@ -511,11 +511,11 @@
    "status": "ok",
    "error": null,
    "message": null,
-   "analyzed": 168,
+   "analyzed": 167,
    "matched": 8,
-   "seconds": 12,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 11,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -528,8 +528,8 @@
    "analyzed": 10,
    "matched": 0,
    "seconds": 5,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -542,8 +542,8 @@
    "analyzed": 62,
    "matched": 8,
    "seconds": 1,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -556,8 +556,8 @@
    "analyzed": 20,
    "matched": 0,
    "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -570,8 +570,8 @@
    "analyzed": 21,
    "matched": 0,
    "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -584,8 +584,8 @@
    "analyzed": 92,
    "matched": 0,
    "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -597,9 +597,9 @@
    "message": null,
    "analyzed": 17,
    "matched": 3,
-   "seconds": 7,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 6,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -612,8 +612,8 @@
    "analyzed": 30,
    "matched": 1,
    "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -626,9 +626,9 @@
    "analyzed": 0,
    "matched": 0,
    "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": null,
-   "failures": 9
+   "failures": 10
   },
   {
    "company": "BCG",
@@ -639,9 +639,9 @@
    "message": null,
    "analyzed": 20,
    "matched": 10,
-   "seconds": 17,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 16,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -654,8 +654,8 @@
    "analyzed": 212,
    "matched": 28,
    "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -667,9 +667,9 @@
    "message": null,
    "analyzed": 25,
    "matched": 5,
-   "seconds": 8,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 7,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -681,10 +681,10 @@
    "message": "HTTP 429 sur https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/MMC/jobs",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 62,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 53,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-23T10:04:08+00:00",
-   "failures": 7
+   "failures": 8
   },
   {
    "company": "Portas Consulting",
@@ -695,10 +695,10 @@
    "message": "Page.goto: net::ERR_CONNECTION_REFUSED at https://www.portasconsulting.com/careers/",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 3,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": null,
-   "failures": 9
+   "failures": 10
   },
   {
    "company": "L.E.K. Consulting",
@@ -710,7 +710,7 @@
    "analyzed": 0,
    "matched": 0,
    "seconds": 5,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": null,
    "failures": 0
   },
@@ -723,8 +723,8 @@
    "message": null,
    "analyzed": 0,
    "matched": 0,
-   "seconds": 32,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 6,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": null,
    "failures": 0
   },
@@ -737,8 +737,8 @@
    "message": null,
    "analyzed": 0,
    "matched": 0,
-   "seconds": 5,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 4,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": null,
    "failures": 0
   },
@@ -752,8 +752,8 @@
    "analyzed": 18,
    "matched": 6,
    "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -766,7 +766,7 @@
    "analyzed": 0,
    "matched": 0,
    "seconds": 32,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": null,
    "failures": 0
   },
@@ -780,8 +780,8 @@
    "analyzed": 148,
    "matched": 8,
    "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -794,9 +794,9 @@
    "analyzed": 0,
    "matched": 0,
    "seconds": 31,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": null,
-   "failures": 9
+   "failures": 10
   },
   {
    "company": "Wavestone",
@@ -807,9 +807,9 @@
    "message": null,
    "analyzed": 287,
    "matched": 161,
-   "seconds": 3,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 2,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -822,8 +822,8 @@
    "analyzed": 25,
    "matched": 24,
    "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -835,9 +835,9 @@
    "message": null,
    "analyzed": 27,
    "matched": 12,
-   "seconds": 3,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 2,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -849,9 +849,9 @@
    "message": null,
    "analyzed": 17,
    "matched": 13,
-   "seconds": 3,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 2,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -864,8 +864,8 @@
    "analyzed": 11,
    "matched": 11,
    "seconds": 3,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -878,8 +878,8 @@
    "analyzed": 144,
    "matched": 131,
    "seconds": 3,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -892,8 +892,8 @@
    "analyzed": 27,
    "matched": 4,
    "seconds": 1,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -906,8 +906,8 @@
    "analyzed": 82,
    "matched": 2,
    "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -919,9 +919,9 @@
    "message": null,
    "analyzed": 29,
    "matched": 7,
-   "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -933,9 +933,9 @@
    "message": null,
    "analyzed": 142,
    "matched": 14,
-   "seconds": 3,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 2,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -945,11 +945,11 @@
    "status": "ok",
    "error": null,
    "message": null,
-   "analyzed": 124,
-   "matched": 27,
-   "seconds": 12,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "analyzed": 100,
+   "matched": 26,
+   "seconds": 39,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -961,10 +961,10 @@
    "message": "HTTP 429 sur https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 55,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 54,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-23T10:04:08+00:00",
-   "failures": 7
+   "failures": 8
   },
   {
    "company": "Deloitte (Monitor)",
@@ -975,9 +975,9 @@
    "message": null,
    "analyzed": 10,
    "matched": 10,
-   "seconds": 4,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 3,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -990,7 +990,7 @@
    "analyzed": 0,
    "matched": 0,
    "seconds": 3,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": null,
    "failures": 0
   },
@@ -1003,24 +1003,24 @@
    "message": "HTTP 429 sur https://rothschildandco.wd3.myworkdayjobs.com/wday/cxs/rothschildandco/Rothschil",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 55,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 54,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-23T10:04:08+00:00",
-   "failures": 7
+   "failures": 8
   },
   {
    "company": "BlackRock",
    "sector": "Finance",
    "source": "workday",
-   "status": "error",
-   "error": "429",
-   "message": "HTTP 429 sur https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professiona",
-   "analyzed": 0,
+   "status": "ok",
+   "error": null,
+   "message": null,
+   "analyzed": 20,
    "matched": 0,
-   "seconds": 53,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-24T19:44:29+00:00",
-   "failures": 2
+   "seconds": 24,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
+   "failures": 0
   },
   {
    "company": "Qube Research & Technologies",
@@ -1031,9 +1031,9 @@
    "message": null,
    "analyzed": 204,
    "matched": 17,
-   "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1046,8 +1046,8 @@
    "analyzed": 202,
    "matched": 23,
    "seconds": 1,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1059,9 +1059,9 @@
    "message": null,
    "analyzed": 78,
    "matched": 1,
-   "seconds": 3,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1074,8 +1074,8 @@
    "analyzed": 52,
    "matched": 2,
    "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1088,8 +1088,8 @@
    "analyzed": 200,
    "matched": 0,
    "seconds": 1,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1102,8 +1102,8 @@
    "analyzed": 27,
    "matched": 1,
    "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1116,8 +1116,8 @@
    "analyzed": 16,
    "matched": 1,
    "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1130,8 +1130,8 @@
    "analyzed": 13,
    "matched": 1,
    "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1143,9 +1143,9 @@
    "message": null,
    "analyzed": 10,
    "matched": 0,
-   "seconds": 6,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 4,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1158,7 +1158,7 @@
    "analyzed": 0,
    "matched": 0,
    "seconds": 3,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": null,
    "failures": 0
   },
@@ -1171,9 +1171,9 @@
    "message": null,
    "analyzed": 117,
    "matched": 12,
-   "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1186,8 +1186,8 @@
    "analyzed": 19,
    "matched": 1,
    "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1197,11 +1197,11 @@
    "status": "ok",
    "error": null,
    "message": null,
-   "analyzed": 33,
+   "analyzed": 32,
    "matched": 1,
-   "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1213,9 +1213,9 @@
    "message": null,
    "analyzed": 375,
    "matched": 4,
-   "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 4,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1227,9 +1227,9 @@
    "message": null,
    "analyzed": 249,
    "matched": 9,
-   "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 3,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1242,8 +1242,8 @@
    "analyzed": 198,
    "matched": 10,
    "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1255,9 +1255,9 @@
    "message": null,
    "analyzed": 721,
    "matched": 15,
-   "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 4,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1269,9 +1269,9 @@
    "message": null,
    "analyzed": 331,
    "matched": 4,
-   "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 3,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1284,8 +1284,8 @@
    "analyzed": 9,
    "matched": 2,
    "seconds": 1,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1297,9 +1297,9 @@
    "message": null,
    "analyzed": 117,
    "matched": 3,
-   "seconds": 1,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 3,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1311,9 +1311,9 @@
    "message": null,
    "analyzed": 29,
    "matched": 2,
-   "seconds": 1,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 2,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1325,9 +1325,9 @@
    "message": null,
    "analyzed": 13,
    "matched": 3,
-   "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1340,8 +1340,8 @@
    "analyzed": 61,
    "matched": 9,
    "seconds": 1,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1353,9 +1353,9 @@
    "message": null,
    "analyzed": 23,
    "matched": 1,
-   "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1367,9 +1367,9 @@
    "message": null,
    "analyzed": 25,
    "matched": 0,
-   "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1381,9 +1381,9 @@
    "message": null,
    "analyzed": 71,
    "matched": 2,
-   "seconds": 1,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 5,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1395,9 +1395,9 @@
    "message": null,
    "analyzed": 98,
    "matched": 6,
-   "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1410,8 +1410,8 @@
    "analyzed": 25,
    "matched": 2,
    "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1424,8 +1424,8 @@
    "analyzed": 13,
    "matched": 2,
    "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1438,8 +1438,8 @@
    "analyzed": 6,
    "matched": 5,
    "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1451,9 +1451,9 @@
    "message": null,
    "analyzed": 23,
    "matched": 3,
-   "seconds": 0,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1465,10 +1465,10 @@
    "message": "HTTP 429 sur https://criteo.wd3.myworkdayjobs.com/wday/cxs/criteo/Criteo_Career_Site/jobs",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 55,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 54,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-23T16:58:18+00:00",
-   "failures": 6
+   "failures": 7
   },
   {
    "company": "Amadeus (Sophia Antipolis)",
@@ -1479,9 +1479,9 @@
    "message": null,
    "analyzed": 58,
    "matched": 16,
-   "seconds": 62,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "seconds": 10,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1493,10 +1493,10 @@
    "message": "HTTP 429 sur https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 109,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 82,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-23T10:04:08+00:00",
-   "failures": 7
+   "failures": 8
   },
   {
    "company": "Thales",
@@ -1507,10 +1507,10 @@
    "message": "HTTP 429 sur https://thales.wd3.myworkdayjobs.com/wday/cxs/thales/Careers/jobs",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 55,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 102,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-23T10:04:08+00:00",
-   "failures": 7
+   "failures": 8
   },
   {
    "company": "Air Liquide",
@@ -1521,10 +1521,10 @@
    "message": "HTTP 429 sur https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirLiquideExter",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 57,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 132,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-23T10:04:08+00:00",
-   "failures": 7
+   "failures": 8
   },
   {
    "company": "Sanofi",
@@ -1535,24 +1535,24 @@
    "message": "HTTP 429 sur https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 55,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 54,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-23T10:04:08+00:00",
-   "failures": 7
+   "failures": 8
   },
   {
    "company": "Michelin",
    "sector": "Industrie",
    "source": "workday",
-   "status": "error",
-   "error": "429",
-   "message": "HTTP 429 sur https://michelinhr.wd3.myworkdayjobs.com/wday/cxs/michelinhr/Michelin/jobs",
-   "analyzed": 0,
-   "matched": 0,
-   "seconds": 63,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-23T16:58:18+00:00",
-   "failures": 6
+   "status": "ok",
+   "error": null,
+   "message": null,
+   "analyzed": 21,
+   "matched": 1,
+   "seconds": 11,
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
+   "failures": 0
   },
   {
    "company": "Valeo",
@@ -1563,10 +1563,10 @@
    "message": "HTTP 429 sur https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 55,
-   "checked_at": "2026-12-25T04:05:10+00:00",
+   "seconds": 53,
+   "checked_at": "2026-12-25T10:35:55+00:00",
    "last_ok": "2026-12-23T10:04:08+00:00",
-   "failures": 7
+   "failures": 8
   },
   {
    "company": "Veolia",
@@ -1578,8 +1578,8 @@
    "analyzed": 43,
    "matched": 40,
    "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1592,8 +1592,8 @@
    "analyzed": 5,
    "matched": 5,
    "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1606,8 +1606,8 @@
    "analyzed": 44,
    "matched": 43,
    "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1620,8 +1620,8 @@
    "analyzed": 57,
    "matched": 56,
    "seconds": 2,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   },
   {
@@ -1634,8 +1634,8 @@
    "analyzed": 12,
    "matched": 2,
    "seconds": 1,
-   "checked_at": "2026-12-25T04:05:10+00:00",
-   "last_ok": "2026-12-25T04:05:10+00:00",
+   "checked_at": "2026-12-25T10:35:55+00:00",
+   "last_ok": "2026-12-25T10:35:55+00:00",
    "failures": 0
   }
  ]
