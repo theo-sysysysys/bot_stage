@@ -1,0 +1,8 @@
+__pycache__/
+.DS_Store
+bot.log
+bot_error.log
+google_token.json
+client_secret*.json
+career-ops/
+career-ops-config/

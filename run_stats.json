@@ -1,0 +1,632 @@
+[
+ {
+  "at": "2026-12-08T13:28:35+00:00",
+  "sites": 57,
+  "errors": 14,
+  "analyzed": 2160,
+  "matched": 610,
+  "new": 45,
+  "skipped": 234
+ },
+ {
+  "at": "2026-12-08T15:52:22+00:00",
+  "sites": 57,
+  "errors": 15,
+  "analyzed": 2142,
+  "matched": 600,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-08T18:07:14+00:00",
+  "sites": 57,
+  "errors": 13,
+  "analyzed": 2167,
+  "matched": 611,
+  "new": 4,
+  "skipped": 2
+ },
+ {
+  "at": "2026-12-08T20:15:35+00:00",
+  "sites": 57,
+  "errors": 10,
+  "analyzed": 2217,
+  "matched": 637,
+  "new": 11,
+  "skipped": 16
+ },
+ {
+  "at": "2026-12-08T22:24:52+00:00",
+  "sites": 57,
+  "errors": 14,
+  "analyzed": 2167,
+  "matched": 611,
+  "new": 4,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-09T00:32:50+00:00",
+  "sites": 57,
+  "errors": 12,
+  "analyzed": 2171,
+  "matched": 607,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-09T02:40:32+00:00",
+  "sites": 57,
+  "errors": 12,
+  "analyzed": 2180,
+  "matched": 617,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-09T04:47:50+00:00",
+  "sites": 57,
+  "errors": 16,
+  "analyzed": 2353,
+  "matched": 632,
+  "new": 16,
+  "skipped": 5
+ },
+ {
+  "at": "2026-12-09T06:55:08+00:00",
+  "sites": 57,
+  "errors": 20,
+  "analyzed": 2128,
+  "matched": 583,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-09T09:07:57+00:00",
+  "sites": 57,
+  "errors": 25,
+  "analyzed": 2007,
+  "matched": 560,
+  "new": 1,
+  "skipped": 3
+ },
+ {
+  "at": "2026-12-09T11:37:50+00:00",
+  "sites": 57,
+  "errors": 19,
+  "analyzed": 2183,
+  "matched": 598,
+  "new": 9,
+  "skipped": 3
+ },
+ {
+  "at": "2026-12-09T13:48:03+00:00",
+  "sites": 57,
+  "errors": 21,
+  "analyzed": 2147,
+  "matched": 593,
+  "new": 2,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-09T15:59:41+00:00",
+  "sites": 57,
+  "errors": 22,
+  "analyzed": 2161,
+  "matched": 595,
+  "new": 2,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-09T20:01:17+00:00",
+  "sites": 57,
+  "errors": 24,
+  "analyzed": 1990,
+  "matched": 556,
+  "new": 1,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-10T01:10:54+00:00",
+  "sites": 57,
+  "errors": 48,
+  "analyzed": 1225,
+  "matched": 369,
+  "new": 0,
+  "skipped": 1
+ },
+ {
+  "at": "2026-12-10T14:56:38+00:00",
+  "sites": 57,
+  "errors": 14,
+  "analyzed": 2154,
+  "matched": 603,
+  "new": 8,
+  "skipped": 4
+ },
+ {
+  "at": "2026-12-10T17:08:09+00:00",
+  "sites": 57,
+  "errors": 30,
+  "analyzed": 1819,
+  "matched": 548,
+  "new": 3,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-10T19:32:13+00:00",
+  "sites": 57,
+  "errors": 35,
+  "analyzed": 1969,
+  "matched": 581,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-11T12:05:38+00:00",
+  "sites": 57,
+  "errors": 13,
+  "analyzed": 2154,
+  "matched": 598,
+  "new": 11,
+  "skipped": 1
+ },
+ {
+  "at": "2026-12-11T14:15:37+00:00",
+  "sites": 57,
+  "errors": 12,
+  "analyzed": 2215,
+  "matched": 602,
+  "new": 1,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-11T16:23:00+00:00",
+  "sites": 57,
+  "errors": 15,
+  "analyzed": 2141,
+  "matched": 606,
+  "new": 8,
+  "skipped": 7
+ },
+ {
+  "at": "2026-12-12T05:46:03+00:00",
+  "sites": 57,
+  "errors": 19,
+  "analyzed": 2140,
+  "matched": 598,
+  "new": 6,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-12T15:57:44+00:00",
+  "sites": 57,
+  "errors": 15,
+  "analyzed": 2193,
+  "matched": 609,
+  "new": 5,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-12T18:07:18+00:00",
+  "sites": 57,
+  "errors": 16,
+  "analyzed": 2188,
+  "matched": 621,
+  "new": 1,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-12T20:15:03+00:00",
+  "sites": 57,
+  "errors": 14,
+  "analyzed": 2201,
+  "matched": 616,
+  "new": 3,
+  "skipped": 1
+ },
+ {
+  "at": "2026-12-12T22:22:23+00:00",
+  "sites": 57,
+  "errors": 13,
+  "analyzed": 2187,
+  "matched": 611,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-13T00:30:01+00:00",
+  "sites": 57,
+  "errors": 16,
+  "analyzed": 2206,
+  "matched": 610,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-13T02:38:16+00:00",
+  "sites": 57,
+  "errors": 34,
+  "analyzed": 1524,
+  "matched": 541,
+  "new": 1,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-13T04:47:58+00:00",
+  "sites": 57,
+  "errors": 31,
+  "analyzed": 1816,
+  "matched": 579,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-13T11:37:59+00:00",
+  "sites": 57,
+  "errors": 40,
+  "analyzed": 1743,
+  "matched": 544,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-13T14:16:58+00:00",
+  "sites": 57,
+  "errors": 21,
+  "analyzed": 2148,
+  "matched": 591,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-13T16:28:18+00:00",
+  "sites": 57,
+  "errors": 26,
+  "analyzed": 2012,
+  "matched": 561,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-14T14:24:20+00:00",
+  "sites": 57,
+  "errors": 34,
+  "analyzed": 1854,
+  "matched": 566,
+  "new": 1,
+  "skipped": 2
+ },
+ {
+  "at": "2026-12-14T16:43:23+00:00",
+  "sites": 57,
+  "errors": 26,
+  "analyzed": 1889,
+  "matched": 573,
+  "new": 4,
+  "skipped": 1
+ },
+ {
+  "at": "2026-12-15T07:02:19+00:00",
+  "sites": 57,
+  "errors": 30,
+  "analyzed": 1903,
+  "matched": 575,
+  "new": 9,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-15T09:17:28+00:00",
+  "sites": 57,
+  "errors": 18,
+  "analyzed": 2114,
+  "matched": 600,
+  "new": 4,
+  "skipped": 1
+ },
+ {
+  "at": "2026-12-15T11:29:22+00:00",
+  "sites": 57,
+  "errors": 25,
+  "analyzed": 1971,
+  "matched": 562,
+  "new": 3,
+  "skipped": 1
+ },
+ {
+  "at": "2026-12-15T14:03:03+00:00",
+  "sites": 57,
+  "errors": 14,
+  "analyzed": 2202,
+  "matched": 632,
+  "new": 8,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-15T16:36:52+00:00",
+  "sites": 57,
+  "errors": 24,
+  "analyzed": 1944,
+  "matched": 592,
+  "new": 1,
+  "skipped": 1
+ },
+ {
+  "at": "2026-12-16T03:51:49+00:00",
+  "sites": 57,
+  "errors": 31,
+  "analyzed": 1789,
+  "matched": 564,
+  "new": 1,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-16T17:40:56+00:00",
+  "sites": 57,
+  "errors": 22,
+  "analyzed": 2102,
+  "matched": 596,
+  "new": 16,
+  "skipped": 18
+ },
+ {
+  "at": "2026-12-17T05:48:14+00:00",
+  "sites": 57,
+  "errors": 31,
+  "analyzed": 1873,
+  "matched": 581,
+  "new": 1,
+  "skipped": 1
+ },
+ {
+  "at": "2026-12-17T08:05:17+00:00",
+  "sites": 57,
+  "errors": 19,
+  "analyzed": 2081,
+  "matched": 573,
+  "new": 1,
+  "skipped": 1
+ },
+ {
+  "at": "2026-12-17T13:47:40+00:00",
+  "sites": 57,
+  "errors": 28,
+  "analyzed": 1700,
+  "matched": 550,
+  "new": 6,
+  "skipped": 1
+ },
+ {
+  "at": "2026-12-17T16:37:53+00:00",
+  "sites": 57,
+  "errors": 16,
+  "analyzed": 2112,
+  "matched": 575,
+  "new": 5,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-18T12:17:14+00:00",
+  "sites": 57,
+  "errors": 24,
+  "analyzed": 1416,
+  "matched": 276,
+  "new": 4,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-18T16:44:14+00:00",
+  "sites": 57,
+  "errors": 21,
+  "analyzed": 1928,
+  "matched": 572,
+  "new": 9,
+  "skipped": 4
+ },
+ {
+  "at": "2026-12-19T05:53:35+00:00",
+  "sites": 57,
+  "errors": 24,
+  "analyzed": 1973,
+  "matched": 543,
+  "new": 2,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-19T08:24:26+00:00",
+  "sites": 57,
+  "errors": 19,
+  "analyzed": 2130,
+  "matched": 582,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-19T10:34:50+00:00",
+  "sites": 57,
+  "errors": 18,
+  "analyzed": 2159,
+  "matched": 585,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-19T12:50:14+00:00",
+  "sites": 57,
+  "errors": 31,
+  "analyzed": 1913,
+  "matched": 560,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-19T15:07:56+00:00",
+  "sites": 57,
+  "errors": 23,
+  "analyzed": 2109,
+  "matched": 581,
+  "new": 1,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-20T04:07:29+00:00",
+  "sites": 57,
+  "errors": 19,
+  "analyzed": 2108,
+  "matched": 593,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-20T06:48:07+00:00",
+  "sites": 57,
+  "errors": 27,
+  "analyzed": 1673,
+  "matched": 404,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-20T13:29:36+00:00",
+  "sites": 57,
+  "errors": 18,
+  "analyzed": 2123,
+  "matched": 581,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-20T19:37:28+00:00",
+  "sites": 57,
+  "errors": 17,
+  "analyzed": 2048,
+  "matched": 570,
+  "new": 1,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-21T04:04:04+00:00",
+  "sites": 57,
+  "errors": 16,
+  "analyzed": 2150,
+  "matched": 590,
+  "new": 2,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-21T06:12:04+00:00",
+  "sites": 57,
+  "errors": 18,
+  "analyzed": 2125,
+  "matched": 581,
+  "new": 1,
+  "skipped": 1
+ },
+ {
+  "at": "2026-12-21T09:12:10+00:00",
+  "sites": 57,
+  "errors": 15,
+  "analyzed": 4017,
+  "matched": 1144,
+  "new": 3,
+  "skipped": 364
+ },
+ {
+  "at": "2026-12-21T18:14:35+00:00",
+  "sites": 57,
+  "errors": 57,
+  "analyzed": 0,
+  "matched": 0,
+  "new": 0,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-23T07:16:23+00:00",
+  "sites": 57,
+  "errors": 18,
+  "analyzed": 2178,
+  "matched": 594,
+  "new": 7,
+  "skipped": 3
+ },
+ {
+  "at": "2026-12-23T09:56:11+00:00",
+  "sites": 57,
+  "errors": 12,
+  "analyzed": 3994,
+  "matched": 1114,
+  "new": 3,
+  "skipped": 0
+ },
+ {
+  "at": "2026-12-23T10:04:08+00:00",
+  "sites": 116,
+  "errors": 5,
+  "analyzed": 10296,
+  "matched": 2751,
+  "new": 3,
+  "skipped": 597
+ },
+ {
+  "at": "2026-12-23T16:58:18+00:00",
+  "sites": 116,
+  "errors": 21,
+  "analyzed": 8376,
+  "matched": 1726,
+  "new": 16,
+  "skipped": 365
+ },
+ {
+  "at": "2026-12-23T22:28:59+00:00",
+  "sites": 116,
+  "errors": 24,
+  "analyzed": 8282,
+  "matched": 1743,
+  "new": 14,
+  "skipped": 370
+ },
+ {
+  "at": "2026-12-24T04:26:09+00:00",
+  "sites": 116,
+  "errors": 22,
+  "analyzed": 8316,
+  "matched": 1709,
+  "new": 1,
+  "skipped": 356
+ },
+ {
+  "at": "2026-12-24T13:02:25+00:00",
+  "sites": 116,
+  "errors": 26,
+  "analyzed": 7999,
+  "matched": 1674,
+  "new": 6,
+  "skipped": 357
+ },
+ {
+  "at": "2026-12-24T19:44:29+00:00",
+  "sites": 116,
+  "errors": 22,
+  "analyzed": 8320,
+  "matched": 1711,
+  "new": 2,
+  "skipped": 353
+ },
+ {
+  "at": "2026-12-24T23:51:54+00:00",
+  "sites": 116,
+  "errors": 26,
+  "analyzed": 8192,
+  "matched": 1688,
+  "new": 0,
+  "skipped": 354
+ },
+ {
+  "at": "2026-12-25T04:05:10+00:00",
+  "sites": 116,
+  "errors": 25,
+  "analyzed": 8237,
+  "matched": 1700,
+  "new": 1,
+  "skipped": 354
+ }
+]

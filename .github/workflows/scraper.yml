@@ -1,0 +1,118 @@
+name: Job watcher
+
+on:
+  schedule:
+    # ⚠️ Les crons GitHub sont en UTC.
+    - cron: "0 */2 * * *"   # scraping toutes les 2 heures
+  # Les récaps Slack quotidiens ne sont plus planifiés : les offres se consultent sur le site.
+  # Ils restent disponibles à la demande (mode recap ou weekly ci-dessous).
+  workflow_dispatch:        # lancement manuel depuis l'onglet Actions (pour tester)
+    inputs:
+      mode:
+        description: "Mode d'exécution"
+        type: choice
+        options: [scrape, recap, weekly]
+        default: scrape
+
+permissions:
+  contents: write           # nécessaire pour commiter la mémoire du bot et les données du site
+
+jobs:
+  scrape:
+    if: >-
+      github.event.schedule == '0 */2 * * *' ||
+      (github.event_name == 'workflow_dispatch' && inputs.mode == 'scrape')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    # Un seul scraping à la fois : sinon deux runs pourraient pousser des seen_jobs.json concurrents
+    concurrency:
+      group: scraper
+      cancel-in-progress: false
+    steps:
+      - name: Récupérer le dépôt (dernière version de seen_jobs.json)
+        uses: actions/checkout@v4
+        with:
+          # pointe de la branche au moment du checkout, et non le commit du déclenchement :
+          # un run mis en attente doit voir le seen_jobs.json poussé par le run précédent
+          ref: ${{ github.ref_name }}
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Installer les dépendances
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Scraper les offres
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # Profil du candidat : jamais dans le code, le dépôt est public
+          CANDIDATE_PROFILE: ${{ secrets.CANDIDATE_PROFILE }}
+          GOOGLE_OAUTH_TOKEN_JSON: ${{ secrets.GOOGLE_OAUTH_TOKEN_JSON }}
+          # Slack : "pepites" (note ≥ 9 et PACA ou rentrée 2027) par défaut, "off" pour tout couper
+          SLACK_MODE: ${{ vars.SLACK_MODE || 'pepites' }}
+        run: python job_watcher.py
+
+      - name: Se resynchroniser avec la branche avant de pousser
+        run: git pull --rebase --autostash origin "${{ github.ref_name }}"
+
+      - name: Commiter et pousser la mémoire du bot et les données du site
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          # run_stats.json : chiffres de chaque passage, lus par le bilan hebdomadaire
+          file_pattern: seen_jobs.json run_stats.json docs/jobs.json docs/health.json
+          commit_message: "🤖 Mise à jour des offres"
+          commit_user_name: job-watcher-bot
+          commit_user_email: job-watcher-bot@users.noreply.github.com
+
+  # Un commit poussé par GITHUB_TOKEN ne déclenche pas d'autre workflow : le site est donc déployé ici.
+  # À activer une fois : Settings → Pages → Source « GitHub Actions ».
+  deploy:
+    needs: scrape
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Récupérer le site à jour
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Préparer le dossier docs
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+      - name: Publier sur GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
+
+  recap:
+    if: github.event_name == 'workflow_dispatch' && inputs.mode != 'scrape'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Lecture seule de seen_jobs.json : pas besoin de Playwright ni de commit
+      - name: Envoyer le récap ou le bilan hebdomadaire
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: python job_watcher.py --${{ inputs.mode }}
