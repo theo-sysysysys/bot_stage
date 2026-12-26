@@ -20486,7 +20486,8 @@
         "mission"
       ]
     },
-    "score": 8.2
+    "score": 3.5,
+    "ai_score": 3.5
   },
   "https://jobs.smartrecruiters.com/RolandBerger/744000147500722": {
     "company": "Roland Berger",
@@ -50371,7 +50372,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 8.2
+    "score": 2.5,
+    "ai_score": 2.5,
+    "role_summary": "Collecte et traitement de preuves numériques, analyse de données pour enquêtes et support à la rédaction de rapports d'expertise."
   },
   "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Neuilly-sur-Seine/Stage-Assistant-Chef-de-Projet-Green-Tech---Mars-2027---F-H_776676WD": {
     "company": "PwC (Strategy&)",
@@ -91220,7 +91223,9 @@
         "mission"
       ]
     },
-    "score": 8.2
+    "score": 8.3,
+    "ai_score": 8.3,
+    "role_summary": "Analyse des parts de marché du réseau mondial, suivi des projets stratégiques du département GEN et élaboration de reportings d'aide à la décision."
   },
   "https://jobs.cmacgm-group.com/job/Marseille-Internship-Business-Process-Analyst-Intern%2C-Container-Logistics/1462059933/": {
     "company": "CMA CGM",
@@ -91457,7 +91462,9 @@
         "mission"
       ]
     },
-    "score": 8.2
+    "score": 8.4,
+    "ai_score": 8.4,
+    "role_summary": "Identification de startups, développement de partenariats stratégiques et animation de l'écosystème d'innovation en région Asie-Pacifique pour ZEBOX."
   },
   "https://jobs.cmacgm-group.com/job/Marseille-Internship-HR-Transformation/1465989133/": {
     "company": "CMA CGM",
@@ -91516,7 +91523,9 @@
         "mission"
       ]
     },
-    "score": 8.2
+    "score": 8.6,
+    "ai_score": 8.6,
+    "role_summary": "Analyse des données de marché et suivi de projets stratégiques pour optimiser le développement commercial du réseau mondial d'agences CMA CGM."
   },
   "https://jobs.cmacgm-group.com/job/Singapore-Regional-HR-Intern/1431306333/": {
     "company": "CMA CGM",
@@ -91558,7 +91567,9 @@
         "mission"
       ]
     },
-    "score": 8.2
+    "score": 8.6,
+    "ai_score": 8.6,
+    "role_summary": "Identifier des startups innovantes en APAC, développer des partenariats stratégiques et animer l'écosystème d'innovation pour ZEBOX et CMA CGM."
   },
   "https://jobs.cmacgm-group.com/job/Marseille-Stage-Assistant%28e%29-Op%C3%A9rations-Lignes-Maritimes/1468592033/": {
     "company": "CMA CGM",
