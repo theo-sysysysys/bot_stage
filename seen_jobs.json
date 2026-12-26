@@ -8197,7 +8197,9 @@
       "duration": "6 mois",
       "flags": []
     },
-    "score": 8.3
+    "score": 6.6,
+    "ai_score": 6.6,
+    "role_summary": "Assister l'équipe financière dans l'analyse et la planification pour Christian Dior Couture Europe du Nord."
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/CDC15201": {
     "company": "LVMH",
@@ -34801,7 +34803,7 @@
     "first_seen": "2026-10-20T22:52:48+00:00",
     "posted": null,
     "fingerprint": "f7e89899e1a05899",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "analysis": {
       "v": 2,
       "described": false,
