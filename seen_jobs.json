@@ -4556,7 +4556,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 9.1
+    "score": 8.5,
+    "ai_score": 8.5
   },
   "https://jobs.porsche.com/index.php?ac=jobad&id=21791": {
     "company": "Porsche",
@@ -20462,7 +20463,8 @@
         "mission"
       ]
     },
-    "score": 8.4
+    "score": 3.0,
+    "ai_score": 3.0
   },
   "https://jobs.smartrecruiters.com/RolandBerger/744000148171009": {
     "company": "Roland Berger",
@@ -32330,7 +32332,8 @@
         "mission"
       ]
     },
-    "score": 8.4
+    "score": 3.5,
+    "ai_score": 3.5
   },
   "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4362?c=simon-kucher": {
     "company": "Simon-Kucher",
@@ -46643,7 +46646,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 8.5
+    "score": 8.3,
+    "ai_score": 8.3
   },
   "https://jobs.porsche.com/index.php?ac=jobad&id=22164": {
     "company": "Porsche",
@@ -51977,7 +51981,7 @@
     "first_seen": "2026-12-01T08:22:47+00:00",
     "posted": null,
     "fingerprint": "806fb9b6ddd907cf",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "analysis": {
       "v": 2,
       "described": false,
@@ -52004,7 +52008,7 @@
     "first_seen": "2026-12-01T08:22:47+00:00",
     "posted": null,
     "fingerprint": "66f672725e293f95",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "analysis": {
       "v": 2,
       "described": false,
@@ -52022,7 +52026,7 @@
     "first_seen": "2026-12-01T08:22:47+00:00",
     "posted": null,
     "fingerprint": "d68289166602bf5d",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "analysis": {
       "v": 2,
       "described": false,
@@ -52041,7 +52045,7 @@
     "posted": null,
     "fingerprint": "972387c921653d39",
     "skipped": "republication",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "analysis": {
       "v": 2,
       "described": false,
@@ -52877,7 +52881,7 @@
     "posted": null,
     "fingerprint": "167d11f8b53b3664",
     "skipped": "republication",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "analysis": {
       "v": 2,
       "described": false,
@@ -88674,7 +88678,7 @@
     "posted": null,
     "fingerprint": "b00a6b61bf677c78",
     "skipped": "republication",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "analysis": {
       "v": 2,
       "described": false,
@@ -88693,7 +88697,7 @@
     "posted": null,
     "fingerprint": "9b69b42c3b9525c3",
     "skipped": "republication",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "analysis": {
       "v": 2,
       "described": false,
@@ -88711,7 +88715,7 @@
     "first_seen": "2026-12-24T13:02:25+00:00",
     "posted": null,
     "fingerprint": "969bf6a3df4a9925",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "analysis": {
       "v": 2,
       "described": false,
@@ -88730,7 +88734,7 @@
     "posted": null,
     "fingerprint": "3b15b6799f70acf0",
     "skipped": "republication",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "analysis": {
       "v": 2,
       "described": false,
@@ -88748,14 +88752,14 @@
     "first_seen": "2026-12-24T13:02:25+00:00",
     "posted": null,
     "fingerprint": "66f1d26f4550aba7",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-26",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "unknown",
       "start": "",
       "duration": "",
-      "base": 3.0
+      "flags": []
     },
     "score": 4
   },
@@ -88766,7 +88770,7 @@
     "first_seen": "2026-12-24T13:02:25+00:00",
     "posted": null,
     "fingerprint": "d28cd4703f26781e",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "analysis": {
       "v": 2,
       "described": false,
@@ -88784,7 +88788,7 @@
     "first_seen": "2026-12-24T13:02:25+00:00",
     "posted": null,
     "fingerprint": "7cb8b523df3ce32a",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "analysis": {
       "v": 2,
       "described": false,
@@ -89075,7 +89079,7 @@
     "first_seen": "2026-12-25T14:34:54+00:00",
     "posted": null,
     "fingerprint": "792e36bac9e25b9e",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "analysis": {
       "v": 2,
       "described": false,
@@ -89810,7 +89814,8 @@
       "start": "",
       "duration": "",
       "flags": []
-    }
+    },
+    "score": 4.5
   },
   "https://www.carrieres-rolex.com/Forum26/job/Fribourg-Stagiaire-en-%C3%A9laboration-de-mat%C3%A9riaux-composites-%28HF%29-Frib/1442186633/": {
     "company": "Rolex",
@@ -99570,5 +99575,41 @@
       "flags": []
     },
     "score": 5.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/LVM34984": {
+    "company": "LVMH",
+    "title": "Stage – Assistant.e Chef.fe de Produit Parfum (F/H) – Juillet 2027  — Louis Vuitton",
+    "location": "Paris, France",
+    "first_seen": "2026-12-26T10:03:58+00:00",
+    "posted": "2026-12-25T23:00:00+00:00",
+    "fingerprint": "fbdfd401fc23ce4a",
+    "last_seen": "2026-12-26",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/LVM34983": {
+    "company": "LVMH",
+    "title": "Stage – Assistant.e Chef.fe de Produit Beauté (F/H) – Juillet 2027 — Louis Vuitton",
+    "location": "Paris, France",
+    "first_seen": "2026-12-26T10:03:58+00:00",
+    "posted": "2026-12-25T23:00:00+00:00",
+    "fingerprint": "e2d1e720428c0593",
+    "last_seen": "2026-12-26",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
   }
 }
