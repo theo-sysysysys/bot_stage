@@ -25520,7 +25520,7 @@
     "location": "Paris La Défense",
     "first_seen": "2026-10-02T22:05:55+00:00",
     "fingerprint": "83b5d6ab73dd6d66",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "posted": null,
     "analysis": {
       "v": 2,
@@ -30228,13 +30228,17 @@
     "last_seen": "2026-12-27",
     "analysis": {
       "v": 2,
-      "described": false,
+      "described": true,
       "status": "other",
       "start": "Été 2027",
       "duration": "",
-      "flags": []
+      "flags": [
+        "mission"
+      ]
     },
-    "score": 7.8
+    "score": 3.8,
+    "ai_score": 3.8,
+    "role_summary": "Analyse de données, études de marché et modélisation stratégique au sein d'équipes projets pour résoudre des problématiques business complexes."
   },
   "https://jobs.smartrecruiters.com/RolandBerger/744000154464340": {
     "company": "Roland Berger",
@@ -46135,7 +46139,7 @@
     "first_seen": "2026-11-14T16:17:05+00:00",
     "posted": null,
     "fingerprint": "437cb5c713d7253a",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50449,7 +50453,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "7b0a4bbf411a163a",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50467,7 +50471,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "6c083b474e1ad546",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50485,7 +50489,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "cb48693d22acca73",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50503,7 +50507,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "107acd8721bad85e",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "analysis": {
       "v": 2,
       "described": false,
@@ -58098,7 +58102,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 7.8
+    "score": 8.2,
+    "ai_score": 8.2
   },
   "https://jobs.smartrecruiters.com/Wavestone1/744000167639818": {
     "company": "Wavestone",
@@ -62291,7 +62296,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 8
+    "score": 3.5,
+    "ai_score": 3.5,
+    "role_summary": "Collecte, nettoyage et fiabilisation des données, création de reportings et analyses préliminaires pour guider les décisions business."
   },
   "https://jobs.ashbyhq.com/qonto/3feef158-4099-46c5-9a04-242b61c66495": {
     "company": "Qonto",
@@ -68537,7 +68544,8 @@
         "mission"
       ]
     },
-    "score": 8
+    "score": 8,
+    "ai_failures": 1
   },
   "https://jobs.smartrecruiters.com/SopraSteria1/744000158218769": {
     "company": "Sopra Steria",
