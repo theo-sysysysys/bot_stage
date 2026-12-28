@@ -50454,7 +50454,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "7b0a4bbf411a163a",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50472,7 +50472,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "6c083b474e1ad546",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50490,7 +50490,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "cb48693d22acca73",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50508,7 +50508,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "107acd8721bad85e",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "analysis": {
       "v": 2,
       "described": false,
@@ -53646,7 +53646,7 @@
       "flags": []
     },
     "score": 7.5,
-    "ai_failures": 1
+    "ai_failures": 2
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/CDC15493": {
     "company": "LVMH",
@@ -55389,8 +55389,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 7.5,
-    "ai_failures": 1
+    "score": 6.3,
+    "ai_score": 6.3,
+    "role_summary": "Suivi budgétaire, analyse des coûts, processus d'achats et clôtures mensuelles au sein de l'équipe de contrôle financier de Fendi."
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/FEND04749": {
     "company": "LVMH",
@@ -56082,7 +56083,7 @@
       ]
     },
     "score": 7.5,
-    "ai_failures": 1
+    "ai_failures": 2
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/64166": {
     "company": "LVMH",
@@ -100039,6 +100040,2875 @@
       "status": "excluded",
       "start": "Février 2027 / ASAP",
       "duration": "24 mois",
+      "flags": [
+        "mission",
+        "langue:allemand"
+      ]
+    },
+    "skipped": "date"
+  },
+  "https://jobs.cmacgm-group.com/CEVALogistics/job/Courbevoie-Global-Logistics-Handling-Operations-Intern-Apprentice-92400/1453098633/": {
+    "company": "CMA CGM",
+    "title": "Global Logistics Handling Operations Intern Apprentice",
+    "location": "Courbevoie, FR",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": null,
+    "fingerprint": "d97fb33b64e3bf2b",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 2.0
+  },
+  "https://www.kering.com/en/talent/job-offers/europe/saint-laurent-stage-assistant-merchandising-planning-outlet-hf/": {
+    "company": "Kering",
+    "title": "SAINT LAURENT Stage Assistant Merchandising Planning Outlet H/F",
+    "location": "Europe",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "c947752b522a9348",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 5.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/PCD22610": {
+    "company": "LVMH",
+    "title": "STAGE JUILLET 2027 - ASSISTANT BRAND CONTENT : SOCIAL MEDIA & E-PR - 6 MOIS - H/F — Parfums Christian Dior",
+    "location": "Neuilly sur Seine, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "71b1732cb657d0d6",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "6 mois",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/PCD22609": {
+    "company": "LVMH",
+    "title": "STAGE JUILLET 2027 - ASSISTANT BUSINESS ANALYST - 6 MOIS - H/F — Parfums Christian Dior",
+    "location": "Neuilly sur Seine, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "3c433b0202d05c60",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "6 mois",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/LVM35011": {
+    "company": "LVMH",
+    "title": "Stage - Assistant.e Retail Merchandising Maroquinerie Exotique, Hardsided & Art of Living EMEA (F/H) - Juillet 2027 — Louis Vuitton",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "8a39976b13f9c043",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15762": {
+    "company": "LVMH",
+    "title": "Assistant Business Analyst Wholesale F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "16bc41d3b72cb1d4",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15754": {
+    "company": "LVMH",
+    "title": "Assistant Studio Custom Jewelry H/F - INTERNSHIP — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "a977cf27cc53f9ba",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15753": {
+    "company": "LVMH",
+    "title": "Assistant Studio Design Haute Couture F/H - Internship — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "44668fe693d7da13",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15752": {
+    "company": "LVMH",
+    "title": "Assistant Print/Graphic textile Designer – Internship — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "8593ed54132c1452",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15748": {
+    "company": "LVMH",
+    "title": "Assistant Studio Leather Goods - Animation & Colors F/H - INTERNSHIP — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "bbbd32687d87a7e0",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15742": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Administratif F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "d3a9dbcd039397d0",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15741": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant Production Célébrités - Collection Homme F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "35b9b39ac3f11dcf",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15740": {
+    "company": "LVMH",
+    "title": "Embroidery Studio Assistant - Internship  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "e39499f8eacdbb04",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15739": {
+    "company": "LVMH",
+    "title": "Assistant Chef de Projet Formation Retail France F/H - STAGE — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "932a792be391af9f",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15738": {
+    "company": "LVMH",
+    "title": "Stage - Relations Presse  F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "91d629be0cdc3ff8",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15737": {
+    "company": "LVMH",
+    "title": "Assistant Chef de projet Formation Retail – Univers Femme F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "3619f3fa8f6212e6",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15736": {
+    "company": "LVMH",
+    "title": "Assistant pôle tissus Haute Couture H/F - STAGE — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "2385c010aff909b9",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15734": {
+    "company": "LVMH",
+    "title": "International Training Assistant - Retail Experience F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "6ec0036c35f1c3a9",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15733": {
+    "company": "LVMH",
+    "title": "Assistant Coordination Studio Homme F/H - STAGE — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "2ec382de899aa0c3",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15732": {
+    "company": "LVMH",
+    "title": "Business Analyst Assistant  - Access et Moyenne Joaillerie - Internship H/F — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "aff1034e84321857",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15731": {
+    "company": "LVMH",
+    "title": "Assistant Digital Learning F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "548601cce09858a8",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15730": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT PRESSE SHOWROOM F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "d141ef1435100014",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15729": {
+    "company": "LVMH",
+    "title": "Assistant Studio Knitwear and Jersey – Internship — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "bf6ddcfbe0d21faa",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15728": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Presse Horlogerie Joaillerie — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "8c7e785c2bddc2a1",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15727": {
+    "company": "LVMH",
+    "title": " Business Analyst Assistant : Women Leather Goods & Accessories - Internship H/F — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "7202a47b7eebb4a6",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15726": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Coordination Projets Spéciaux Communication F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "98084030e5bdff65",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "6 mois",
+      "flags": []
+    },
+    "score": 3.2
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15725": {
+    "company": "LVMH",
+    "title": "Assistant Studio Men's RTW Tailoring - INTERNSHIP — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "510dca544fa38ec4",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15724": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant(e) chargé(e) de Production Média — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "ab1dcd9257325657",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15723": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT E-INFLUENCERS F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "715669ce24508e66",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15722": {
+    "company": "LVMH",
+    "title": "Assistant Studio Pre Co Femme F/H - STAGE — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "d86703ff931a9af3",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15721": {
+    "company": "LVMH",
+    "title": "Analysis Assistant Business Unit International Coordination F/H - Internship — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "92c954ffe65befa2",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15720": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant Relations Célébrités - Collection Homme F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "98500fec7d12170e",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15719": {
+    "company": "LVMH",
+    "title": "Stage - Assistant VIP Ambassadrices F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "69155ccad23b7f93",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15718": {
+    "company": "LVMH",
+    "title": "ASSISTANT SERVICE VIP - BACK OFFICE F/H STAGE — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "feaaf8c9bda1e9a2",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15717": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant Projet Culturel F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "eaeecff528ac4a01",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15715": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant Coordination Organisation Défilé et casting Image F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "3760bb66614dc146",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15714": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Chef de Projets Evènements F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "fc4c232eb89a8657",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15713": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT GESTION DES COLLECTIONS F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "6216887e4ffee728",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15712": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant Régie des Oeuvres et Conservation Préventive F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "2d8f3125f737d9b4",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15711": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Gestion Financière F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "0ab7f5da95c489d0",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15710": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT RÉSEAUX SOCIAUX F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "9cdc76c06665c408",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15709": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant RESEAUX SOCIAUX PAID F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "f3294d30fd9e2c3c",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15708": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant de Production des Campagnes Publicitaires F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "3a8a88c1301afec7",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15707": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant Innovation Digitale F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "d02fac50f6e31ae0",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15705": {
+    "company": "LVMH",
+    "title": "Assistant Studio RTW Leather & Fur – Internship — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "0b52375b0900ffc7",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15704": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant Studio Design Denim & Shirt — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "e80a28f2def18082",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15703": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Communication informatique et Adoption (UX / UI) F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "f61657df5171f6e1",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 2.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15701": {
+    "company": "LVMH",
+    "title": " Stage - Assistant Product Owner Junior IT CRM F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "fd7089564e240e5b",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15700": {
+    "company": "LVMH",
+    "title": "Assistant Studio Leather Goods and Small Leather Goods F/H - Internship — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "fd604ec313212fc7",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15699": {
+    "company": "LVMH",
+    "title": "Assistant Chef de projet IT - Finance F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "0cf66a4d982f8733",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15698": {
+    "company": "LVMH",
+    "title": "Stage - Assistant International High-End Events F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "9849948797cf3fb7",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15697": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant Private Clients Coordination F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "c3f7470f1ade54b1",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15696": {
+    "company": "LVMH",
+    "title": "STAGE - International Retail Marketing Assistant F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "6dcd0b73c0b7ff64",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15695": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant Client Treatment & Hospitality Project Manager F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "249366b30c1c9f83",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15694": {
+    "company": "LVMH",
+    "title": "Stage - Assistant International Client Events F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-11-02T19:56:14+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "5bfa5b77c7d1ff0d",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15690": {
+    "company": "LVMH",
+    "title": "Assistant Logistique Horlogerie Joaillerie - Stage F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "6819c2bf00f344cd",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15688": {
+    "company": "LVMH",
+    "title": "High-End Merchandiser International H/F - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "cdadfd209cb0f7a4",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15687": {
+    "company": "LVMH",
+    "title": "Assistant Sales Planning RTW F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "dd7096ee60407d0e",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15686": {
+    "company": "LVMH",
+    "title": "Assistant Chef De Projet Supply Chain & Omnistock - F/H Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "c9856a496a8a9ed0",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15685": {
+    "company": "LVMH",
+    "title": "Assistant Retail Marketing France & Monaco F/H - STAGE  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "6ee03a34bfb32e56",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15684": {
+    "company": "LVMH",
+    "title": "Assistant Client Treatment & High-End Projects Europe F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "fa69d9ece4666c14",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15682": {
+    "company": "LVMH",
+    "title": "Assistant Business Developement International High End F/H- STAGE — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "e3d8578bd9489e0e",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15681": {
+    "company": "LVMH",
+    "title": "Assistant Retail Operations Europe - Stage F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "7b20622a25a56858",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15679": {
+    "company": "LVMH",
+    "title": "Assistant Distribution Planner Europe F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "4347788aff20f80a",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "6 mois",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15678": {
+    "company": "LVMH",
+    "title": "Assistant Performance Marketing Europe F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "bed4de45ce3c47c6",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15677": {
+    "company": "LVMH",
+    "title": " Assistant Supply & Distribution Planner F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "53e9269a076d1ccd",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15676": {
+    "company": "LVMH",
+    "title": "Europe Digital Merchandising Assistant - STAGE H/F — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "f4a3375fb504ab0a",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15675": {
+    "company": "LVMH",
+    "title": "Assistant Supply Chain Outlet et Ventes Privées Europe F/H - Stage  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "0006b2215c71b11b",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15674": {
+    "company": "LVMH",
+    "title": "Assistant Business Analyst - Access et Moyenne Joaillerie - Stage H/F — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "1500bd8adce27258",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15672": {
+    "company": "LVMH",
+    "title": "Assistant Chef de Projet Traçabilité Prêt à Porter H/F - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "2de9480867aa11c5",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15671": {
+    "company": "LVMH",
+    "title": "Assistant Développement Maille H/F - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "0bb6afdbad93566e",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15670": {
+    "company": "LVMH",
+    "title": "Assistant Analyse Business Unit Coordination Internationale F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "415aae2cda55abf1",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15669": {
+    "company": "LVMH",
+    "title": "Assistant Digital Client Advisor - Internship F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "51d080df61f4f73c",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15667": {
+    "company": "LVMH",
+    "title": "Assistant Business Analyst Maroquinerie & Accessoires Femme - Stage H/F — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "776adf36c75181fe",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15665": {
+    "company": "LVMH",
+    "title": "Assistant Chef de projet business analyst & retail merchandising - Stage F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "a1a3fa2d6979b7df",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15663": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant International Retail Performance F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "154133e4fa67e1b5",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15662": {
+    "company": "LVMH",
+    "title": "Assistant CRM F/H - STAGE  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "6e4a5acfec81048a",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15661": {
+    "company": "LVMH",
+    "title": "Assistant Designer Dior Maison F/H  - STAGE — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "fae893a15e60e623",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15660": {
+    "company": "LVMH",
+    "title": "Assistant développement Fournitures FR/IT H/F- STAGE  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "de210c1c0484e87c",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15659": {
+    "company": "LVMH",
+    "title": "STAGE - RETAIL OPERATIONS ASSITANT PROJECT MANAGER F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "f1062997f8e9764c",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15656": {
+    "company": "LVMH",
+    "title": "Assistant Merchandising Joaillerie-Horlogerie Europe F/H - STAGE  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "4c7ae8fc83e82538",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15654": {
+    "company": "LVMH",
+    "title": "Assistant développement industriel matières PAP Femme F/H - STAGE — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "ab2d839d35c9af6c",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15653": {
+    "company": "LVMH",
+    "title": "Assistant Retail Performance Europe F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "68e169c5fdab6766",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "6 mois",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15651": {
+    "company": "LVMH",
+    "title": "Assistant Développement Produit PAP Femme F/H - STAGE — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "301790e58c29308f",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15650": {
+    "company": "LVMH",
+    "title": "Assistant VM Design Concept Stores & Resorts  - Stage F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "82ae311bd0dec9dc",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 2.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15649": {
+    "company": "LVMH",
+    "title": "Assistant Merchandising Homme Europe F/H - STAGE  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "1a6f1452e2b41c25",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15648": {
+    "company": "LVMH",
+    "title": "Assistant Logistique Import/Export Joaillerie F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "07292f6e68ab4599",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15647": {
+    "company": "LVMH",
+    "title": "Assistant Développement Durable Europe F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "da2ff0d91dde877b",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15646": {
+    "company": "LVMH",
+    "title": "Assistant Visual Merchandising Event F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "e0898b6ae5b88f9e",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15645": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant Concept Design Architecture F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "397e7f055450cad8",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15644": {
+    "company": "LVMH",
+    "title": "Assistant Retail Merchandising Maroquinerie Femme Europe F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "f6dfd6b2b0c81694",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15642": {
+    "company": "LVMH",
+    "title": "Assistant Design VM - Stage F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "ba3c2e054cbac68e",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15641": {
+    "company": "LVMH",
+    "title": "Assistant Environnement et Développement Durable F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "91183dff7df6452b",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15640": {
+    "company": "LVMH",
+    "title": "Assistant Visual Merchandising Image Femme - F/H - Stage  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "ac0fa8a34b1c6182",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15639": {
+    "company": "LVMH",
+    "title": "ASSISTANT RETAIL MERCHANDISER EUROPE F/H - STAGE  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "ee5c62b46781eb07",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15638": {
+    "company": "LVMH",
+    "title": "Assistant Graphic Design - H/F - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "6d991a8d829b4eee",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15637": {
+    "company": "LVMH",
+    "title": "Assistant Chef de Projets Marketing Business Unit Transverse Femme F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "f9706edfe4d1a2bb",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15636": {
+    "company": "LVMH",
+    "title": "Assistant Coordination Retail & Animation Réseau F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "19400b48cf8a795f",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15635": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Communication Interne F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-27T20:21:24+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "bd7d81c5fc5d18fd",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15633": {
+    "company": "LVMH",
+    "title": "Assistant Chef de Projet SI Europe F/H - STAGE  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "638b8995f138fd22",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15631": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant Chef de Projet Evenementiel & RSE F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "d8615a13f3e762ee",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15630": {
+    "company": "LVMH",
+    "title": "Assistant Merchandising France & Monaco - Stage F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-13T16:11:03+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "c88a5f79b3620fb0",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15629": {
+    "company": "LVMH",
+    "title": "Stage – Assistant Chef de projet Cybersécurité, Gouvernance & Intelligence Artificielle Europe H/F — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "00183ac0e022f494",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15626": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant Relations Campus F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "afa562806cc02160",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15625": {
+    "company": "LVMH",
+    "title": "Assistant Merchandising Watch & Jewerly France et Monaco F/H - Stage  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "ee40ac8547296f1e",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15622": {
+    "company": "LVMH",
+    "title": "Assistant Gestion Collections d'œuvres d'art  F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-21T22:57:30+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "645530a5759acc5d",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "6 mois",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15619": {
+    "company": "LVMH",
+    "title": "Assistant Contrôle Financier France F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "f3697f43fd72233c",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15616": {
+    "company": "LVMH",
+    "title": "Stage - Global Talent Management (H/F) — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "a0e6a38ef46e94cf",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15615": {
+    "company": "LVMH",
+    "title": "Assistant Coordinateur Opérations Supply Chain Europe F/H - Stage — Christian Dior Couture",
+    "location": "Orléans, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "4e43c74f067601d0",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15614": {
+    "company": "LVMH",
+    "title": "STAGE Septembre 2027 - Assistant Coordination espace de formation Dior F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "e563ab49051f165e",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Septembre 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15613": {
+    "company": "LVMH",
+    "title": "Assistant Chef de Projet High-End (F/H) - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "75d5e8a7c777d521",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15611": {
+    "company": "LVMH",
+    "title": "Stage - Chargé de Recrutement H/F — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "334c3e8df24f005f",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15610": {
+    "company": "LVMH",
+    "title": "Assistant Chef de Projet Développement Joaillerie & Haute Joaillerie F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "5fb1009f867cd24c",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15609": {
+    "company": "LVMH",
+    "title": "Assistant Retail Merchandising - Dior Maison Art de Vivre & Lifestyle H/F - STAGE  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "e0b74307e03d8ca1",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15608": {
+    "company": "LVMH",
+    "title": "Assistant Contrôle Interne Europe F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "5712df44ab3ce3af",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15607": {
+    "company": "LVMH",
+    "title": "Internship - Innovation & Data Projects (Client Service Center) F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "b40c48e430de1958",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15605": {
+    "company": "LVMH",
+    "title": "Assistant Chef de Projets Finance F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "4461084452f184b0",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15604": {
+    "company": "LVMH",
+    "title": "Assistant Chef de Projet Marketing Horlogerie-Joaillerie F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "9a13cac505e6d63a",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15603": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant Training & Coordination Client Service Center F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "4a783f9b2f14de23",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15602": {
+    "company": "LVMH",
+    "title": "Assistant Retail Merchandiser Baby Dior F/H - Stage  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "5a7a914b0ffc8a64",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15600": {
+    "company": "LVMH",
+    "title": "Assistant Business Analyst F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "8915676a3964e42f",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15599": {
+    "company": "LVMH",
+    "title": "Assistant Retail Merchandising Cuir Femme (Maroquinerie, Petite Maroquinerie & projets spéciaux) F/H - Stage  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "d9f3442793ee3d7c",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15597": {
+    "company": "LVMH",
+    "title": "Assistant Contrôle de Gestion Business Units F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "001d37317a5f90a0",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15596": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant Chargé de Contenu Digital H/F  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "64bea7073eedcea8",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15595": {
+    "company": "LVMH",
+    "title": "Assistant(e) Chef de Projet Visual Merchandising – Univers Femme H/F - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "607b5d3773dd124f",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15594": {
+    "company": "LVMH",
+    "title": "Assistant Retail Merchandising PAP & Shoes Femme - F/H Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "bf5e4efe8b19b7d7",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15593": {
+    "company": "LVMH",
+    "title": "Assistant Business Analyst & Contrôle de Gestion – Joaillerie (H/F) - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-04T16:36:07+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "0f3657f8e7d76993",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15592": {
+    "company": "LVMH",
+    "title": "Assistant Chef de Produit Souliers Femme F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "f5510f61a3e60c05",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15591": {
+    "company": "LVMH",
+    "title": "STAGE - Acquisition & Conversion Digital Analyst F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "d9a840c4a1b95725",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15590": {
+    "company": "LVMH",
+    "title": "Assistant Contrôle de Gestion Communication & Retail F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "bd3a8580db1f45ca",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 2.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15589": {
+    "company": "LVMH",
+    "title": "Assistant Wholesale F/H - Stage Septembre — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "54fec177fc3d104a",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Septembre 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15588": {
+    "company": "LVMH",
+    "title": "Assistant Chef de Produit PAPF - F/H Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "caf585bf0b907076",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15587": {
+    "company": "LVMH",
+    "title": "STAGE - DIGITAL PROJECT MANAGER ASSISTANT  F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "f84be440f73fa98d",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15586": {
+    "company": "LVMH",
+    "title": "Assistant Retail Merchandiser Accessoires Femme F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "6a86b9542df0d248",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15584": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant E-Commerce Merchandiser F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "9d1df8b2e0a5923f",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15583": {
+    "company": "LVMH",
+    "title": "Assistant Chargé de Coordination de Collection Accessoires Femme F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "c5a091b1a9f38b89",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15582": {
+    "company": "LVMH",
+    "title": "Assistant F&B Project Manager F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "f0b74219118b0c18",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15580": {
+    "company": "LVMH",
+    "title": "Assistant Trade Marketing International Lunettes F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "6f65d406ff4c027d",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15579": {
+    "company": "LVMH",
+    "title": "STAGE - E-Commerce Merchandising Analyst F/H  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "67899f47d10332d7",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15578": {
+    "company": "LVMH",
+    "title": "Assistant Commercial IT/UK/CH Wholesale F/H - Stage  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "bfbc5d1242848e9d",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15577": {
+    "company": "LVMH",
+    "title": "Assistant Business Development High Jewellery & Timepieces Europe F/H - STAGE  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "eed650e66fb52830",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15575": {
+    "company": "LVMH",
+    "title": "Assistant Chef de Produit Maroquinerie, Petite Maroquinerie & High End Femme - Stage F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "6ef297f26b45b5fe",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15574": {
+    "company": "LVMH",
+    "title": "INTERNSHIP - E-Business Performance Analyst - H/F — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "dcd23b1e4d4e5259",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15573": {
+    "company": "LVMH",
+    "title": "Assistant Commercial Europe F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "56393e27146b8069",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15572": {
+    "company": "LVMH",
+    "title": "Assistant Merchandising Business Analyst Europe F/H - STAGE — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "3b21bf4d6cef3862",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "6 mois",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15571": {
+    "company": "LVMH",
+    "title": "Assistant Chef de Produit Horlogerie & Haute Horlogerie F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "60096e667e55464a",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15570": {
+    "company": "LVMH",
+    "title": "Assistant Chef de Produit Joaillerie & Haute Joaillerie F/H - Stage  — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "79fb054df0bb5d8b",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15567": {
+    "company": "LVMH",
+    "title": "Assistant Chef de Produit Baby Dior F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "fcba5c6c6d02d3f5",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15566": {
+    "company": "LVMH",
+    "title": "Assistant Chef de Produit Accessoires Femme F/H - Stage — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "de34409560ea31b4",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/BULG11146": {
+    "company": "LVMH",
+    "title": "STAGE 6 MOIS - ASSISTANT(E) DE VENTE ET SUPPORT AUX OPERATIONS (F/H) - PARIS — Bulgari",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "70fd7c76b43cf135",
+    "skipped": "republication",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "6 mois",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/ADPA00686": {
+    "company": "LVMH",
+    "title": "Marketing Intern | January 2027 — Acqua Di Parma",
+    "location": "Madrid, Spain",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-27T23:00:00+00:00",
+    "fingerprint": "cd7df57d781e6f8a",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Janvier 2027",
+      "duration": "",
+      "flags": []
+    },
+    "skipped": "date"
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/301672": {
+    "company": "LVMH",
+    "title": "Stage Experience Lead - Full Time — Sephora",
+    "location": "Mississauga, Canada",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-28T17:35:08+00:00",
+    "fingerprint": "d495e7c9d8024afb",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://mon-vie-via.businessfrance.fr/offres/250153": {
+    "company": "Mon Volontariat International",
+    "title": "VIE – Business Developer - Account Executive (H/F) — FOODFLOW",
+    "location": "Luxembourg",
+    "first_seen": "2026-12-28T22:30:36+00:00",
+    "posted": "2026-12-28T11:11:02+00:00",
+    "fingerprint": "c127a1f222cdeb3b",
+    "last_seen": "2026-12-28",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Mars 2027",
+      "duration": "12 mois",
       "flags": [
         "mission",
         "langue:allemand"
