@@ -33057,7 +33057,7 @@
     "first_seen": "2026-10-16T12:21:27+00:00",
     "posted": "2026-10-15T22:00:00+00:00",
     "fingerprint": "e8eb0c5ee590d1d0",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "analysis": {
       "v": 2,
       "described": true,
@@ -34027,7 +34027,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 7.1
+    "score": 7.8,
+    "ai_score": 7.8,
+    "role_summary": "Stage en e-commerce et marketing digital pour la région Asie du Sud-Est au sein de la marque Benefit Cosmetics."
   },
   "https://jobs.smartrecruiters.com/Salomon/744000156307885": {
     "company": "Salomon",
@@ -50437,7 +50439,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "fd70f647fc6f753b",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50455,7 +50457,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "7b0a4bbf411a163a",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50473,7 +50475,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "6c083b474e1ad546",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50491,7 +50493,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "cb48693d22acca73",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50509,7 +50511,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "107acd8721bad85e",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "analysis": {
       "v": 2,
       "described": false,
@@ -64403,7 +64405,8 @@
         "mission"
       ]
     },
-    "score": 7
+    "score": 7,
+    "ai_failures": 1
   },
   "https://stripe.com/jobs/search?gh_jid=8186442": {
     "company": "Stripe",
@@ -91772,7 +91775,8 @@
         "mission"
       ]
     },
-    "score": 7
+    "score": 7,
+    "ai_failures": 1
   },
   "https://jobs.cmacgm-group.com/job/Marseille-Stage-Charg%C3%A9%28e%29-de-Communication-&-Engagement-IA-%28Contenu%2C-Communaut%C3%A9-&-Influence%29/1453029633/": {
     "company": "CMA CGM",
@@ -91994,7 +91998,8 @@
         "mission"
       ]
     },
-    "score": 7
+    "score": 7,
+    "ai_failures": 1
   },
   "https://jobs.cmacgm-group.com/job/Marseille-Internship-Operational-Marketing-&-Graphic-Design-13002/1461326833/": {
     "company": "CMA CGM",
@@ -102934,5 +102939,897 @@
       "flags": []
     },
     "score": 4.0
+  },
+  "https://jobs.smartrecruiters.com/AccorHotel/744000169229484": {
+    "company": "Accor",
+    "title": "Stagiaire Achats H/F/X",
+    "location": "Paris, IDF, FR",
+    "first_seen": "2026-12-23T09:43:41+00:00",
+    "posted": "2026-12-29T13:16:43+00:00",
+    "fingerprint": "345ef1500b03e67b",
+    "skipped": "date",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Mars 2027",
+      "duration": "6 mois",
+      "flags": []
+    }
+  },
+  "https://jobs.smartrecruiters.com/AccorHotel/744000169229632": {
+    "company": "Accor",
+    "title": "Stagiaire RSE H/F/X",
+    "location": "Paris, IDF, FR",
+    "first_seen": "2026-12-23T09:43:41+00:00",
+    "posted": "2026-12-29T13:15:33+00:00",
+    "fingerprint": "e3b955a251f263ea",
+    "skipped": "date",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Mars 2027",
+      "duration": "6 mois",
+      "flags": [
+        "mission"
+      ]
+    }
+  },
+  "https://jobs.ashbyhq.com/qonto/0f65550d-733a-4dc5-9ef1-097756e6149b": {
+    "company": "Qonto",
+    "title": "Events Intern (Italy)",
+    "location": "Milan, Italy",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-29T11:16:13+00:00",
+    "fingerprint": "c20564e1dc3ba4e9",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission",
+        "langue:italien"
+      ]
+    },
+    "score": 3.0
+  },
+  "https://jobs.ashbyhq.com/qonto/42c6d7fe-93dd-4fa8-bb35-2a13c2433f35": {
+    "company": "Qonto",
+    "title": "Marketing Werkstudent:in / Praktikant:in",
+    "location": "Berlin, Germany",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-29T11:27:03+00:00",
+    "fingerprint": "3eba7c3b02c5f44f",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://jobs.smartrecruiters.com/Wavestone1/744000169196119": {
+    "company": "Wavestone",
+    "title": "Cloud & IA - Consultant·e Junior en Transformation Digitale - CTO Advisory – stage de fin d'études",
+    "location": "Paris, Île-de-France, FR",
+    "first_seen": "2026-10-29T14:52:42+00:00",
+    "posted": "2026-12-29T07:42:57+00:00",
+    "fingerprint": "8b90b8c031454a7b",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 3.0
+  },
+  "https://jobs.smartrecruiters.com/Wavestone1/744000169195999": {
+    "company": "Wavestone",
+    "title": "CTO, CIO & IA - Consultant·e Junior en Transformation Digitale – CTO/CIO Advisory - stage de fin d'études ",
+    "location": "Paris, Île-de-France, FR",
+    "first_seen": "2026-10-29T14:52:42+00:00",
+    "posted": "2026-12-29T07:42:22+00:00",
+    "fingerprint": "1a01058babe1cc16",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 3.5
+  },
+  "https://jobs.smartrecruiters.com/Wavestone1/744000169195800": {
+    "company": "Wavestone",
+    "title": "IT Finance Management : Comment optimiser le pilotage de la dépense IT ? (Stage de fin d'études)",
+    "location": "Paris, Île-de-France, FR",
+    "first_seen": "2026-10-06T08:08:48+00:00",
+    "posted": "2026-12-29T07:41:19+00:00",
+    "fingerprint": "3951fa9274479eb0",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 2.5
+  },
+  "https://jobs.smartrecruiters.com/Wavestone1/744000169195839": {
+    "company": "Wavestone",
+    "title": "IA & SI – Consultant·e Junior - CTO Advisory - stage de fin d'études",
+    "location": "Paris, Île-de-France, FR",
+    "first_seen": "2026-10-29T14:52:42+00:00",
+    "posted": "2026-12-29T07:40:42+00:00",
+    "fingerprint": "befe6c1602e224c6",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 3.5
+  },
+  "https://jobs.smartrecruiters.com/Wavestone1/744000169195789": {
+    "company": "Wavestone",
+    "title": "Comment faire du Cloud un levier de transformation du système d'information ? (Stage de fin d'études)",
+    "location": "Paris, Île-de-France, FR",
+    "first_seen": "2026-10-06T08:08:48+00:00",
+    "posted": "2026-12-29T07:40:08+00:00",
+    "fingerprint": "fd72599114ba932f",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 3.0
+  },
+  "https://jobs.smartrecruiters.com/Wavestone1/744000169195441": {
+    "company": "Wavestone",
+    "title": "Comment créer de la valeur avec l'IA au sein du SI ? (Stage de fin d'études)",
+    "location": "Paris, Île-de-France, FR",
+    "first_seen": "2026-10-06T08:08:48+00:00",
+    "posted": "2026-12-29T07:39:49+00:00",
+    "fingerprint": "2a068267ce252be6",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 3.5
+  },
+  "https://jobs.smartrecruiters.com/Wavestone1/744000169195510": {
+    "company": "Wavestone",
+    "title": "Cloud : Comment adapter les systèmes d'information aux enjeux de résilience et de souveraineté ? (Stage de fin d'études)",
+    "location": "Paris, Île-de-France, FR",
+    "first_seen": "2026-10-06T08:08:48+00:00",
+    "posted": "2026-12-29T07:39:32+00:00",
+    "fingerprint": "131a918093078b0b",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 3.0
+  },
+  "https://jobs.smartrecruiters.com/Wavestone1/744000169195580": {
+    "company": "Wavestone",
+    "title": "Cloud Connect : Architecture applicative, intégration et middleware : quels défis pour la modernisation du SI ? (Stage de fin d'études)",
+    "location": "Paris, Île-de-France, FR",
+    "first_seen": "2026-10-06T08:08:48+00:00",
+    "posted": "2026-12-29T07:39:04+00:00",
+    "fingerprint": "16e9d28d901b3359",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 3.0
+  },
+  "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201202.html": {
+    "company": "BMW Group",
+    "title": "Praktikant Vertriebssteuerung (m/w/d)",
+    "location": "Zurich",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "738cd6ee98238cff",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GIV02795": {
+    "company": "LVMH",
+    "title": " STAGE – Assistant(e) Développement PAP Femme (F/H) — Givenchy",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "257f3935749ff6ee",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05877": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E SUPPLY & DISTRIBUTION PLANNER (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "ade307c6fe3f0090",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05876": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E VISUAL MERCHANDISING EME (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "a5d510578c40a9f1",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05875": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E ACHATS ARCHITECTURE DURABLE (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "167cc090f0bfa992",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05874": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E JURISTE DROIT SOCIAL (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "54ed771b8b442b92",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05873": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E CONTRÔLE DE GESTION MARKETING (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "a3c03b92dc82f1db",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05872": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E CONTRÔLE DE GESTION RETAIL (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "e408bab11b2caa6a",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05871": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E E-MERCHANDISER EMEA (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "b6643fdbecc861a9",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05870": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E ONLINE TRAFFIC AQUISITION (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "3ec9bfe64a316362",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05869": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E PAID DIGITAL MEDIA AND INSIGHTS (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "19820ecf029ebebf",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05868": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E SUPPLY & DISTRIBUTION PLANNER READY-TO-WEAR (F/H/X) - JUILLET 2026 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "bc29965a55be055f",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Juillet 2026",
+      "duration": "",
+      "flags": []
+    },
+    "skipped": "date"
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05867": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E CONTRÔLE DE GESTION RETAIL EME (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "f8f48d3223907df8",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05866": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E BUSINESS PLANNING (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "bbe66e5d9b8b9559",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05865": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E GLOBAL RETAIL PERFORMANCE ANALYST (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "ee9e23cdf6d15687",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05864": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E RETAIL MERCHANDISING 2ND LIFE (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "b0484caa074a2813",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05863": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E SUPPLY CHAIN EME (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "e2c374d02a93b8df",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05862": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E GO-TO-MARKET (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "f169025fa1b04d39",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05861": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E RETAIL MERCHANDISING HAUTE PARFUMERIE & BEAUTE (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "8c6b17ed502afac8",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05860": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E SOCIAL MEDIA  (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "2b89821d5f67219a",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05859": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.ES PRESSE (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "4153cdacd649dae1",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05858": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E COORDINATION PRESSE (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "1f49afc60fbd2445",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05857": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E MERCHANDISING  (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "feddf102e9e93cc9",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05856": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E PRODUCTION & ACHAT D'ART (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "5ceea8fdbc08a6e6",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05855": {
+    "company": "LVMH",
+    "title": "STAGE – ASSISTANT.E RETAIL MERCHANDISING ACCESS EME (F/H/X) – JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "eee80d95c6e6cf56",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05854": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E GLOBAL CRM  (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "562fa80e306dfd0c",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05853": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E COUTURE ET RELATIONS VIP (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "6fa4f0b543308aa8",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05852": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E COLLECTION MERCHANDISING LUNETTES & BIJOUX (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "26f550875f51866f",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05851": {
+    "company": "LVMH",
+    "title": "STAGE – ASSISTANT.E RETAIL MERCHANDISING EME (F/H/X) – JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "dab4ccf47f0bf9c9",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15765": {
+    "company": "LVMH",
+    "title": "Man Supply Chain Intern  — Christian Dior Couture",
+    "location": "Fosso, Italy",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "89cc787af28f77b3",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/BULG11148": {
+    "company": "LVMH",
+    "title": "Intern (Marketing & Communications) — Bulgari",
+    "location": "Ho Chi Minh City, Vietnam",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "528419226b4c3f7d",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 5.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15767": {
+    "company": "LVMH",
+    "title": "Internship Sales Assistant - Milano Montenapoleone — Christian Dior Couture",
+    "location": "Milan, Italy",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "f88f760e20a75527",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/64331": {
+    "company": "LVMH",
+    "title": "Merchandising Intern — Tiffany & Co.",
+    "location": "Singapore",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-12-29T07:19:28+00:00",
+    "fingerprint": "9e3bb8068817404d",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 6.1
+  },
+  "https://mon-vie-via.businessfrance.fr/offres/246978": {
+    "company": "Mon Volontariat International",
+    "title": "VIE – Solutions Engineer (H/F) — ATEME",
+    "location": "Los Angeles -Ca-, Etats-Unis",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-10-12T21:53:06+00:00",
+    "fingerprint": "1343f65e1003f2bc",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Janvier 2027",
+      "duration": "18 mois",
+      "flags": []
+    },
+    "skipped": "date"
+  },
+  "https://mon-vie-via.businessfrance.fr/offres/245372": {
+    "company": "Mon Volontariat International",
+    "title": "VIE Analyst M&A | Latin America (Portuguese speaking) (H/F) — EURO LATINA FINANCE",
+    "location": "Sao Paulo, Bresil",
+    "first_seen": "2026-12-29T17:18:20+00:00",
+    "posted": "2026-08-24T11:55:10+00:00",
+    "fingerprint": "c703d472118005d7",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Mars 2027",
+      "duration": "9 mois",
+      "flags": [
+        "mission",
+        "langue:portugais",
+        "langue:espagnol"
+      ]
+    },
+    "skipped": "date"
   }
 }
