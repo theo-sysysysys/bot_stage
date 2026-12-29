@@ -64405,8 +64405,9 @@
         "mission"
       ]
     },
-    "score": 7,
-    "ai_failures": 1
+    "score": 3.0,
+    "ai_score": 3.0,
+    "role_summary": "Analyse financière et modélisation de cash-flow pour éclairer les décisions stratégiques, automatiser les processus et orienter le management."
   },
   "https://stripe.com/jobs/search?gh_jid=8186442": {
     "company": "Stripe",
@@ -90523,7 +90524,9 @@
         "mission"
       ]
     },
-    "score": 7
+    "score": 6.8,
+    "ai_score": 6.8,
+    "role_summary": "Piloter le portefeuille de projets Data, animer la gouvernance, automatiser les reportings et déployer le Data Cockpit pour la transformation du Groupe."
   },
   "https://jobs.cmacgm-group.com/job/Marseille-Stage-Talent-Development/1466440933/": {
     "company": "CMA CGM",
@@ -90785,7 +90788,8 @@
         "mission"
       ]
     },
-    "score": 7
+    "score": 6.8,
+    "ai_score": 6.8
   },
   "https://jobs.cmacgm-group.com/CEVALogistics/job/Oud-Gastel-Stage-Quality-Health-Safety-and-Environment-4751-XK/1466282033/": {
     "company": "CMA CGM",
@@ -91775,8 +91779,9 @@
         "mission"
       ]
     },
-    "score": 7,
-    "ai_failures": 1
+    "score": 8.2,
+    "ai_score": 8.2,
+    "role_summary": "Pilotage de la création et du déploiement mondial du guide Demurrage & Detention de CMA CGM, puis digitalisation interactive via un agent IA."
   },
   "https://jobs.cmacgm-group.com/job/Marseille-Stage-Charg%C3%A9%28e%29-de-Communication-&-Engagement-IA-%28Contenu%2C-Communaut%C3%A9-&-Influence%29/1453029633/": {
     "company": "CMA CGM",
@@ -91998,8 +92003,8 @@
         "mission"
       ]
     },
-    "score": 7,
-    "ai_failures": 1
+    "score": 8.1,
+    "ai_score": 8.1
   },
   "https://jobs.cmacgm-group.com/job/Marseille-Internship-Operational-Marketing-&-Graphic-Design-13002/1461326833/": {
     "company": "CMA CGM",
@@ -103831,5 +103836,1136 @@
       ]
     },
     "skipped": "date"
+  },
+  "https://jobs.smartrecruiters.com/AccorHotel/744000169271289": {
+    "company": "Accor",
+    "title": "Stage Ingénieur Performance Énergétique et Sustainability Maritime (H/F/X) ",
+    "location": "Paris, IDF, FR",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-29T18:32:32+00:00",
+    "fingerprint": "e20e2f82591ed07b",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Février 2027",
+      "duration": "6 mois",
+      "flags": [
+        "fin_etudes"
+      ]
+    },
+    "skipped": "date"
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/LVM35020": {
+    "company": "LVMH",
+    "title": " Stage - Assistant.e Chef.fe de projet Supply Chain (F/H)  — Louis Vuitton",
+    "location": "Cergy, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "2b1e5412f10e65ca",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05647": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Développement Marketing Brand Animation - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "0feef0212271d1b0",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05646": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Innovation Digitale & Omnicanalité - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "b250cfd212b2bef5",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05645": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Chef de projet CRM International - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "a9082a5033e6c930",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05644": {
+    "company": "LVMH",
+    "title": "Stage - Assistant E-commerce International - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "f9e535034a78e89b",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05643": {
+    "company": "LVMH",
+    "title": "Stage - Assistant E-Retail International - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "0c52737e0c93e828",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05642": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Développement Marketing Soin - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "19a78923497b5887",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05641": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Data Analyst - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "f61705388aa14373",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05640": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Chef de projet Data E-Commerce & Digital Media - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "0507589534cc666e",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "6 mois",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05639": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Développement Marketing Parfum - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "c1d079ea29932536",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05638": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Développement Marketing Make-Up - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "46ebcd94ee9e0ac8",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05637": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Contrôle de Gestion Travel Retail Worldwide - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "5a9e37911ca6d9eb",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05636": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Contrôle de Gestion Europe - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "ddc6d67c1c48e981",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05635": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Contrôle de Gestion Marketing - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "8f9262eff71b6deb",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05633": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Système d'informations Finance - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "8f77095719a052cc",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05632": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Reporting Financier & Consolidation - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "84b0d121dd9695a6",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05631": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Business Analyst France - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "7be3b7d24d61f4d1",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05630": {
+    "company": "LVMH",
+    "title": "Stage - Assistant E-commerce & E-retail Europe - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "904b4fa3e97e0a59",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05629": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Marketing Retail Europe - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "05738277bb14491a",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05628": {
+    "company": "LVMH",
+    "title": "Stage – Assistant Trade & VM Marketing TR Europe - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "de2e59bd67d6a08e",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05627": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Digital & Operational Marketing Travel Retail Europe - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "e0463be1e69ec766",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05626": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Marketing Opérationnel - Travel Retail Worldwide - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "7c197014f3f99383",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05625": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Marketing Opérationnel Europe - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "c8bb5c76664921c3",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05624": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Visual Merchandising Europe - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "2dbb3c9923b0b8c2",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05623": {
+    "company": "LVMH",
+    "title": "Stage – Assistant Store Design & Visual Merchandising - Travel Retail Worldwide - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "e9d7e4cf3cab7bef",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05621": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Coordination Commerciale Europe - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "73d5b809dd2ac05a",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05620": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Business Analyst Worldwide - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "d40b7e969d1adb86",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05619": {
+    "company": "LVMH",
+    "title": "Stage - Assistant(e) Business Analyst Worldwide - Focus Travel Retail - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "c47fe472398200f2",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05617": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Business Pricing Analyst - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "4b982315661187a7",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05616": {
+    "company": "LVMH",
+    "title": "Stage- Assistant Trade Marketing retail- Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "99675f1c88d129df",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05615": {
+    "company": "LVMH",
+    "title": "Stage – Assistant Trade Marketing France- Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "d57645669835b6d1",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05614": {
+    "company": "LVMH",
+    "title": "Stage – Assistant Marketing Opérationnel International - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "5163c22bc387315d",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05613": {
+    "company": "LVMH",
+    "title": "Stage – Assistant Presse & ePR — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "626d6bcdf654ebf0",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05612": {
+    "company": "LVMH",
+    "title": "Stage – Assistant Merchandising France Boutiques — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "aede66dd31b5c1c1",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05610": {
+    "company": "LVMH",
+    "title": "Stage – Assistant Merchandising Distribution France — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "557438fa3d11d5e4",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05609": {
+    "company": "LVMH",
+    "title": "Stage – Assistant Juriste Propriété Intellectuelle  — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "68abfa8dfd5b4d43",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05608": {
+    "company": "LVMH",
+    "title": "STAGE - Demand & Supply planning (F/H)  — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-13T20:18:55+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "15d803f9305e6045",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05607": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Chef de Projet Formation Internationale - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "cc1c623a76036fd8",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05606": {
+    "company": "LVMH",
+    "title": "Stage - Assistant.e Direction Artistique — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "b7d33ed7d1fd838e",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05605": {
+    "company": "LVMH",
+    "title": "Stage - Assistant.e Chargé.e de projets Communication Corporate  — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "c9b8c98f14e06038",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05604": {
+    "company": "LVMH",
+    "title": "Stage - Assistant(e) Private Client, Partenariats & Evènements — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "e231044008db6a53",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05603": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Formation Internationale & Marketing Spa - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "eb784a07d6f5f0b0",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05602": {
+    "company": "LVMH",
+    "title": "Stage - Assistant(e) Chef de Projet Événementiel International — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "08ad61fae51a1fb0",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05601": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Store Planning et Construction — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "1ab57f1ea4f199e9",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05600": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Production Publicitaire — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "8152dd6886ace00e",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05599": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Presse & Influence France — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "a56b35ad97accfec",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05598": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Planning et Coordination Marketing 360 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "c4ace7f2e5fc00d7",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05597": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Marketing Opérationnel Cosmétiques France — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "5c6562a566ee6bfe",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05596": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Juriste Droit des Affaires / Droit de la Distribution — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "a822da56bad2a470",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05595": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Juridique - Droit Commercial/NTIC — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "ba69627345bb8011",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05594": {
+    "company": "LVMH",
+    "title": "Stage - Assistant E-Commerce France — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "00f07c7f2da690d9",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05593": {
+    "company": "LVMH",
+    "title": "Stage - Assistant E-Business & CRM France — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "f625ea484e4de5de",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05592": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Développement Durable — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "564a0a2649fc3445",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05591": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Digital Media — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "18d5f1e151e60e05",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05590": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Chef de Projets Images — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "1d649ad8728240b8",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05589": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Chef de projet Brand Content — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "ce8e84ef6f727ed4",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05588": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Chef de Projet Art, Culture & Patrimoine — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "0ad666e44acf925b",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05587": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Business Development — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-10-01T15:17:11+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "074d818bfbd8258c",
+    "skipped": "republication",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05586": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Business Analyst Grands Comptes- Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "1a797441c0ec57bb",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/LVM35006": {
+    "company": "LVMH",
+    "title": "Assistant Financial Controller - Mediterranean Region (Contrato de prácticas) — Louis Vuitton",
+    "location": "Madrid, Spain",
+    "first_seen": "2026-12-29T23:42:19+00:00",
+    "posted": "2026-12-28T23:00:00+00:00",
+    "fingerprint": "0cd21ccfa4d0adbf",
+    "last_seen": "2026-12-29",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
   }
 }
