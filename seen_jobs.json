@@ -11636,7 +11636,7 @@
     "title": "Stage Sommellerie - Restaurant italien Langosteria (H/F) — Cheval Blanc (Paris)",
     "first_seen": "2026-10-01T15:17:11+00:00",
     "fingerprint": "2847ff318b83ea90",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "location": "Paris, France",
     "posted": "2026-08-26T22:00:00+00:00",
     "analysis": {
@@ -39388,7 +39388,8 @@
         "mission"
       ]
     },
-    "score": 6.5
+    "score": 8.2,
+    "ai_score": 8.2
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/298603": {
     "company": "LVMH",
@@ -46743,7 +46744,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 6.5
+    "score": 8.1,
+    "ai_score": 8.1
   },
   "https://jobs.porsche.com/index.php?ac=jobad&id=22178": {
     "company": "Porsche",
@@ -55050,7 +55052,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 6.7
+    "score": 3.8,
+    "ai_score": 3.8
   },
   "https://careers.ey.com/ey/job/Nicosia-EY-Trainee-Scheme-%28ACAACCACFA%29-2027-2028-NicosiaLimassol-Cypr-1077/1423454333/": {
     "company": "EY (EY-Parthenon)",
@@ -55114,7 +55117,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 6.5
+    "score": 8.1,
+    "ai_score": 8.1
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/MHCS03042": {
     "company": "LVMH",
@@ -58071,7 +58075,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6.5
+    "score": 5.8,
+    "ai_score": 5.8,
+    "role_summary": "Intégré à l'équipe maquettage des ateliers en Espagne, ce stage assure la coordination de projets avec les équipes centrales et le design de la Maison."
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/LOEW02753": {
     "company": "LVMH",
@@ -93189,7 +93195,9 @@
         "mission"
       ]
     },
-    "score": 6.6
+    "score": 8.2,
+    "ai_score": 8.2,
+    "role_summary": "Support aux campagnes marketing de Dom Pérignon aux USA, déploiement des stratégies social media et analyse des insights consommateurs."
   },
   "https://mon-vie-via.businessfrance.fr/offres/249311": {
     "company": "Mon Volontariat International",
@@ -99181,7 +99189,7 @@
     "posted": "2026-12-11T15:38:47+00:00",
     "fingerprint": "e3b9edd3ea4c4425",
     "baseline": true,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -99200,7 +99208,7 @@
     "posted": "2026-12-11T15:38:47+00:00",
     "fingerprint": "f2fd574be9ba7848",
     "baseline": true,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -99219,7 +99227,7 @@
     "posted": "2026-12-14T15:38:47+00:00",
     "fingerprint": "b352be6b553427fc",
     "baseline": true,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": true,
@@ -99241,7 +99249,7 @@
     "posted": "2026-12-12T15:38:47+00:00",
     "fingerprint": "d20a62bfba82226d",
     "baseline": true,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": true,
@@ -99262,7 +99270,7 @@
     "posted": "2026-12-14T15:38:47+00:00",
     "fingerprint": "fe763306cb36a6b7",
     "baseline": true,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": true,
@@ -99283,7 +99291,7 @@
     "posted": "2026-12-14T15:38:47+00:00",
     "fingerprint": "7a28b67c6760a171",
     "baseline": true,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": true,
@@ -99305,7 +99313,7 @@
     "posted": "2026-12-14T15:38:47+00:00",
     "fingerprint": "1a898f61e7b1506f",
     "baseline": true,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": true,
@@ -99327,7 +99335,7 @@
     "posted": "2026-12-17T15:38:47+00:00",
     "fingerprint": "638936b66c0310e0",
     "baseline": true,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -99346,7 +99354,7 @@
     "posted": "2026-12-14T15:38:47+00:00",
     "fingerprint": "07a1660e6e0542cd",
     "baseline": true,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -99365,7 +99373,7 @@
     "posted": "2026-12-14T15:38:47+00:00",
     "fingerprint": "9214f4f00a84a4d1",
     "baseline": true,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -99384,7 +99392,7 @@
     "posted": "2026-12-12T15:38:47+00:00",
     "fingerprint": "86a305310acd79f0",
     "baseline": true,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": true,
@@ -104462,8 +104470,8 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
@@ -104481,12 +104489,12 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
-    "score": 3.5
+    "score": 4
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/GUER05610": {
     "company": "LVMH",
@@ -104499,8 +104507,8 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
@@ -104518,12 +104526,12 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
-    "score": 3.0
+    "score": 4
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/GUER05608": {
     "company": "LVMH",
@@ -104537,8 +104545,8 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
@@ -104574,8 +104582,8 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
@@ -104592,12 +104600,12 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
-    "score": 3.0
+    "score": 4
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/GUER05604": {
     "company": "LVMH",
@@ -104611,12 +104619,12 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
-    "score": 3.0
+    "score": 4
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/GUER05603": {
     "company": "LVMH",
@@ -104648,8 +104656,8 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
@@ -104666,8 +104674,8 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
@@ -104685,12 +104693,12 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
-    "score": 3.0
+    "score": 4
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/GUER05599": {
     "company": "LVMH",
@@ -104704,12 +104712,12 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
-    "score": 3.0
+    "score": 4
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/GUER05598": {
     "company": "LVMH",
@@ -104723,8 +104731,8 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
@@ -104741,8 +104749,8 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
@@ -104760,12 +104768,12 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
-    "score": 3.0
+    "score": 4
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/GUER05595": {
     "company": "LVMH",
@@ -104779,12 +104787,12 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
-    "score": 3.0
+    "score": 4
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/GUER05594": {
     "company": "LVMH",
@@ -104797,8 +104805,8 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
@@ -104816,8 +104824,8 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
@@ -104835,8 +104843,8 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
@@ -104854,8 +104862,8 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
@@ -104873,8 +104881,8 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
@@ -104891,8 +104899,8 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": [
         "mission"
@@ -104912,8 +104920,8 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": []
     },
@@ -104931,8 +104939,8 @@
     "analysis": {
       "v": 2,
       "described": true,
-      "status": "unknown",
-      "start": "",
+      "status": "target",
+      "start": "Juillet 2027",
       "duration": "",
       "flags": [
         "mission"
@@ -105142,6 +105150,585 @@
       "flags": [
         "mission",
         "langue:arabe"
+      ]
+    },
+    "skipped": "date"
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/PCD22622": {
+    "company": "LVMH",
+    "title": "Copie de STAGE – ASSISTANT(E) FORECAST ANALYST TRAVEL RETAIL AMERIQUES – SEPTEMBRE 2027 — Parfums Christian Dior",
+    "location": "Saint Jean De Braye, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "74c44a94871e3499",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Septembre 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/PCD22621": {
+    "company": "LVMH",
+    "title": "STAGE – ASSISTANT(E) CHEF DE PROJET RETAIL EDUCATION TRAVEL RETAIL EUROPE - JUILLET 2027 — Parfums Christian Dior",
+    "location": "Neuilly sur Seine, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "e399b06ccf8d33cb",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/PCD22620": {
+    "company": "LVMH",
+    "title": "STAGE - ACCOUNT DEVELOPER - JUILLET 2027 — Parfums Christian Dior",
+    "location": "Neuilly sur Seine, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "a828a3b5a2de826f",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/PCD22619": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT(E) CHEF DE PRODUIT PARFUMS & SOIN TRAVEL RETAIL – MARKETING OPERATIONNEL - JUILLET 2027 — Parfums Christian Dior",
+    "location": "Neuilly sur Seine, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "1f17b3ca4865665b",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/PCD22618": {
+    "company": "LVMH",
+    "title": "INTERNSHIP - E-RETAIL PERFUMES GLOBAL PROJECT MANAGER ASSISTANT - JULY 2027 — Parfums Christian Dior",
+    "location": "Neuilly sur Seine, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "2b51e3c662561598",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/PCD22617": {
+    "company": "LVMH",
+    "title": "INTERNSHIP - ASSISTANT GLOBAL E-CONCESSION MANAGER - JULY 2027 — Parfums Christian Dior",
+    "location": "Neuilly sur Seine, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "8cc2ac9f244832a8",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/PCD22616": {
+    "company": "LVMH",
+    "title": "STAGE – ASSISTANT(E) CHEF DE PROJETS ANIMATION CLIENT PRIVES INTERNATIONAUX  - JUILLET 2027 — Parfums Christian Dior",
+    "location": "Neuilly sur Seine, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "f0f0661ad94994eb",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/PCD22615": {
+    "company": "LVMH",
+    "title": "STAGE – ASSISTANT(E) PROJETS RETAIL OPERATIONS & TRANSFORMATION – JUILLET 2027 — Parfums Christian Dior",
+    "location": "Neuilly sur Seine, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "20e9cf0c0ced8b6c",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/PCD22614": {
+    "company": "LVMH",
+    "title": "Stage - ASSISTANTE CHEF DE PROJET EVENEMENTIEL INTERNE - Juillet 2027 — Parfums Christian Dior",
+    "location": "Neuilly sur Seine, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "bbf18fa82d5582d2",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/PCD22613": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT(E) CHEF DE PROJET INFLUENCE, CREATION DE CONTENU ET EVENEMENTS FRANCE (F/H) — Parfums Christian Dior",
+    "location": "Neuilly sur Seine, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "d94e4029fa0fc536",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/PCD22612": {
+    "company": "LVMH",
+    "title": "STAGE - Assistant(e) Chef de Produit Marketing Opérationnel Parfums ou Beauté  — Parfums Christian Dior",
+    "location": "Neuilly sur Seine, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "fa24429c93b989bb",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/LVM35030": {
+    "company": "LVMH",
+    "title": "Stage – Assistant.e Retail Merchandising Strategy Analyst (F/H) – Juillet 2027 — Louis Vuitton",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "c5bfc15c2afba627",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05649": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Marketing Opérationnel Parfums France- Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "649a00fb60ca27bb",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05893": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E STUDIO BRODERIE (F/H/X) – JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "84ec2158b95cf65e",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05892": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E STUDIO JERSEY (F/H/X) -  JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "ec73f08bf7dbd8f5",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05891": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E STUDIO DESIGN LEATHER GOODS (F/H/X) – JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "649dceea618214ca",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05890": {
+    "company": "LVMH",
+    "title": "STAGE – ASSISTANT.E RETAIL MERCHANDISING WRTW & TEXTILE ACCESSORIES (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "c872c19987c6f637",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05889": {
+    "company": "LVMH",
+    "title": "STAGE – ASSISTANT.E RETAIL MERCHANDISING WRTW & TEXTILE ACCESSORIES (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "c872c19987c6f637",
+    "skipped": "republication",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    }
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05888": {
+    "company": "LVMH",
+    "title": "STAGE – ASSISTANT.E RETAIL MERCHANDISING SHOES – JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "e5b6fd8867ec7bd1",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05887": {
+    "company": "LVMH",
+    "title": "STAGE – ASSISTANT.E RETAIL MERCHANDISING MRTW & TEXTILE ACCESSORIES (F/H/X) -  JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "955a46bd26f3536f",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05886": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E POLE MATIERES (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "78a0ed95ae2b0750",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05885": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E DÉVELOPPEMENT TISSUS COLLECTION (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "9e4685d512be669c",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05884": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E DÉVELOPPEMENT PAP CUIR (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "a955d8c1cbcf609f",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05883": {
+    "company": "LVMH",
+    "title": "STAGE – ASSISTANT.E DÉVELOPPEMENT READY TO WEAR JERSEY (F/H/X) – JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "904efdc25335a27e",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05882": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E DEVELOPPEMENT FLOU (F/H/X) – JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "6ca97f0d2566f29f",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05881": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E CHEF DE PRODUIT PAP DENIM (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "4a4d3dc504f81f2f",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05880": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E DEVELOPPEMENT BRODERIES (F/H/X) -  JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "f537dfe855a2b59f",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05879": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E COLLECTION MERCHANDISING WOMEN RTW (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "53c51469386623f1",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05878": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E COLLECTION MERCHANDISING SHOES (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "250814aa9c19ad2c",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CDC15769": {
+    "company": "LVMH",
+    "title": "Stage Mars 2027 - Assistant Communication Interne F/H — Christian Dior Couture",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-12-29T23:00:00+00:00",
+    "fingerprint": "97b42e18e170817d",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Mars 2027",
+      "duration": "",
+      "flags": []
+    },
+    "skipped": "date"
+  },
+  "https://mon-vie-via.businessfrance.fr/offres/248000": {
+    "company": "Mon Volontariat International",
+    "title": "VIE – Chargé(e) de développement commercial export (H/F) — LES COMPTOIR DES FARINES",
+    "location": "Madrid, Espagne",
+    "first_seen": "2026-12-30T23:39:56+00:00",
+    "posted": "2026-11-05T14:50:47+00:00",
+    "fingerprint": "64dc6ff771f5a3cd",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Janvier 2027",
+      "duration": "12 mois",
+      "flags": [
+        "mission",
+        "langue:espagnol"
       ]
     },
     "skipped": "date"
