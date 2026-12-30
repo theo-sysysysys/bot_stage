@@ -25520,7 +25520,7 @@
     "location": "Paris La Défense",
     "first_seen": "2026-10-02T22:05:55+00:00",
     "fingerprint": "83b5d6ab73dd6d66",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "posted": null,
     "analysis": {
       "v": 2,
@@ -38645,7 +38645,7 @@
     "first_seen": "2026-10-28T00:51:54+00:00",
     "posted": null,
     "fingerprint": "24de802fe6367c39",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -40268,7 +40268,7 @@
     "first_seen": "2026-10-31T14:09:12+00:00",
     "posted": null,
     "fingerprint": "9b69b42c3b9525c3",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -44051,7 +44051,7 @@
     "first_seen": "2026-11-10T11:59:26+00:00",
     "posted": null,
     "fingerprint": "6a2106349c4aba4d",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -48130,7 +48130,7 @@
     "first_seen": "2026-11-20T09:30:17+00:00",
     "posted": null,
     "fingerprint": "b00a6b61bf677c78",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -51828,7 +51828,7 @@
     "first_seen": "2026-12-01T08:22:47+00:00",
     "posted": null,
     "fingerprint": "f03be988271c4cba",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -52000,7 +52000,7 @@
     "first_seen": "2026-12-01T08:22:47+00:00",
     "posted": null,
     "fingerprint": "806fb9b6ddd907cf",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -52027,7 +52027,7 @@
     "first_seen": "2026-12-01T08:22:47+00:00",
     "posted": null,
     "fingerprint": "66f672725e293f95",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -52045,7 +52045,7 @@
     "first_seen": "2026-12-01T08:22:47+00:00",
     "posted": null,
     "fingerprint": "d68289166602bf5d",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -52064,7 +52064,7 @@
     "posted": null,
     "fingerprint": "972387c921653d39",
     "skipped": "republication",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -52900,7 +52900,7 @@
     "posted": null,
     "fingerprint": "167d11f8b53b3664",
     "skipped": "republication",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -54349,7 +54349,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 6.7
+    "score": 3.5,
+    "ai_score": 3.5
   },
   "https://careers.ey.com/ey/job/Katowice-EY-GDS-Poland-NextGen-Talent-Internship-Junior-ServiceNow-Consultant-%C5%9Al%C4%85s-40-202/1463919133/": {
     "company": "EY (EY-Parthenon)",
@@ -54585,7 +54586,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 6.7
+    "score": 7.2,
+    "ai_score": 7.2
   },
   "https://www.kering.com/en/talent/job-offers/northern-america/bottega-veneta-architecture-preservation-intern/": {
     "company": "Kering",
@@ -54650,7 +54652,7 @@
     "first_seen": "2026-12-09T00:29:07+00:00",
     "posted": null,
     "fingerprint": "dccd4a9ed8abb97c",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -58649,7 +58651,7 @@
     "first_seen": "2026-12-19T00:59:23+00:00",
     "posted": null,
     "fingerprint": "611888519ccea946",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "analysis": {
       "v": 2,
       "described": false,
@@ -94999,7 +95001,7 @@
       "v": 2,
       "described": true,
       "status": "excluded",
-      "start": "Février 2027",
+      "start": "Mars 2027",
       "duration": "12 mois",
       "flags": [
         "mission"
@@ -104973,5 +104975,175 @@
       "flags": []
     },
     "score": 4
+  },
+  "https://jobs.smartrecruiters.com/AccorHotel/744000169412284": {
+    "company": "Accor",
+    "title": "Stagiaire Room Service F/H/X",
+    "location": "Paris, IDF, FR",
+    "first_seen": "2026-12-30T17:02:29+00:00",
+    "posted": "2026-12-30T15:49:01+00:00",
+    "fingerprint": "d8070dcc77b912e8",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "4-6 mois",
+      "flags": []
+    },
+    "score": 3.2
+  },
+  "https://jobs.smartrecruiters.com/AccorHotel/744000169410089": {
+    "company": "Accor",
+    "title": "Stage Ressources Humaines (à partir de février 2027 - 6 mois) (H/F)",
+    "location": "Paris, IDF, FR",
+    "first_seen": "2026-12-23T09:43:41+00:00",
+    "posted": "2026-12-30T15:23:00+00:00",
+    "fingerprint": "8392919d834cd7c5",
+    "skipped": "date",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "excluded",
+      "start": "Février 2027",
+      "duration": "6 mois",
+      "flags": []
+    }
+  },
+  "https://jobs.smartrecruiters.com/AccorHotel/744000169376049": {
+    "company": "Accor",
+    "title": "Stagiaire Banquets F/H/X",
+    "location": "Paris, IDF, FR",
+    "first_seen": "2026-12-30T17:02:29+00:00",
+    "posted": "2026-12-30T09:43:34+00:00",
+    "fingerprint": "17a0c5bcf99eb4fd",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "4-6 mois",
+      "flags": []
+    },
+    "score": 3.2
+  },
+  "https://jobs.smartrecruiters.com/AccorHotel/744000169382899": {
+    "company": "Accor",
+    "title": "Stagiaire Cuisine F/H/X",
+    "location": "Paris, IDF, FR",
+    "first_seen": "2026-12-23T09:43:41+00:00",
+    "posted": "2026-12-30T10:46:55+00:00",
+    "fingerprint": "7449b8f12d8c3ff5",
+    "skipped": "republication",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://jobs.smartrecruiters.com/Devoteam/744000169402404": {
+    "company": "Devoteam",
+    "title": "Stage - Talent acquisition Specialist (H/F)",
+    "location": "Levallois-Perret, IDF, FR",
+    "first_seen": "2026-12-30T17:02:29+00:00",
+    "posted": "2026-12-30T14:11:24+00:00",
+    "fingerprint": "2fc16c35b81b6238",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "6 mois",
+      "flags": [
+        "mission"
+      ]
+    },
+    "score": 3.2
+  },
+  "https://jobs.lever.co/blablacar/793b1ba4-6f62-4730-88d4-8f9805a35f6b": {
+    "company": "BlaBlaCar",
+    "title": "Content Associate (6-Month Internship)",
+    "location": "Paris, France",
+    "first_seen": "2026-12-30T17:02:29+00:00",
+    "posted": "2026-12-30T08:54:28+00:00",
+    "fingerprint": "2f9f7052d4ead4e1",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "6 mois",
+      "flags": []
+    },
+    "score": 1.7
+  },
+  "https://mon-vie-via.businessfrance.fr/offres/250222": {
+    "company": "Mon Volontariat International",
+    "title": "V.I.E – Chef de projet communication corporate & BtoB (H/F) — ELIOTT ET MARKUS",
+    "location": "Casablanca, Maroc",
+    "first_seen": "2026-12-30T17:02:29+00:00",
+    "posted": "2026-12-30T11:19:30+00:00",
+    "fingerprint": "2302852caefe2af1",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Avril 2027",
+      "duration": "24 mois",
+      "flags": [
+        "mission"
+      ]
+    },
+    "skipped": "date"
+  },
+  "https://mon-vie-via.businessfrance.fr/offres/250154": {
+    "company": "Mon Volontariat International",
+    "title": "VIE – Clinical account manager (H/F) — MOON SURGICAL",
+    "location": "Francfort, Allemagne",
+    "first_seen": "2026-12-30T17:02:29+00:00",
+    "posted": "2026-12-28T14:33:42+00:00",
+    "fingerprint": "abd7d62597205943",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Mars 2027",
+      "duration": "12 mois",
+      "flags": []
+    },
+    "skipped": "date"
+  },
+  "https://mon-vie-via.businessfrance.fr/offres/250026": {
+    "company": "Mon Volontariat International",
+    "title": "VIE – Chargé·e de Marketing & Contenu (H/F) — KUMULUS",
+    "location": "Tunis, Tunisie",
+    "first_seen": "2026-12-30T17:02:29+00:00",
+    "posted": "2026-12-23T10:21:19+00:00",
+    "fingerprint": "b314747e8559b63b",
+    "last_seen": "2026-12-30",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Mars 2027",
+      "duration": "24 mois",
+      "flags": [
+        "mission",
+        "langue:arabe"
+      ]
+    },
+    "skipped": "date"
   }
 }
