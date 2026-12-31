@@ -2486,7 +2486,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 6.1
+    "score": 8.2,
+    "ai_score": 8.2
   },
   "https://jobs.porsche.com/index.php?ac=jobad&id=21651": {
     "company": "Porsche",
@@ -4575,7 +4576,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 6.1
+    "score": 8.3,
+    "ai_score": 8.3
   },
   "https://careers.richemont.com/en/jobs/jr134317/stage-assistant-e-chef-de-projet-transverse-evenements/": {
     "company": "Richemont",
@@ -8661,7 +8663,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6.1
+    "score": 8.8,
+    "ai_score": 8.8,
+    "role_summary": "Soutien au merchandising et au client development à Singapour : suivi des performances commerciales, activations en boutique et événements clients."
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/LVM33951": {
     "company": "LVMH",
@@ -20387,7 +20391,8 @@
         "mission"
       ]
     },
-    "score": 6.7
+    "score": 3.5,
+    "ai_score": 3.5
   },
   "https://jobs.smartrecruiters.com/RolandBerger/744000148174049": {
     "company": "Roland Berger",
@@ -20399,13 +20404,16 @@
     "posted": "2026-09-08T08:50:15+00:00",
     "analysis": {
       "v": 2,
-      "described": false,
+      "described": true,
       "status": "target",
       "start": "Q3 2027 / Juillet 2027",
       "duration": "",
-      "flags": []
+      "flags": [
+        "mission"
+      ]
     },
-    "score": 6.2
+    "score": 3.5,
+    "ai_score": 3.5
   },
   "https://jobs.smartrecruiters.com/RolandBerger/744000148171024": {
     "company": "Roland Berger",
@@ -24727,7 +24735,7 @@
     "location": "PARIS, Île-de-France, France",
     "first_seen": "2026-10-01T20:06:59+00:00",
     "fingerprint": "8e8d45c9e3161735",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "posted": null,
     "analysis": {
       "v": 2,
@@ -26105,7 +26113,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6.1
+    "score": 8.2,
+    "ai_score": 8.2,
+    "role_summary": "Soutenir les opérations de marque et accompagner le déploiement des produits de beauté sensoriels Fresh à Singapour."
   },
   "https://jobs.smartrecruiters.com/Salomon/744000153492634": {
     "company": "Salomon",
@@ -42180,7 +42190,7 @@
     "first_seen": "2026-11-05T01:56:04+00:00",
     "posted": null,
     "fingerprint": "5c3b7ec064e0f261",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50453,7 +50463,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "fd70f647fc6f753b",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50471,7 +50481,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "7b0a4bbf411a163a",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50489,7 +50499,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "6c083b474e1ad546",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50507,7 +50517,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "cb48693d22acca73",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50525,7 +50535,7 @@
     "first_seen": "2026-11-27T03:53:51+00:00",
     "posted": null,
     "fingerprint": "107acd8721bad85e",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "analysis": {
       "v": 2,
       "described": false,
@@ -50965,7 +50975,7 @@
     "first_seen": "2026-11-28T05:46:57+00:00",
     "posted": null,
     "fingerprint": "dfbb11bfbe96d9a4",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "analysis": {
       "v": 2,
       "described": false,
@@ -53306,7 +53316,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6.1
+    "score": 3.5,
+    "ai_score": 3.5,
+    "role_summary": "Gestion à distance de la relation client pour la concession Dior à Selfridges, réponse aux besoins sur mesure et suivi des KPI de performance."
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/300415": {
     "company": "LVMH",
@@ -54545,7 +54557,8 @@
       "duration": "6 mois",
       "flags": []
     },
-    "score": 6.2
+    "score": 5.7,
+    "ai_score": 5.7
   },
   "https://jobs.smartrecruiters.com/RolandBerger/744000165951490": {
     "company": "Roland Berger",
@@ -58745,7 +58758,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6.1
+    "score": 8.2,
+    "ai_score": 8.2,
+    "role_summary": "Stage commercial régional chez Fresh (LVMH) pour participer au développement des activités de la marque de beauté sensorielle en Asie."
   },
   "https://jobs.adidas-group.com/job/Intern%2C-Engineering-&-Manufacturing-Excellence-%28Central-Java%29/1468052033/": {
     "company": "Adidas",
@@ -63347,14 +63362,16 @@
     "posted": "2026-12-21T16:11:29+00:00",
     "fingerprint": "9b8557d7d3a009d8",
     "baseline": true,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-31",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": true,
       "status": "excluded",
       "start": "Mars 2027",
       "duration": "6 mois",
-      "base": 9.5
+      "flags": [
+        "mission"
+      ]
     },
     "skipped": "date"
   },
@@ -89702,7 +89719,8 @@
       "start": "",
       "duration": "",
       "flags": []
-    }
+    },
+    "score": 6
   },
   "https://www.carrieres-rolex.com/Rolex/job/Bienne-Stage-D%C3%A9velopper-la-simulation-d'empilements-de-couches-minces-Bien/1374989333/": {
     "company": "Rolex",
@@ -93018,7 +93036,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 6.2
+    "score": 8.2,
+    "ai_score": 8.2
   },
   "https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/1/pl/1/opp/4209-Paris-Office-Life-Sciences-Associate-Intern-m-f-d-Start-July-2027/en-GB": {
     "company": "L.E.K. Consulting",
@@ -93094,8 +93113,8 @@
       "duration": "3-6 mois",
       "flags": []
     },
-    "score": 6.4,
-    "ai_failures": 1
+    "score": 8.2,
+    "ai_score": 8.2
   },
   "https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/1/pl/1/opp/4181-Munich-Office-Associate-Intern-m-f-d-Start-July-or-October-2027-3-6-months/en-GB": {
     "company": "L.E.K. Consulting",
@@ -104534,7 +104553,7 @@
   "https://www.lvmh.com/en/join-us/our-job-offers/GUER05609": {
     "company": "LVMH",
     "title": "Stage – Assistant Juriste Propriété Intellectuelle  — Guerlain",
-    "location": "Paris, France",
+    "location": "Neuilly sur Seine, France",
     "first_seen": "2026-10-01T15:17:11+00:00",
     "posted": "2026-12-28T23:00:00+00:00",
     "fingerprint": "68abfa8dfd5b4d43",
@@ -104776,7 +104795,7 @@
   "https://www.lvmh.com/en/join-us/our-job-offers/GUER05596": {
     "company": "LVMH",
     "title": "Stage - Assistant Juriste Droit des Affaires / Droit de la Distribution — Guerlain",
-    "location": "Paris, France",
+    "location": "Neuilly sur Seine, France",
     "first_seen": "2026-10-01T15:17:11+00:00",
     "posted": "2026-12-28T23:00:00+00:00",
     "fingerprint": "a822da56bad2a470",
@@ -104795,7 +104814,7 @@
   "https://www.lvmh.com/en/join-us/our-job-offers/GUER05595": {
     "company": "LVMH",
     "title": "Stage - Assistant Juridique - Droit Commercial/NTIC — Guerlain",
-    "location": "Paris, France",
+    "location": "Neuilly sur Seine, France",
     "first_seen": "2026-10-01T15:17:11+00:00",
     "posted": "2026-12-28T23:00:00+00:00",
     "fingerprint": "ba69627345bb8011",
@@ -105767,5 +105786,282 @@
       "flags": []
     },
     "score": 4
+  },
+  "https://jobs.smartrecruiters.com/AccorHotel/744000169529779": {
+    "company": "Accor",
+    "title": "Stagiaire RSE H/F/X",
+    "location": "Paris, IDF, FR",
+    "first_seen": "2026-12-23T09:43:41+00:00",
+    "posted": "2026-12-31T15:21:35+00:00",
+    "fingerprint": "e3b955a251f263ea",
+    "skipped": "date",
+    "last_seen": "2026-12-31",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Mars 2027",
+      "duration": "6 mois",
+      "flags": [
+        "mission"
+      ]
+    }
+  },
+  "https://jobs.smartrecruiters.com/AccorHotel/744000169528242": {
+    "company": "Accor",
+    "title": "Stagiaire Guest Relation F/H/X",
+    "location": "Paris, IDF, FR",
+    "first_seen": "2026-12-23T09:43:41+00:00",
+    "posted": "2026-12-31T15:05:40+00:00",
+    "fingerprint": "9923e78f93b658b5",
+    "skipped": "republication",
+    "last_seen": "2026-12-31",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.0
+  },
+  "https://jobs.smartrecruiters.com/Eurofins/744000169496909": {
+    "company": "Eurofins",
+    "title": "Stage - Chef de projets Qualité (H/F) - Nantes (44)",
+    "location": "Nantes, Pays de la Loire, FR",
+    "first_seen": "2026-12-23T09:43:41+00:00",
+    "posted": "2026-12-31T07:59:20+00:00",
+    "fingerprint": "6cd1ecd94d605bc3",
+    "skipped": "date",
+    "last_seen": "2026-12-31",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Février 2027 / Mars 2027",
+      "duration": "6 mois",
+      "flags": []
+    }
+  },
+  "https://www.kering.com/en/talent/job-offers/asia/boucheron-pr-intern/": {
+    "company": "Kering",
+    "title": "BOUCHERON PR Intern",
+    "location": "Asia",
+    "first_seen": "2026-12-31T17:14:56+00:00",
+    "posted": "2026-12-30T23:00:00+00:00",
+    "fingerprint": "deeea34d86072bd1",
+    "last_seen": "2026-12-31",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4.0
+  },
+  "https://jobs.adidas-group.com/job/Riyadh-Distribution-Center-Operations-Intern-01/1469943333/": {
+    "company": "Adidas",
+    "title": "Distribution Center Operations Intern",
+    "location": "Riyadh, 01, SA",
+    "first_seen": "2026-12-31T17:14:56+00:00",
+    "posted": null,
+    "fingerprint": "e60af26264f3e7b6",
+    "last_seen": "2026-12-31",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 5
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/MHCS03051": {
+    "company": "LVMH",
+    "title": "Stage - Chargé(e) de mission Développement Œnologie (F/H) — Moët & Chandon",
+    "location": "Epernay, France",
+    "first_seen": "2026-12-31T17:14:56+00:00",
+    "posted": "2026-12-30T23:00:00+00:00",
+    "fingerprint": "2e281956a9e57168",
+    "last_seen": "2026-12-31",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/MHCS03050": {
+    "company": "LVMH",
+    "title": "Stage - Chargé(e) de mission Développement Œnologie, Data & IA Œnologiques (F/H) — Moët & Chandon",
+    "location": "Epernay, France",
+    "first_seen": "2026-12-31T17:14:56+00:00",
+    "posted": "2026-12-30T23:00:00+00:00",
+    "fingerprint": "267b55604d86350f",
+    "last_seen": "2026-12-31",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/LVM35041": {
+    "company": "LVMH",
+    "title": "Stage – Assistant.e merchandiser EMEA Prêt-à-porter Homme (F/H) - Juillet 2027 — Louis Vuitton",
+    "location": "Paris, France",
+    "first_seen": "2026-12-31T17:14:56+00:00",
+    "posted": "2026-12-30T23:00:00+00:00",
+    "fingerprint": "aae1467544e14940",
+    "last_seen": "2026-12-31",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/LOEW02765": {
+    "company": "LVMH",
+    "title": "HR Systems & Operations Intern — Loewe",
+    "location": "Madrid, Spain",
+    "first_seen": "2026-12-31T17:14:56+00:00",
+    "posted": "2026-12-30T23:00:00+00:00",
+    "fingerprint": "b724c07bf87b2f2b",
+    "last_seen": "2026-12-31",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4.0
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05654": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Recrutement Young Talents & Projets RH - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-31T17:14:56+00:00",
+    "posted": "2026-12-30T23:00:00+00:00",
+    "fingerprint": "08504b21016c616f",
+    "last_seen": "2026-12-31",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05653": {
+    "company": "LVMH",
+    "title": "Stage - Assistant Recrutement & Projets RH - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-31T17:14:56+00:00",
+    "posted": "2026-12-30T23:00:00+00:00",
+    "fingerprint": "79e89ca86c9a9348",
+    "last_seen": "2026-12-31",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/GUER05652": {
+    "company": "LVMH",
+    "title": "Stage – Assistant Communication Interne & Evenements - Juillet 2027 — Guerlain",
+    "location": "Paris, France",
+    "first_seen": "2026-12-31T17:14:56+00:00",
+    "posted": "2026-12-30T23:00:00+00:00",
+    "fingerprint": "852e3df32b15fe60",
+    "last_seen": "2026-12-31",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://www.lvmh.com/en/join-us/our-job-offers/CELI05894": {
+    "company": "LVMH",
+    "title": "STAGE - ASSISTANT.E STUDIO DESIGN SHOES (F/H/X) - JUILLET 2027 — Celine",
+    "location": "Paris, France",
+    "first_seen": "2026-12-31T17:14:56+00:00",
+    "posted": "2026-12-30T23:00:00+00:00",
+    "fingerprint": "f8925c98337c4be7",
+    "last_seen": "2026-12-31",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "target",
+      "start": "Juillet 2027",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://mon-vie-via.businessfrance.fr/offres/250157": {
+    "company": "Mon Volontariat International",
+    "title": "VIE – TECHNICO COMMERCIAL EXPORT (H/F) — LA MINOTERIE DE COLAGNE",
+    "location": "Madrid, Espagne",
+    "first_seen": "2026-12-31T17:14:56+00:00",
+    "posted": "2026-12-28T17:10:36+00:00",
+    "fingerprint": "fe52306fb1cc6e11",
+    "last_seen": "2026-12-31",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Mars 2027",
+      "duration": "6 mois",
+      "flags": [
+        "mission"
+      ]
+    },
+    "skipped": "date"
+  },
+  "https://mon-vie-via.businessfrance.fr/offres/250201": {
+    "company": "Mon Volontariat International",
+    "title": "VIE - AI Research Engineer – Satellite Payload Data Processing (d/f/m) (Open) (H/F) — AIRBUS DEFENCE AND SPACE SAS",
+    "location": "Immenstaad Am Bodensee, Allemagne",
+    "first_seen": "2026-12-31T17:14:56+00:00",
+    "posted": "2026-12-30T09:23:58+00:00",
+    "fingerprint": "c975c6bc6cdeaae3",
+    "last_seen": "2026-12-31",
+    "analysis": {
+      "v": 2,
+      "described": true,
+      "status": "excluded",
+      "start": "Avril 2027",
+      "duration": "24 mois",
+      "flags": [
+        "mission"
+      ]
+    },
+    "skipped": "date"
   }
 }
