@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-30T23:39:56+00:00",
+ "generated_at": "2026-12-31T06:26:20+00:00",
  "summary": {
   "total": 119,
   "manual": 3,
-  "ok": 89,
-  "empty": 5,
-  "error": 7,
-  "postponed": 18,
+  "ok": 88,
+  "empty": 6,
+  "error": 6,
+  "postponed": 19,
   "by_error": {
    "404": 1,
-   "403": 4,
+   "403": 3,
    "429": 1,
    "réseau": 1
   }
@@ -22,12 +22,12 @@
    "status": "ok",
    "error": null,
    "message": null,
-   "analyzed": 1950,
-   "matched": 750,
-   "seconds": 80,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "analyzed": 1944,
+   "matched": 748,
+   "seconds": 103,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -55,9 +55,9 @@
    "analyzed": 99,
    "matched": 5,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -70,9 +70,9 @@
    "analyzed": 197,
    "matched": 45,
    "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -82,12 +82,12 @@
    "status": "ok",
    "error": null,
    "message": null,
-   "analyzed": 20,
+   "analyzed": 19,
    "matched": 1,
-   "seconds": 12,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 23,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -99,11 +99,11 @@
    "message": "HTTP 404 sur https://www.richardmille.com/careers",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 4,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
+   "seconds": 14,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
    "last_ok": null,
-   "failures": 29
+   "failures": 30
   },
   {
    "company": "Swatch Group",
@@ -114,10 +114,10 @@
    "message": null,
    "analyzed": 10,
    "matched": 0,
-   "seconds": 7,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 19,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -129,26 +129,26 @@
    "message": null,
    "analyzed": 11,
    "matched": 0,
-   "seconds": 12,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 13,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
    "company": "Tudor",
    "sector": "Luxe",
    "source": "site web",
-   "status": "error",
-   "error": "403",
-   "message": "HTTP 403 sur https://talent.tudorwatch.com/nos-offres",
-   "analyzed": 0,
+   "status": "ok",
+   "error": null,
+   "message": null,
+   "analyzed": 13,
    "matched": 0,
-   "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T17:02:29+00:00",
-   "failures": 1
+   "seconds": 7,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
+   "failures": 0
   },
   {
    "company": "Chopard",
@@ -159,10 +159,10 @@
    "message": null,
    "analyzed": 30,
    "matched": 1,
-   "seconds": 9,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 11,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -175,9 +175,9 @@
    "analyzed": 12,
    "matched": 0,
    "seconds": 5,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -202,12 +202,12 @@
    "status": "ok",
    "error": null,
    "message": null,
-   "analyzed": 21,
-   "matched": 13,
-   "seconds": 26,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "analyzed": 15,
+   "matched": 11,
+   "seconds": 34,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -226,19 +226,19 @@
    "message": "Reporté : lu à tour de rôle avec les autres portails Workday"
   },
   {
-   "company": "Pernod Ricard",
-   "sector": "Luxe",
-   "source": "workday",
-   "status": "error",
-   "error": "429",
-   "message": "HTTP 429 sur https://pernodricard.wd3.myworkdayjobs.com/wday/cxs/pernodricard/pernod-ricard/j",
    "analyzed": 0,
    "matched": 0,
    "seconds": 152,
    "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
    "last_ok": "2026-12-25T20:35:29+00:00",
-   "failures": 1
+   "tried_at": "2026-12-30T23:39:56+00:00",
+   "failures": 1,
+   "company": "Pernod Ricard",
+   "sector": "Luxe",
+   "source": "workday",
+   "status": "postponed",
+   "error": null,
+   "message": "Reporté : lu à tour de rôle avec les autres portails Workday"
   },
   {
    "company": "SMCP (Sandro, Maje)",
@@ -250,9 +250,9 @@
    "analyzed": 29,
    "matched": 29,
    "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -265,9 +265,9 @@
    "analyzed": 14,
    "matched": 1,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -279,10 +279,10 @@
    "message": null,
    "analyzed": 60,
    "matched": 43,
-   "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -294,10 +294,10 @@
    "message": null,
    "analyzed": 690,
    "matched": 303,
-   "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 3,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -309,9 +309,9 @@
    "message": null,
    "analyzed": 0,
    "matched": 0,
-   "seconds": 31,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
+   "seconds": 33,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
    "last_ok": null,
    "failures": 0
   },
@@ -324,10 +324,10 @@
    "message": null,
    "analyzed": 5,
    "matched": 1,
-   "seconds": 11,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 32,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -340,10 +340,10 @@
    "analyzed": 0,
    "matched": 0,
    "seconds": 3,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
    "last_ok": "2026-12-29T07:12:14+00:00",
-   "failures": 5
+   "failures": 6
   },
   {
    "company": "Bentley",
@@ -354,9 +354,9 @@
    "message": null,
    "analyzed": 0,
    "matched": 0,
-   "seconds": 16,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
+   "seconds": 21,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
    "last_ok": null,
    "failures": 0
   },
@@ -370,9 +370,9 @@
    "analyzed": 4,
    "matched": 2,
    "seconds": 13,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -400,9 +400,9 @@
    "analyzed": 12,
    "matched": 3,
    "seconds": 5,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -414,10 +414,10 @@
    "message": null,
    "analyzed": 9,
    "matched": 0,
-   "seconds": 4,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 3,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -429,10 +429,10 @@
    "message": null,
    "analyzed": 15,
    "matched": 2,
-   "seconds": 18,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 21,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -444,10 +444,10 @@
    "message": null,
    "analyzed": 22,
    "matched": 0,
-   "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -460,10 +460,10 @@
    "analyzed": 0,
    "matched": 0,
    "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
    "last_ok": null,
-   "failures": 29
+   "failures": 30
   },
   {
    "company": "City Football Group",
@@ -474,24 +474,24 @@
    "message": null,
    "analyzed": 17,
    "matched": 0,
-   "seconds": 10,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 11,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
    "company": "UEFA",
    "sector": "Sport",
    "source": "site web",
-   "status": "ok",
+   "status": "empty",
    "error": null,
    "message": null,
-   "analyzed": 1,
+   "analyzed": 0,
    "matched": 0,
-   "seconds": 7,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
+   "seconds": 18,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
    "last_ok": "2026-12-30T23:39:56+00:00",
    "failures": 0
   },
@@ -505,9 +505,9 @@
    "analyzed": 24,
    "matched": 0,
    "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -547,12 +547,12 @@
    "status": "ok",
    "error": null,
    "message": null,
-   "analyzed": 171,
+   "analyzed": 169,
    "matched": 8,
-   "seconds": 10,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 11,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -565,9 +565,9 @@
    "analyzed": 10,
    "matched": 0,
    "seconds": 4,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -580,9 +580,9 @@
    "analyzed": 62,
    "matched": 8,
    "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -595,9 +595,9 @@
    "analyzed": 23,
    "matched": 0,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -610,9 +610,9 @@
    "analyzed": 21,
    "matched": 0,
    "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -625,9 +625,9 @@
    "analyzed": 92,
    "matched": 0,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -639,10 +639,10 @@
    "message": null,
    "analyzed": 18,
    "matched": 3,
-   "seconds": 5,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 7,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -655,9 +655,9 @@
    "analyzed": 30,
    "matched": 1,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -685,10 +685,10 @@
    "message": null,
    "analyzed": 20,
    "matched": 10,
-   "seconds": 13,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 15,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -701,9 +701,9 @@
    "analyzed": 210,
    "matched": 27,
    "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -715,26 +715,26 @@
    "message": null,
    "analyzed": 25,
    "matched": 4,
-   "seconds": 6,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 8,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
-   "analyzed": 0,
-   "matched": 0,
-   "seconds": 150,
-   "checked_at": "2026-12-26T01:13:28+00:00",
-   "last_ok": "2026-12-23T10:04:08+00:00",
-   "tried_at": "2026-12-26T01:13:28+00:00",
-   "failures": 9,
    "company": "Oliver Wyman",
    "sector": "Conseil",
    "source": "workday",
-   "status": "postponed",
-   "error": null,
-   "message": "Reporté : Workday limite les requêtes (429)"
+   "status": "error",
+   "error": "429",
+   "message": "HTTP 429 sur https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/MMC/jobs",
+   "analyzed": 0,
+   "matched": 0,
+   "seconds": 150,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-23T10:04:08+00:00",
+   "failures": 10
   },
   {
    "company": "Portas Consulting",
@@ -746,10 +746,10 @@
    "analyzed": 0,
    "matched": 0,
    "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
    "last_ok": null,
-   "failures": 29
+   "failures": 30
   },
   {
    "company": "L.E.K. Consulting",
@@ -758,28 +758,28 @@
    "status": "ok",
    "error": null,
    "message": null,
-   "analyzed": 61,
+   "analyzed": 57,
    "matched": 8,
-   "seconds": 40,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 41,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
-   "company": "Kearney",
-   "sector": "Conseil",
-   "source": "workday",
-   "status": "ok",
-   "error": null,
-   "message": null,
    "analyzed": 62,
    "matched": 11,
    "seconds": 7,
    "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
    "last_ok": "2026-12-30T23:39:56+00:00",
-   "failures": 0
+   "tried_at": "2026-12-30T23:39:56+00:00",
+   "failures": 0,
+   "company": "Kearney",
+   "sector": "Conseil",
+   "source": "workday",
+   "status": "postponed",
+   "error": null,
+   "message": "Reporté : lu à tour de rôle avec les autres portails Workday"
   },
   {
    "company": "Arthur D. Little",
@@ -790,9 +790,9 @@
    "message": null,
    "analyzed": 0,
    "matched": 0,
-   "seconds": 3,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
+   "seconds": 4,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
    "last_ok": null,
    "failures": 0
   },
@@ -805,10 +805,10 @@
    "message": null,
    "analyzed": 18,
    "matched": 6,
-   "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 0,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -821,8 +821,8 @@
    "analyzed": 0,
    "matched": 0,
    "seconds": 32,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
    "last_ok": null,
    "failures": 0
   },
@@ -836,9 +836,9 @@
    "analyzed": 148,
    "matched": 8,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -850,11 +850,11 @@
    "message": "HTTP 403 sur https://cg-jobstream-api.azurewebsites.net/api/job-search?page=1&size=100&countr",
    "analyzed": 0,
    "matched": 0,
-   "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
    "last_ok": null,
-   "failures": 29
+   "failures": 30
   },
   {
    "company": "Wavestone",
@@ -866,9 +866,9 @@
    "analyzed": 287,
    "matched": 161,
    "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -881,9 +881,9 @@
    "analyzed": 24,
    "matched": 23,
    "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -896,9 +896,9 @@
    "analyzed": 27,
    "matched": 12,
    "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -911,9 +911,9 @@
    "analyzed": 15,
    "matched": 12,
    "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -926,9 +926,9 @@
    "analyzed": 10,
    "matched": 10,
    "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -941,9 +941,9 @@
    "analyzed": 142,
    "matched": 129,
    "seconds": 3,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -956,9 +956,9 @@
    "analyzed": 27,
    "matched": 4,
    "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -971,9 +971,9 @@
    "analyzed": 82,
    "matched": 2,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -985,10 +985,10 @@
    "message": null,
    "analyzed": 31,
    "matched": 6,
-   "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 0,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1000,10 +1000,10 @@
    "message": null,
    "analyzed": 142,
    "matched": 14,
-   "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 18,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1015,10 +1015,10 @@
    "message": null,
    "analyzed": 124,
    "matched": 27,
-   "seconds": 12,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 14,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1045,10 +1045,10 @@
    "message": null,
    "analyzed": 10,
    "matched": 10,
-   "seconds": 6,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 5,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1058,12 +1058,12 @@
    "status": "ok",
    "error": null,
    "message": null,
-   "analyzed": 231,
+   "analyzed": 235,
    "matched": 31,
-   "seconds": 16,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 28,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1105,10 +1105,10 @@
    "message": null,
    "analyzed": 205,
    "matched": 16,
-   "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 0,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1120,10 +1120,10 @@
    "message": null,
    "analyzed": 200,
    "matched": 22,
-   "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 0,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1135,10 +1135,10 @@
    "message": null,
    "analyzed": 77,
    "matched": 1,
-   "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 9,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1151,9 +1151,9 @@
    "analyzed": 51,
    "matched": 4,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1165,10 +1165,10 @@
    "message": null,
    "analyzed": 198,
    "matched": 0,
-   "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 0,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1181,9 +1181,9 @@
    "analyzed": 29,
    "matched": 0,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1196,9 +1196,9 @@
    "analyzed": 15,
    "matched": 1,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1211,9 +1211,9 @@
    "analyzed": 13,
    "matched": 1,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1226,9 +1226,9 @@
    "analyzed": 10,
    "matched": 0,
    "seconds": 6,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1240,9 +1240,9 @@
    "message": null,
    "analyzed": 0,
    "matched": 0,
-   "seconds": 4,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
+   "seconds": 5,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
    "last_ok": null,
    "failures": 0
   },
@@ -1255,10 +1255,10 @@
    "message": null,
    "analyzed": 117,
    "matched": 12,
-   "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 0,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1271,9 +1271,9 @@
    "analyzed": 19,
    "matched": 1,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1283,12 +1283,12 @@
    "status": "ok",
    "error": null,
    "message": null,
-   "analyzed": 33,
+   "analyzed": 32,
    "matched": 1,
-   "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 0,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1300,10 +1300,10 @@
    "message": null,
    "analyzed": 373,
    "matched": 4,
-   "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 0,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1315,10 +1315,10 @@
    "message": null,
    "analyzed": 238,
    "matched": 7,
-   "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1330,10 +1330,10 @@
    "message": null,
    "analyzed": 197,
    "matched": 10,
-   "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1343,12 +1343,12 @@
    "status": "ok",
    "error": null,
    "message": null,
-   "analyzed": 718,
+   "analyzed": 717,
    "matched": 15,
-   "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1360,10 +1360,10 @@
    "message": null,
    "analyzed": 326,
    "matched": 4,
-   "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 1,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1376,9 +1376,9 @@
    "analyzed": 10,
    "matched": 3,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1390,10 +1390,10 @@
    "message": null,
    "analyzed": 117,
    "matched": 3,
-   "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 0,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1405,10 +1405,10 @@
    "message": null,
    "analyzed": 24,
    "matched": 1,
-   "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 0,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1420,10 +1420,10 @@
    "message": null,
    "analyzed": 11,
    "matched": 2,
-   "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 0,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1435,10 +1435,10 @@
    "message": null,
    "analyzed": 61,
    "matched": 9,
-   "seconds": 7,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 0,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1450,10 +1450,10 @@
    "message": null,
    "analyzed": 23,
    "matched": 1,
-   "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 0,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1466,9 +1466,9 @@
    "analyzed": 25,
    "matched": 0,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1480,10 +1480,10 @@
    "message": null,
    "analyzed": 74,
    "matched": 2,
-   "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 0,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1496,9 +1496,9 @@
    "analyzed": 100,
    "matched": 6,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1511,9 +1511,9 @@
    "analyzed": 25,
    "matched": 2,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1526,9 +1526,9 @@
    "analyzed": 13,
    "matched": 2,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1541,9 +1541,9 @@
    "analyzed": 6,
    "matched": 5,
    "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1556,9 +1556,9 @@
    "analyzed": 21,
    "matched": 1,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1604,7 +1604,7 @@
    "source": "workday",
    "status": "postponed",
    "error": null,
-   "message": "Reporté : lu à tour de rôle avec les autres portails Workday"
+   "message": "Reporté : Workday limite les requêtes (429)"
   },
   {
    "analyzed": 0,
@@ -1619,7 +1619,7 @@
    "source": "workday",
    "status": "postponed",
    "error": null,
-   "message": "Reporté : lu à tour de rôle avec les autres portails Workday"
+   "message": "Reporté : Workday limite les requêtes (429)"
   },
   {
    "analyzed": 0,
@@ -1691,9 +1691,9 @@
    "analyzed": 43,
    "matched": 40,
    "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1706,9 +1706,9 @@
    "analyzed": 5,
    "matched": 5,
    "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1721,9 +1721,9 @@
    "analyzed": 44,
    "matched": 43,
    "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1736,9 +1736,9 @@
    "analyzed": 54,
    "matched": 53,
    "seconds": 2,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1751,9 +1751,9 @@
    "analyzed": 13,
    "matched": 2,
    "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1763,12 +1763,12 @@
    "status": "ok",
    "error": null,
    "message": null,
-   "analyzed": 1055,
+   "analyzed": 1050,
    "matched": 101,
-   "seconds": 5,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "seconds": 7,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1781,9 +1781,9 @@
    "analyzed": 23,
    "matched": 10,
    "seconds": 1,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1796,9 +1796,9 @@
    "analyzed": 12,
    "matched": 1,
    "seconds": 0,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
@@ -1808,12 +1808,12 @@
    "status": "ok",
    "error": null,
    "message": null,
-   "analyzed": 262,
-   "matched": 261,
-   "seconds": 20,
-   "checked_at": "2026-12-30T23:39:56+00:00",
-   "tried_at": "2026-12-30T23:39:56+00:00",
-   "last_ok": "2026-12-30T23:39:56+00:00",
+   "analyzed": 256,
+   "matched": 255,
+   "seconds": 23,
+   "checked_at": "2026-12-31T06:26:20+00:00",
+   "tried_at": "2026-12-31T06:26:20+00:00",
+   "last_ok": "2026-12-31T06:26:20+00:00",
    "failures": 0
   },
   {
