@@ -4532,7 +4532,18 @@
     "title": "Praktikant (all genders) in der Managementberatung - Konsumgüter (Stuttgart)",
     "first_seen": "2026-10-01T15:12:15+00:00",
     "fingerprint": "ed4da6585df3e054",
-    "last_seen": "2026-10-01"
+    "last_seen": "2026-12-31",
+    "location": "Stuttgart, Germany",
+    "posted": "2026-12-31T23:00:00+00:00",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
   },
   "https://jobs.porsche.com/index.php?ac=jobad&id=21307": {
     "company": "Porsche",
@@ -27932,7 +27943,16 @@
     "posted": "2026-02-17T23:00:00+00:00",
     "fingerprint": "789e01bf9cfe4128",
     "skipped": "ancienne",
-    "last_seen": "2026-10-13"
+    "last_seen": "2026-12-31",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
   },
   "https://jobs.porsche.com/index.php?ac=jobad&id=18125": {
     "company": "Porsche",
@@ -89221,7 +89241,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 3.0,
+    "ai_score": 3.0,
+    "role_summary": "Réaliser des essais tribologiques comparatifs, préparer les échantillons et analyser l'usure des composants au sein de la R&D horlogère."
   },
   "https://www.carrieres-rolex.com/Forum26/job/Gen%C3%A8ve-Stagiaire-en-gouvernance-de-la-s%C3%A9curit%C3%A9-des-donn%C3%A9es-et-IA-%28HF%29-Gen%C3%A8/1458422874/": {
     "company": "Rolex",
@@ -89240,7 +89262,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 3.8,
+    "ai_score": 3.8,
+    "role_summary": "Cartographier les usages de l'IA, évaluer les risques de sécurité associés et définir le cadre de gouvernance des données pour les systèmes d'information."
   },
   "https://www.carrieres-rolex.com/Forum26/job/Gen%C3%A8ve-Stagiaire-en-supervision-de-la-s%C3%A9curit%C3%A9-des-donn%C3%A9es-%28HF%29-Gen%C3%A8/1458420774/": {
     "company": "Rolex",
@@ -89259,7 +89283,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 3.0,
+    "ai_score": 3.0,
+    "role_summary": "Superviser la sécurité des données via l'analyse de journaux, la création de requêtes SPL et le développement de tableaux de bord Splunk."
   },
   "https://www.carrieres-rolex.com/Forum26/job/Gen%C3%A8ve-Stagiaire-en-conception-de-parcours-et-supports-de-visite-industrielle-%28HF%29-Gen%C3%A8/1458489874/": {
     "company": "Rolex",
@@ -89278,7 +89304,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 6.3,
+    "ai_score": 6.3
   },
   "https://www.carrieres-rolex.com/Forum26/job/Gen%C3%A8ve-Stagiaire-en-caract%C3%A9risation-et-reformulation-de-vernis-transparents-%28HF%29-Gen%C3%A8/1458309174/": {
     "company": "Rolex",
@@ -89297,7 +89324,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 2.5,
+    "ai_score": 2.5,
+    "role_summary": "Caractériser et reformuler des vernis transparents biosourcés pour la R&D via des analyses de composants et des essais de déposition."
   },
   "https://www.carrieres-rolex.com/Forum26/job/Gen%C3%A8ve-Stagiaire-en-pilotage-et-d%C3%A9ploiement-de-standards-d'excellence-op%C3%A9rationnelle-5S-%28HF%29-Gen%C3%A8/1446097033/": {
     "company": "Rolex",
@@ -93154,7 +93183,9 @@
         "mission"
       ]
     },
-    "score": 6.1
+    "score": 5.8,
+    "ai_score": 5.8,
+    "role_summary": "Superviser le contrôle interne, garantir la conformité financière et optimiser les processus opérationnels pour Moët Hennessy Mexico."
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/WIE00449": {
     "company": "LVMH",
@@ -103847,7 +103878,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6.1
+    "score": 8.3,
+    "ai_score": 8.3,
+    "role_summary": "Suivi des KPI de vente régionaux, coordination des lancements et gestion des assortiments joaillerie chez Tiffany & Co. à Singapour."
   },
   "https://mon-vie-via.businessfrance.fr/offres/246978": {
     "company": "Mon Volontariat International",
@@ -104556,7 +104589,7 @@
     "location": "Neuilly sur Seine, France",
     "first_seen": "2026-10-01T15:17:11+00:00",
     "posted": "2026-12-28T23:00:00+00:00",
-    "fingerprint": "68abfa8dfd5b4d43",
+    "fingerprint": "93c2e41cf1b873c2",
     "skipped": "republication",
     "last_seen": "2026-12-31",
     "analysis": {
@@ -104798,7 +104831,7 @@
     "location": "Neuilly sur Seine, France",
     "first_seen": "2026-10-01T15:17:11+00:00",
     "posted": "2026-12-28T23:00:00+00:00",
-    "fingerprint": "a822da56bad2a470",
+    "fingerprint": "8e26abcd88887201",
     "skipped": "republication",
     "last_seen": "2026-12-31",
     "analysis": {
@@ -104817,7 +104850,7 @@
     "location": "Neuilly sur Seine, France",
     "first_seen": "2026-10-01T15:17:11+00:00",
     "posted": "2026-12-28T23:00:00+00:00",
-    "fingerprint": "ba69627345bb8011",
+    "fingerprint": "ef77ba4e8503a840",
     "skipped": "republication",
     "last_seen": "2026-12-31",
     "analysis": {
