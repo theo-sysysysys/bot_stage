@@ -23218,7 +23218,7 @@
     "company": "EY (EY-Parthenon)",
     "title": "Industrial Trainee - SaT - National - SaT - TCF - Capital and Debt Advisory - Mumbai",
     "first_seen": "2026-10-01T16:45:31+00:00",
-    "fingerprint": "8140522777bfacfc",
+    "fingerprint": "aa5ca544c0d5744c",
     "last_seen": "2027-01-01",
     "location": "Mumbai, MH, IN",
     "posted": null,
@@ -24758,7 +24758,7 @@
     "location": "PARIS, Île-de-France, France",
     "first_seen": "2026-10-01T20:06:59+00:00",
     "fingerprint": "8e8d45c9e3161735",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "posted": null,
     "analysis": {
       "v": 2,
@@ -51015,7 +51015,7 @@
     "first_seen": "2026-11-28T05:46:57+00:00",
     "posted": null,
     "fingerprint": "dfbb11bfbe96d9a4",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "analysis": {
       "v": 2,
       "described": false,
@@ -88794,7 +88794,7 @@
     "posted": null,
     "fingerprint": "b00a6b61bf677c78",
     "skipped": "republication",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "analysis": {
       "v": 2,
       "described": false,
@@ -88813,7 +88813,7 @@
     "posted": null,
     "fingerprint": "9b69b42c3b9525c3",
     "skipped": "republication",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "analysis": {
       "v": 2,
       "described": false,
@@ -88831,7 +88831,7 @@
     "first_seen": "2026-12-24T13:02:25+00:00",
     "posted": null,
     "fingerprint": "969bf6a3df4a9925",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "analysis": {
       "v": 2,
       "described": false,
@@ -88850,7 +88850,7 @@
     "posted": null,
     "fingerprint": "3b15b6799f70acf0",
     "skipped": "republication",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "analysis": {
       "v": 2,
       "described": false,
@@ -89223,7 +89223,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 2.5,
+    "ai_score": 2.5,
+    "role_summary": "Réalisation d'essais sur les bancs de test d'étanchéité des montres, analyse physique des pièces de production et documentation des résultats."
   },
   "https://www.carrieres-rolex.com/Forum26/job/Gen%C3%A8ve-Stagiaire-en-caract%C3%A9risation-des-%C3%A9lastom%C3%A8res-%28HF%29-Gen%C3%A8/1458322774/": {
     "company": "Rolex",
@@ -89367,7 +89369,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 6.8,
+    "ai_score": 6.8,
+    "role_summary": "Déploiement du référentiel 5S, animation des comités internes et accompagnement des équipes vers l'excellence opérationnelle chez Rolex à Genève."
   },
   "https://www.carrieres-rolex.com/Forum26/job/Gen%C3%A8ve-Stagiaire-en-supervision-des-solutions-informatiques-%28HF%29-Gen%C3%A8/1448893833/": {
     "company": "Rolex",
@@ -89386,7 +89390,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 3.0,
+    "ai_score": 3.0,
+    "role_summary": "Participer au cadrage du cockpit de supervision IT et sécurité physique, et intégrer des automatisations sous Ansible."
   },
   "https://www.carrieres-rolex.com/Rolex/job/Gen%C3%A8ve-Stage-Ing%C3%A9nierie-Sciences-Qualit%C3%A9-Gen%C3%A8/1411372933/": {
     "company": "Rolex",
@@ -89847,7 +89853,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 5.8,
+    "ai_score": 5.8
   },
   "https://www.carrieres-rolex.com/Rolex/job/Fribourg-Stage-d%C3%A9couverte-apprentissage-Frib/1441464333/": {
     "company": "Rolex",
@@ -89866,7 +89873,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 1.0,
+    "ai_score": 1.0,
+    "role_summary": "Stage d'immersion de deux jours pour découvrir les gestes fondamentaux et les métiers de l'horlogerie en vue d'un apprentissage."
   },
   "https://www.carrieres-rolex.com/Rolex/job/Gen%C3%A8ve-Stage-d%C3%A9couverte-apprentissage-Gen%C3%A8/1414675133/": {
     "company": "Rolex",
@@ -89885,7 +89894,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 1.0,
+    "ai_score": 1.0,
+    "role_summary": "Stage d'immersion de deux jours pour découvrir les métiers et gestes fondamentaux au sein des ateliers Rolex."
   },
   "https://www.carrieres-rolex.com/Forum26/job/Gen%C3%A8ve-Stagiaire-en-agents-d'intelligence-artificielle-%28HF%29-Gen%C3%A8/1441337133/": {
     "company": "Rolex",
@@ -89904,7 +89915,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 3.0,
+    "ai_score": 3.0,
+    "role_summary": "Conception et développement de POCs d'agents d'IA connectés aux ERP, rédaction des spécifications et tests techniques chez Rolex."
   },
   "https://www.carrieres-rolex.com/Forum26/job/Gen%C3%A8ve-Stagiaire-en-soutien-au-pilotage-budg%C3%A9taire-Achats-%28HF%29-Gen%C3%A8/1441428433/": {
     "company": "Rolex",
@@ -89962,7 +89975,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 2.5,
+    "ai_score": 2.5,
+    "role_summary": "Étude de formulations composites poudre-polymères, mise en forme par injection et caractérisation des propriétés mécaniques en R&D."
   },
   "https://www.carrieres-rolex.com/Forum26/job/Gen%C3%A8ve-Stagiaire-en-am%C3%A9lioration-continue-aux-Achats-%28HF%29-Gen%C3%A8/1444320533/": {
     "company": "Rolex",
@@ -90000,7 +90015,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 2.0,
+    "ai_score": 2.0,
+    "role_summary": "Développement d’une plateforme d’authentification des produits via des fonctionnalités Java, interfaces Vue.js et intégration MongoDB."
   },
   "https://www.carrieres-rolex.com/Forum26/job/Gen%C3%A8ve-Stagiaire-en-soutien-aux-activit%C3%A9s-de-recyclage-des-outils-de-coupe-%28HF%29-Gen%C3%A8/1442406533/": {
     "company": "Rolex",
@@ -90019,7 +90036,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 3.8,
+    "ai_score": 3.8,
+    "role_summary": "Analyser le recyclage des outils de coupe, étudier les propriétés de la matière recyclée pour sa réutilisation et appuyer un acheteur dans le suivi de projet."
   },
   "https://www.carrieres-rolex.com/Forum26/job/Gen%C3%A8ve-Stage-MP3%2B1-Soutenir-les-activit%C3%A9s-administratives-d'un-service-RH-%28HF%29-Gen%C3%A8/1446575133/": {
     "company": "Rolex",
@@ -90057,7 +90076,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 3.0,
+    "ai_score": 3.0,
+    "role_summary": "Découverte des métiers scientifiques en R&D horlogère, préparation d'échantillons et soutien aux analyses en laboratoire et fiabilité."
   },
   "https://www.carrieres-rolex.com/Forum26/job/Gen%C3%A8ve-Stagiaire-en-tests-d'automatisation-des-processus-%28HF%29-Gen%C3%A8/1446578833/": {
     "company": "Rolex",
@@ -90076,7 +90097,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 6,
+    "ai_failures": 1
   },
   "https://jobs.ashbyhq.com/akur8/bb9d8d25-f83a-494a-bdc2-fe881f26de52": {
     "company": "Akur8",
@@ -106192,5 +106214,222 @@
     },
     "score": 5.7,
     "ai_score": 5.7
+  },
+  "https://talents.hermes.com/en/sites/CX/job/25491/": {
+    "company": "Hermès",
+    "title": "STAGE - Assistant Ingénieur en Affaires Réglementaires (H/F)",
+    "location": "PANTIN, Île-de-France, France",
+    "first_seen": "2026-11-16T14:27:34+00:00",
+    "posted": null,
+    "fingerprint": "c8ae6bed7f48b4fc",
+    "skipped": "republication",
+    "last_seen": "2027-01-01",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://talents.hermes.com/en/sites/CX/job/25495/": {
+    "company": "Hermès",
+    "title": "STAGE – Assistant Projets Contenus E-Commerce (H/F) - Hermès Parfum et Beauté",
+    "location": "PARIS, Île-de-France, France",
+    "first_seen": "2027-01-01T17:28:23+00:00",
+    "posted": null,
+    "fingerprint": "40fcaf24d5d90031",
+    "last_seen": "2027-01-01",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://talents.hermes.com/en/sites/CX/job/25494/": {
+    "company": "Hermès",
+    "title": "STAGE - Assistant Chef de Projet Coordination Image (H/F) – Hermès Parfum et Beauté",
+    "location": "PARIS, Île-de-France, France",
+    "first_seen": "2027-01-01T17:28:23+00:00",
+    "posted": null,
+    "fingerprint": "bed78818c4a66432",
+    "last_seen": "2027-01-01",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Apparel-Designer-Women&apos;s-Originals-OR/1469975933/": {
+    "company": "Adidas",
+    "title": "2027 US Undergraduate Internship - Apparel Designer: Women's Originals",
+    "location": "Portland, OR, US",
+    "first_seen": "2027-01-01T17:28:23+00:00",
+    "posted": null,
+    "fingerprint": "310aea35312d9963",
+    "last_seen": "2027-01-01",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Supply-Chain-Management-OR/1469935633/": {
+    "company": "Adidas",
+    "title": "2027 US Undergraduate Internship - Supply Chain Management",
+    "location": "Portland, OR, US",
+    "first_seen": "2027-01-01T17:28:23+00:00",
+    "posted": null,
+    "fingerprint": "c084df32e1a5ff1e",
+    "last_seen": "2027-01-01",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Footwear-Designer-Color-Materials-Graphics-CCP-OR/1469954233/": {
+    "company": "Adidas",
+    "title": "2027 US Undergraduate Internship - Footwear Designer: Color Materials Graphics CCP",
+    "location": "Portland, OR, US",
+    "first_seen": "2027-01-01T17:28:23+00:00",
+    "posted": null,
+    "fingerprint": "314135c3cee7a10c",
+    "last_seen": "2027-01-01",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://jobs.adidas-group.com/job/Los-Angeles-2027-US-Undergraduate-Internship-Computational-Engineering-CA/1469938733/": {
+    "company": "Adidas",
+    "title": "2027 US Undergraduate Internship - Computational Engineering",
+    "location": "Los Angeles, CA, US",
+    "first_seen": "2027-01-01T17:28:23+00:00",
+    "posted": null,
+    "fingerprint": "c4652a458ff8cb17",
+    "last_seen": "2027-01-01",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://jobs.adidas-group.com/job/Los-Angeles-2027-US-Undergraduate-Internship-Finance-CA/1469942733/": {
+    "company": "Adidas",
+    "title": "2027 US Undergraduate Internship - Finance",
+    "location": "Los Angeles, CA, US",
+    "first_seen": "2027-01-01T17:28:23+00:00",
+    "posted": null,
+    "fingerprint": "8c4fa444cab0f715",
+    "last_seen": "2027-01-01",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
+  },
+  "https://jobs.adidas-group.com/job/Los-Angeles-2027-US-Undergraduate-Internship-Footwear-Designer-Statement-and-Streetwear-CA/1469958533/": {
+    "company": "Adidas",
+    "title": "2027 US Undergraduate Internship - Footwear Designer: Statement and Streetwear",
+    "location": "Los Angeles, CA, US",
+    "first_seen": "2027-01-01T17:28:23+00:00",
+    "posted": null,
+    "fingerprint": "0263a8570f0bb112",
+    "last_seen": "2027-01-01",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 3.5
+  },
+  "https://jobs.adidas-group.com/job/Los-Angeles-2027-US-Undergraduate-Internship-Culture-Marketing-%28Enterntainment-Influencer%29-CA/1469943033/": {
+    "company": "Adidas",
+    "title": "2027 US Undergraduate Internship - Culture Marketing (Enterntainment Influencer)",
+    "location": "Los Angeles, CA, US",
+    "first_seen": "2027-01-01T17:28:23+00:00",
+    "posted": null,
+    "fingerprint": "c5b4a7a7cb8df9ce",
+    "last_seen": "2027-01-01",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4.5
+  },
+  "https://jobs.adidas-group.com/job/Los-Angeles-2027-US-Undergraduate-Internship-Apparel-Development-CA/1469968633/": {
+    "company": "Adidas",
+    "title": "2027 US Undergraduate Internship - Apparel Development",
+    "location": "Los Angeles, CA, US",
+    "first_seen": "2027-01-01T17:28:23+00:00",
+    "posted": null,
+    "fingerprint": "33388b4cea7c8cc7",
+    "last_seen": "2027-01-01",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 5
+  },
+  "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/": {
+    "company": "Adidas",
+    "title": "2027 US Undergraduate Internship - Software Engineering: AI & Automation Engineering",
+    "location": "Portland, OR, US",
+    "first_seen": "2027-01-01T17:28:23+00:00",
+    "posted": null,
+    "fingerprint": "111e6b77457b1a4e",
+    "last_seen": "2027-01-01",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 4
   }
 }
