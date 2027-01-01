@@ -24824,7 +24824,7 @@
     "location": "Paris La Défense",
     "first_seen": "2026-10-01T22:06:21+00:00",
     "fingerprint": "5602f8429175d312",
-    "last_seen": "2026-12-29",
+    "last_seen": "2027-01-01",
     "posted": null,
     "analysis": {
       "v": 2,
@@ -46182,7 +46182,7 @@
     "first_seen": "2026-11-14T16:17:05+00:00",
     "posted": null,
     "fingerprint": "979b7387c1449838",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "analysis": {
       "v": 2,
       "described": false,
@@ -52061,7 +52061,7 @@
     "first_seen": "2026-12-01T08:22:47+00:00",
     "posted": null,
     "fingerprint": "806fb9b6ddd907cf",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "analysis": {
       "v": 2,
       "described": false,
@@ -57840,7 +57840,7 @@
     "first_seen": "2026-12-15T09:17:28+00:00",
     "posted": null,
     "fingerprint": "ae5be47fcf2e3633",
-    "last_seen": "2026-12-29",
+    "last_seen": "2027-01-01",
     "analysis": {
       "v": 2,
       "described": false,
@@ -90097,8 +90097,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 6,
-    "ai_failures": 1
+    "score": 2.5,
+    "ai_score": 2.5,
+    "role_summary": "Concevoir et exécuter des cahiers de tests pour fiabiliser les processus automatisés (RPA) au sein de la division Systèmes d'Information."
   },
   "https://jobs.ashbyhq.com/akur8/bb9d8d25-f83a-494a-bdc2-fe881f26de52": {
     "company": "Akur8",
@@ -106431,5 +106432,43 @@
       "flags": []
     },
     "score": 4
+  },
+  "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469207133/": {
+    "company": "EY (EY-Parthenon)",
+    "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
+    "location": "New Delhi, National Capital Territory, IN",
+    "first_seen": "2027-01-01T06:58:16+00:00",
+    "posted": null,
+    "fingerprint": "a6dff65740a23ecb",
+    "skipped": "republication",
+    "last_seen": "2027-01-01",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    },
+    "score": 5.4,
+    "ai_score": 5.4
+  },
+  "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469206233/": {
+    "company": "EY (EY-Parthenon)",
+    "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
+    "location": "New Delhi, National Capital Territory, IN",
+    "first_seen": "2027-01-01T06:58:16+00:00",
+    "posted": null,
+    "fingerprint": "a6dff65740a23ecb",
+    "skipped": "republication",
+    "last_seen": "2027-01-01",
+    "analysis": {
+      "v": 2,
+      "described": false,
+      "status": "unknown",
+      "start": "",
+      "duration": "",
+      "flags": []
+    }
   }
 }

@@ -877,5 +877,15 @@
   "matched": 2274,
   "new": 11,
   "skipped": 608
+ },
+ {
+  "at": "2027-01-01T23:41:10+00:00",
+  "sites": 119,
+  "errors": 6,
+  "postponed": 19,
+  "analyzed": 9883,
+  "matched": 2265,
+  "new": 0,
+  "skipped": 605
  }
 ]
