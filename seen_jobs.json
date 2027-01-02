@@ -24824,7 +24824,7 @@
     "location": "Paris La Défense",
     "first_seen": "2026-10-01T22:06:21+00:00",
     "fingerprint": "5602f8429175d312",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "posted": null,
     "analysis": {
       "v": 2,
@@ -31529,7 +31529,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 6.8,
+    "ai_score": 6.8
   },
   "https://talents.hermes.com/en/sites/CX/job/24306/": {
     "company": "Hermès",
@@ -38770,14 +38771,14 @@
     "first_seen": "2026-10-28T00:51:54+00:00",
     "posted": null,
     "fingerprint": "439daf754293190a",
-    "last_seen": "2026-12-23",
+    "last_seen": "2027-01-02",
     "analysis": {
-      "v": 1,
+      "v": 2,
       "described": false,
       "status": "unknown",
       "start": "",
       "duration": "",
-      "base": 7.5
+      "flags": []
     },
     "score": 3.5
   },
@@ -42552,7 +42553,8 @@
       "duration": "",
       "flags": []
     },
-    "score": 6
+    "score": 3.0,
+    "ai_score": 3.0
   },
   "https://careers.capgemini.com/job/Issy-les-Moulineaux-Consultante-Consultant-Transformation-RH-&-Organisation-Stage/1257998501/?feedId=388633&utm_source=CareerSite&tcsource=apply": {
     "company": "Capgemini Invent",
@@ -46182,7 +46184,7 @@
     "first_seen": "2026-11-14T16:17:05+00:00",
     "posted": null,
     "fingerprint": "979b7387c1449838",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "analysis": {
       "v": 2,
       "described": false,
@@ -48059,7 +48061,9 @@
         "mission"
       ]
     },
-    "score": 6.0
+    "score": 5.8,
+    "ai_score": 5.8,
+    "role_summary": "Analyser les processus de production de l'usine, identifier les axes d'amélioration et déployer des stratégies d'optimisation et de réduction du gaspillage."
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/CDC15448": {
     "company": "LVMH",
@@ -48797,7 +48801,9 @@
         "mission"
       ]
     },
-    "score": 6.0
+    "score": 8.2,
+    "ai_score": 8.2,
+    "role_summary": "Soutien à l'équipe merchandising femme dans le déploiement des stratégies locales, l'analyse de données, les études de marché et l'optimisation des ventes."
   },
   "https://jobs.adidas-group.com/job/Ho-Chi-Minh-City-Intern%2C-Product-Development-&-Sourcing-%28OA1%29-65/1459550333/": {
     "company": "Adidas",
@@ -53715,8 +53721,9 @@
       "duration": "",
       "flags": []
     },
-    "score": 7.5,
-    "ai_failures": 2
+    "score": 6.3,
+    "ai_score": 6.3,
+    "role_summary": "Support au contrôle de gestion : analyse P&L, clôtures mensuelles, suivi budgétaire et amélioration des outils de reporting du réseau retail."
   },
   "https://www.lvmh.com/en/join-us/our-job-offers/CDC15493": {
     "company": "LVMH",
@@ -57840,7 +57847,7 @@
     "first_seen": "2026-12-15T09:17:28+00:00",
     "posted": null,
     "fingerprint": "ae5be47fcf2e3633",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "analysis": {
       "v": 2,
       "described": false,
@@ -88354,7 +88361,8 @@
         "mission"
       ]
     },
-    "score": 6
+    "score": 3.5,
+    "ai_score": 3.5
   },
   "https://www.kering.com/en/talent/job-offers/europe/boucheron-stage-emea-finance-analyst-fhx/": {
     "company": "Kering",
